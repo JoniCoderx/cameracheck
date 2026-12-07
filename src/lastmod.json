@@ -1,1678 +1,1678 @@
 {
  "/": {
-  "hash": "1da6047d9fec8f388cabd4c9fd93c961",
+  "hash": "b9076b488378ad1f7dd6ccb7b21813ea",
   "date": "2026-11-19"
  },
  "/about/": {
-  "hash": "f2b8b92dfe8279aada70926897519e58",
+  "hash": "60dd9b4e4299935217bda0a1f552b6ae",
   "date": "2026-11-19"
  },
  "/airpods-mic-test/": {
-  "hash": "973f325297346f1e881c8ddce55a7bbf",
+  "hash": "2aab0648fc236032908de64f7938d364",
   "date": "2026-11-19"
  },
  "/android-mic-test/": {
-  "hash": "4763d3057a0c8915bad0aa9524be2787",
+  "hash": "6a867dfd6c654bee83cb1a28a1447131",
   "date": "2026-11-19"
  },
  "/ar/": {
-  "hash": "68385debe0e58c7f7b4136b922a53c2a",
+  "hash": "c379b3f2fe4f1257fcfcc7e3086f3d62",
   "date": "2026-11-19"
  },
  "/ar/airpods-mic-test/": {
-  "hash": "996e914377bd69293120b24135929f70",
+  "hash": "c636f9af15c6841ac93f311075cae415",
   "date": "2026-11-19"
  },
  "/ar/android-mic-test/": {
-  "hash": "18b93b0e58487e37fc3e63e5cdbe2caf",
+  "hash": "97b91112cba32790d94116cbacb87daf",
   "date": "2026-11-19"
  },
  "/ar/cps-test/": {
-  "hash": "4d34123bf6537d0e388162791be335bb",
+  "hash": "c72b0f306d2deaf77b3ef2e3968851ee",
   "date": "2026-11-19"
  },
  "/ar/dead-pixel-test/": {
-  "hash": "acba4b07bba1856e3fa46af02fbb0727",
+  "hash": "b15ac5e4f27e4af60f1b2d9b229f9351",
   "date": "2026-11-19"
  },
  "/ar/decibel-meter/": {
-  "hash": "0759c572bf0f9cc28d52d555fa867a52",
+  "hash": "2fab03b6fc2557dbe01208c616c44444",
   "date": "2026-11-19"
  },
  "/ar/discord-mic-test/": {
-  "hash": "12b8bd95f06d17271a4c789513274f97",
+  "hash": "c6c99c9356e4d0031e37a3ff5e7d9333",
   "date": "2026-11-19"
  },
  "/ar/gamepad-test/": {
-  "hash": "436724de0933b91e5c46cc922c660538",
+  "hash": "3680d481fa6f332a310b9669ff2959de",
   "date": "2026-11-19"
  },
  "/ar/guides/": {
-  "hash": "418b340089ff7ded23480e245473b4ce",
+  "hash": "72ef8fee4749ac5973b6b1d00709e8b9",
   "date": "2026-11-19"
  },
  "/ar/guides/dead-pixel-stuck-pixel-fix/": {
-  "hash": "d9a95402e2bc8bcb635fe38d47106678",
+  "hash": "ece1b8b332eadf8ba5cab772cbae7700",
   "date": "2026-11-19"
  },
  "/ar/guides/keyboard-keys-not-working/": {
-  "hash": "cdd8c4440c2d128f110b1b27f77430db",
+  "hash": "4b553147af22eea69aaea3b86e662558",
   "date": "2026-11-19"
  },
  "/ar/guides/mic-camera-not-working-mac/": {
-  "hash": "79f2de7762c917d9d7ddbdb195c26e80",
+  "hash": "51c81b49503b40a029d49de6e4485ccb",
   "date": "2026-11-19"
  },
  "/ar/guides/mic-not-working-discord-zoom-teams/": {
-  "hash": "af96f1460eb8b00d4b769bb6055c4751",
+  "hash": "875c1667a3ee6fab42f059953b17b5cf",
   "date": "2026-11-19"
  },
  "/ar/guides/microphone-not-working-windows/": {
-  "hash": "9f33bc4245135f4c7d695d9d9ae48a6e",
+  "hash": "7fa8da46e6743cc8f48b5d7cb814c6ca",
   "date": "2026-11-19"
  },
  "/ar/guides/mouse-double-clicking/": {
-  "hash": "f2416d3e31c2a9d66debbc1537af90d6",
+  "hash": "abe5b391b8de8980219a9092227274b3",
   "date": "2026-11-19"
  },
  "/ar/guides/no-sound-speakers-headphones/": {
-  "hash": "66b94c13732294b807e0271744652b18",
+  "hash": "924f7a96404798220a692772f73848ad",
   "date": "2026-11-19"
  },
  "/ar/guides/phone-mic-not-working/": {
-  "hash": "50ceef124c59eaf6c525a8f0010f31e5",
+  "hash": "7b0215ab31ff6a28b1fe7f009d17348f",
   "date": "2026-11-19"
  },
  "/ar/guides/webcam-not-working/": {
-  "hash": "31d6473956a2bcbec7872581d0042eb3",
+  "hash": "16f5acb7ed064951240a0481eab16223",
   "date": "2026-11-19"
  },
  "/ar/headphone-test/": {
-  "hash": "1f2f60f1ac09a096a6b1c41f91fa95cf",
+  "hash": "8c8640da4ece14d4717c68c409e3d573",
   "date": "2026-11-19"
  },
  "/ar/hearing-test/": {
-  "hash": "d3b61e3db2ecd1aca5ebcb818fec2cf3",
+  "hash": "6f1dede544e8fecf44db1cb8ae5cf5dc",
   "date": "2026-11-19"
  },
  "/ar/iphone-mic-test/": {
-  "hash": "0ceea2a6fabd988f87787ede246946d5",
+  "hash": "d6cba09cd8514d6c52ff8d6e7f0af28e",
   "date": "2026-11-19"
  },
  "/ar/keyboard-test/": {
-  "hash": "2867c8c9d84390b372e3524449e849f8",
+  "hash": "9b1672fc4ea574652f3f03e9dde6db12",
   "date": "2026-11-19"
  },
  "/ar/mic-test/": {
-  "hash": "fbab8e92b327adabf36750b4cbcb32a1",
+  "hash": "11c95798bfb27b2f0d7384a801be1dc7",
   "date": "2026-11-19"
  },
  "/ar/mouse-test/": {
-  "hash": "ed74741e39fc98fb03bbe563ab3c22cd",
+  "hash": "3f01249b6001a9621fd3d90f3728fd6d",
   "date": "2026-11-19"
  },
  "/ar/reaction-time-test/": {
-  "hash": "a663e58fa999a48f63f2eac6c0cd2f32",
+  "hash": "a979d784d056b343c5f07ad002069eee",
   "date": "2026-11-19"
  },
  "/ar/refresh-rate-test/": {
-  "hash": "2ca97dc7b63e5b6b15023a10d15a4a58",
+  "hash": "243059a43759a0d84e28e84fe51868b2",
   "date": "2026-11-19"
  },
  "/ar/speaker-test/": {
-  "hash": "c284e405d51b4ad0e1edab2ec42bf870",
+  "hash": "97854c49e5fdd2943cd81e72827fa687",
   "date": "2026-11-19"
  },
  "/ar/typing-test/": {
-  "hash": "b280ea72a06aefb6c6298e8a75888dd0",
+  "hash": "f2232c2c64fbc99205cf4488ea1f84c6",
   "date": "2026-11-19"
  },
  "/ar/voice-recorder/": {
-  "hash": "ff3d2d18cfe28227371e2a74e0b07c90",
+  "hash": "1109b57ef53ca352c24067b1590b3868",
   "date": "2026-11-19"
  },
  "/ar/water-eject/": {
-  "hash": "c763bc2136b2a53c880cbae436974841",
+  "hash": "299d8f6edfbcb5f3ab92efec6c490b69",
   "date": "2026-11-19"
  },
  "/ar/webcam-test/": {
-  "hash": "5ab2d44f1d119e640e62214ce618eaff",
+  "hash": "2888e65d7d24d8ca0453d7332a624987",
   "date": "2026-11-19"
  },
  "/ar/zoom-mic-test/": {
-  "hash": "7472eb9a02307679cea45f9dad1282f0",
+  "hash": "47929a9ffc72264d8ec6db036b6df71e",
   "date": "2026-11-19"
  },
  "/cps-test/": {
-  "hash": "f5b65e216e414d651b9127479c49b572",
+  "hash": "cbfea652a5fec238aea350da745e0c3f",
   "date": "2026-11-19"
  },
  "/de/": {
-  "hash": "8b26a2d0cbf93dcfb37e396ec5001235",
+  "hash": "da5f3859d958bae343020fe40cb70d2f",
   "date": "2026-11-19"
  },
  "/de/airpods-mic-test/": {
-  "hash": "c96d2b388edc5ef8685975dbd0968646",
+  "hash": "63530a0faf6fa6ea50e9600e5b81823e",
   "date": "2026-11-19"
  },
  "/de/android-mic-test/": {
-  "hash": "4d2421d21f62bf633197956fc511cf7f",
+  "hash": "cc69530923f24a4924b89c02d7a7af3c",
   "date": "2026-11-19"
  },
  "/de/cps-test/": {
-  "hash": "6e9e2a957242bec55d03969628ca008d",
+  "hash": "2bf48c89a3d9149d50e0a14e89cfc733",
   "date": "2026-11-19"
  },
  "/de/dead-pixel-test/": {
-  "hash": "e028cbfe5e9d2b06669c56b6996c2945",
+  "hash": "189e43f0f9224c91d72a4bf43bf17978",
   "date": "2026-11-19"
  },
  "/de/decibel-meter/": {
-  "hash": "9b3fa9f33c0e5ecaadf69254333acf27",
+  "hash": "1e7fa885f4ea8d931779474da4f7c08f",
   "date": "2026-11-19"
  },
  "/de/discord-mic-test/": {
-  "hash": "88a1fa54b8435c5614218771f57e0a70",
+  "hash": "bca59cf2d52082ccea041f68559a9b1a",
   "date": "2026-11-19"
  },
  "/de/gamepad-test/": {
-  "hash": "d06ad15e322a67074bfb5d2045089492",
+  "hash": "5f085496cc2c8ff15902aaabb7cb04ae",
   "date": "2026-11-19"
  },
  "/de/guides/": {
-  "hash": "6b5bd6e570ea466a9b35bead02c83863",
+  "hash": "121f25052e6917e1508cb46eb32a761b",
   "date": "2026-11-19"
  },
  "/de/guides/dead-pixel-stuck-pixel-fix/": {
-  "hash": "f4c525a5ada50f9f6c9bc291fcadb709",
+  "hash": "491f6470040b2a04f2eaa89aba894933",
   "date": "2026-11-19"
  },
  "/de/guides/keyboard-keys-not-working/": {
-  "hash": "0fe371dab56e621b26d3ba07a8eb7064",
+  "hash": "7c180a61b2b515cdf50dcc3136b844c3",
   "date": "2026-11-19"
  },
  "/de/guides/mic-camera-not-working-mac/": {
-  "hash": "0759bd278e534b069125654ab6eef4be",
+  "hash": "08a0881d73570382c5ff9401085acd78",
   "date": "2026-11-19"
  },
  "/de/guides/mic-not-working-discord-zoom-teams/": {
-  "hash": "6d6b5cb208c22885e8a62c1d5c3d462d",
+  "hash": "4e4407911e143792c9acab6984805cfd",
   "date": "2026-11-19"
  },
  "/de/guides/microphone-not-working-windows/": {
-  "hash": "83fe5e3e30ebdde64ea333c4fe6b5ffc",
+  "hash": "1c77cfb646aaf88a00bf29515f1a313d",
   "date": "2026-11-19"
  },
  "/de/guides/mouse-double-clicking/": {
-  "hash": "d13e364b611200273aaa99ab6cc4b854",
+  "hash": "140d9fdec50e4ef3fc2c2c4b5bf51eae",
   "date": "2026-11-19"
  },
  "/de/guides/no-sound-speakers-headphones/": {
-  "hash": "8f511295de436424ccf4c0f873b64094",
+  "hash": "4e9bd50c2860b560f024dc23e24cc0fd",
   "date": "2026-11-19"
  },
  "/de/guides/phone-mic-not-working/": {
-  "hash": "ded742899cee0071d5a17433117563a2",
+  "hash": "794da0a08e80186352063d203cfb462d",
   "date": "2026-11-19"
  },
  "/de/guides/webcam-not-working/": {
-  "hash": "9a54d806807d134c75afbf19d3c8a538",
+  "hash": "1feefff09c05ecea24fd2068e128a0c6",
   "date": "2026-11-19"
  },
  "/de/headphone-test/": {
-  "hash": "902c630090180d0e54fd782fe428b1e1",
+  "hash": "b75b93e3b010a01941f6c1c8de651ad6",
   "date": "2026-11-19"
  },
  "/de/hearing-test/": {
-  "hash": "895d065aed6d2c905941deb64151b240",
+  "hash": "7c5ffe5f47e08a5d50f68026d8abb041",
   "date": "2026-11-19"
  },
  "/de/iphone-mic-test/": {
-  "hash": "4abcf0546f51ccc35e51961fa6074d4d",
+  "hash": "023dd18a5eb4d970fbdd2282703371a8",
   "date": "2026-11-19"
  },
  "/de/keyboard-test/": {
-  "hash": "33f14493bb8856594a3a419469af349d",
+  "hash": "90005cf7a24b6efea33bf357289f272a",
   "date": "2026-11-19"
  },
  "/de/mic-test/": {
-  "hash": "e75b29cafee4793d01f92653c8c29f5d",
+  "hash": "20726b4672214f0114d7c7d8d86ff2bd",
   "date": "2026-11-19"
  },
  "/de/mouse-test/": {
-  "hash": "2fe52807ba52f040ab950040d229cd7e",
+  "hash": "3d583c7c465afc71787d18718487517e",
   "date": "2026-11-19"
  },
  "/de/reaction-time-test/": {
-  "hash": "dde0c778b414cb5cf66da50067b9e187",
+  "hash": "67ae20e8c35eb4fc6cc7799908c0d826",
   "date": "2026-11-19"
  },
  "/de/refresh-rate-test/": {
-  "hash": "d8a7592ed90995d2efabfca12870d652",
+  "hash": "b61e734e1db8248530c5d5b2ede84bd5",
   "date": "2026-11-19"
  },
  "/de/speaker-test/": {
-  "hash": "b2151d317ce2cec94534a86e6ac9a251",
+  "hash": "247a8308922f73d2fa0db7f2a54a83bd",
   "date": "2026-11-19"
  },
  "/de/typing-test/": {
-  "hash": "9fad28dd6eeea2db1f1d0ae02f9b63e6",
+  "hash": "3b901a084bdd9815a203900da1254fc4",
   "date": "2026-11-19"
  },
  "/de/voice-recorder/": {
-  "hash": "d2f3e5582e26f3ced44520390c0826ff",
+  "hash": "562262ad86db78f8b6bf92cef5aba6f5",
   "date": "2026-11-19"
  },
  "/de/water-eject/": {
-  "hash": "6b4a46b12697558290a465a807892c4e",
+  "hash": "d826ccd6abf764783c67e045a9c4f7cc",
   "date": "2026-11-19"
  },
  "/de/webcam-test/": {
-  "hash": "46e98c026382c3c5180b650c5acef7ae",
+  "hash": "6690cc511aa9bed4e0ae0c46a98050e2",
   "date": "2026-11-19"
  },
  "/de/zoom-mic-test/": {
-  "hash": "36433d17088321c953216b0cd4a21855",
+  "hash": "4eefc5ec0ce4ebc10a92b666b8baba13",
   "date": "2026-11-19"
  },
  "/dead-pixel-test/": {
-  "hash": "5c9aa27faac48820ddd96d17f7cf96ae",
+  "hash": "d5876137b4849a9238627c68f06bcbb7",
   "date": "2026-11-19"
  },
  "/decibel-meter/": {
-  "hash": "d26d503075e51f591dc0702dbcc0f3c9",
+  "hash": "6ae80a437e747ae0509501a2c19a1e99",
   "date": "2026-11-19"
  },
  "/discord-mic-test/": {
-  "hash": "66aaa88bb259c0942e69e4a7104d677d",
+  "hash": "f36e695d96309404ad439ccbfe2681a6",
   "date": "2026-11-19"
  },
  "/es/": {
-  "hash": "85e1c09a2c980413453bc45e88f4e56a",
+  "hash": "83aa413143d32c3428c851e6b192d09c",
   "date": "2026-11-19"
  },
  "/es/airpods-mic-test/": {
-  "hash": "b9372946da422ebe7215a585b8494007",
+  "hash": "26251c5a02013e860c06f2516da729ef",
   "date": "2026-11-19"
  },
  "/es/android-mic-test/": {
-  "hash": "9c5f48887bc04054438d37c059717cf2",
+  "hash": "b1769c17a08736ecca3d46ae0fde566b",
   "date": "2026-11-19"
  },
  "/es/cps-test/": {
-  "hash": "bd41568a0241e76f9ec8121da36cbc06",
+  "hash": "7a87822675d6f54eef360e93a97591ba",
   "date": "2026-11-19"
  },
  "/es/dead-pixel-test/": {
-  "hash": "25399433658cb3a145e619ea2aa6e03d",
+  "hash": "3d328f9931ce19591af6f4309e24ccd1",
   "date": "2026-11-19"
  },
  "/es/decibel-meter/": {
-  "hash": "d1c5e0d18065e190352d2f26f5384bd4",
+  "hash": "ad047e6706365779a1b730a5ed91ead8",
   "date": "2026-11-19"
  },
  "/es/discord-mic-test/": {
-  "hash": "bcfed5c0a84f1785603960997aef4cf0",
+  "hash": "4714b2ff46b9a13770916fe12424849d",
   "date": "2026-11-19"
  },
  "/es/gamepad-test/": {
-  "hash": "6971cfeef524a55df7ae55f18cbbfc60",
+  "hash": "72630a0ef3472d3fc2026c65b6cbf6cd",
   "date": "2026-11-19"
  },
  "/es/guides/": {
-  "hash": "6bcef39a54b6de811983e7d8054d0db6",
+  "hash": "62db7b1e1a1ae03766488ba1d081f3bc",
   "date": "2026-11-19"
  },
  "/es/guides/dead-pixel-stuck-pixel-fix/": {
-  "hash": "339e243fe31079a6023d602ec6413e37",
+  "hash": "a151c8e2594c7d899628812b0a607fab",
   "date": "2026-11-19"
  },
  "/es/guides/keyboard-keys-not-working/": {
-  "hash": "c651beecf3d1e2a048647656fcf100fa",
+  "hash": "a8fe33343b721790835cdc476c24a2aa",
   "date": "2026-11-19"
  },
  "/es/guides/mic-camera-not-working-mac/": {
-  "hash": "34a1f9c6dfa7255b0d4ce89a5204699f",
+  "hash": "bc71b2ae11cbd61c341bed7bc3fc0f48",
   "date": "2026-11-19"
  },
  "/es/guides/mic-not-working-discord-zoom-teams/": {
-  "hash": "6da13d4dfbe3e8b3036e0ac14580b5f7",
+  "hash": "fcb33b06b656f76ae16ce10aa9f11d62",
   "date": "2026-11-19"
  },
  "/es/guides/microphone-not-working-windows/": {
-  "hash": "09ab53a27ba9324cbed9a221a95a3e51",
+  "hash": "a2b8a55411dd639fc74fc0191ce3791e",
   "date": "2026-11-19"
  },
  "/es/guides/mouse-double-clicking/": {
-  "hash": "c1586e7e7786a54698860aae4cef4c9a",
+  "hash": "ab50a4558b015be2eeef311f01fde8c0",
   "date": "2026-11-19"
  },
  "/es/guides/no-sound-speakers-headphones/": {
-  "hash": "1eedec47e247bde92da6b21b04c00f97",
+  "hash": "8bc04d27116a5258dfffb95cdbc8f8b8",
   "date": "2026-11-19"
  },
  "/es/guides/phone-mic-not-working/": {
-  "hash": "2ff8bb94222134548a420ce2fe4c5a0b",
+  "hash": "3566067da3b7e61f13859f5163b28acb",
   "date": "2026-11-19"
  },
  "/es/guides/webcam-not-working/": {
-  "hash": "da2be8f415c3bfa383a56f27ef363225",
+  "hash": "23ecd44d60b0f876fd23fe5f894d9312",
   "date": "2026-11-19"
  },
  "/es/headphone-test/": {
-  "hash": "833d26e1127e480bfaf20a617af37f61",
+  "hash": "5a9b1468ae465e82b5db585e894f825d",
   "date": "2026-11-19"
  },
  "/es/hearing-test/": {
-  "hash": "adb994a1a1c9be3757b88cc21851e977",
+  "hash": "1aae9af6013b69abcd5ccadbf16d2b50",
   "date": "2026-11-19"
  },
  "/es/iphone-mic-test/": {
-  "hash": "2474b66c1f0765225a04babc42875f4d",
+  "hash": "9fb5b53e7081d0028c182a8c02370a71",
   "date": "2026-11-19"
  },
  "/es/keyboard-test/": {
-  "hash": "40b6b299a05553a8b8d19cc9921ea22e",
+  "hash": "67bcf557b725ed4724b5d5d4b4e68833",
   "date": "2026-11-19"
  },
  "/es/mic-test/": {
-  "hash": "cc539e6b7e47a2fa9247ca927889071f",
+  "hash": "deafa768a223f1a444c520342d6dc92c",
   "date": "2026-11-19"
  },
  "/es/mouse-test/": {
-  "hash": "14218bad92d8ab0550f6acc823a8e67a",
+  "hash": "242466d5dc955c3f4762eb2ebdfec38d",
   "date": "2026-11-19"
  },
  "/es/reaction-time-test/": {
-  "hash": "602d7efe0f39f795a9da4c27ac9d2080",
+  "hash": "2dc5e58ebe3fe49ebded828c30a9bfa5",
   "date": "2026-11-19"
  },
  "/es/refresh-rate-test/": {
-  "hash": "b88a4c3eb44922760ee783286318d97c",
+  "hash": "eabfc9fdc537e93a9959f04fd0e97f77",
   "date": "2026-11-19"
  },
  "/es/speaker-test/": {
-  "hash": "8f2f24efefe9be6edbc55ef79c78c14b",
+  "hash": "807884b2c3f5620e4c129d8ff0091c1c",
   "date": "2026-11-19"
  },
  "/es/typing-test/": {
-  "hash": "d975557064e7d9f92f5a45b778256ee1",
+  "hash": "27ec19aae7b9dcf0c433fdfcfbc63d6b",
   "date": "2026-11-19"
  },
  "/es/voice-recorder/": {
-  "hash": "3c196679db6f4230a30cc394b7eeb4b5",
+  "hash": "cbb200a484aecaf9955dc5822fd0ed7a",
   "date": "2026-11-19"
  },
  "/es/water-eject/": {
-  "hash": "b732fccc2bf52d16dfc8fb7fed95661f",
+  "hash": "c9fd0ea9fcb7e5e12115446db6f42fc3",
   "date": "2026-11-19"
  },
  "/es/webcam-test/": {
-  "hash": "f1be00e6c6fb0d8b53bbb4ef933c1d15",
+  "hash": "6e9b5a26ace9ce54285929b455292c36",
   "date": "2026-11-19"
  },
  "/es/zoom-mic-test/": {
-  "hash": "9db6bbd402613c38f41155959b44023f",
+  "hash": "76f27d93831895e024bc30cf97d1bd96",
   "date": "2026-11-19"
  },
  "/fr/": {
-  "hash": "23a0c9ff89451092d6a5a85571595161",
+  "hash": "82ec8f3c9cc99897ce3216db7871035b",
   "date": "2026-11-19"
  },
  "/fr/airpods-mic-test/": {
-  "hash": "360844dd65fc4200f485fa631af2112f",
+  "hash": "ca89775ccec34e76619beeea777290b5",
   "date": "2026-11-19"
  },
  "/fr/android-mic-test/": {
-  "hash": "7a11d6b6f03673398c6a019cf533b1ad",
+  "hash": "98f2f9e295e568f7eeab4411f533fc51",
   "date": "2026-11-19"
  },
  "/fr/cps-test/": {
-  "hash": "596f023229092d7ba848e4abc02fa6ae",
+  "hash": "b524705c5a66f23db40bfcfac30e1c34",
   "date": "2026-11-19"
  },
  "/fr/dead-pixel-test/": {
-  "hash": "023c303af142151369c18b8cef77e428",
+  "hash": "86c9b5bb976e34ef922dab608eec5030",
   "date": "2026-11-19"
  },
  "/fr/decibel-meter/": {
-  "hash": "2f830e54d97c24a6263fb19f73ea054f",
+  "hash": "0f5c0a29829c08c1d00d921facf0485d",
   "date": "2026-11-19"
  },
  "/fr/discord-mic-test/": {
-  "hash": "4f3fede6f0ba86914bfd09ded5a6e962",
+  "hash": "7ace0fb8797cb695bdf0a5725c901543",
   "date": "2026-11-19"
  },
  "/fr/gamepad-test/": {
-  "hash": "4f994abc1e051086f372f3f755164b42",
+  "hash": "7248bb28a312271d36774bb6294305b0",
   "date": "2026-11-19"
  },
  "/fr/guides/": {
-  "hash": "37eb72fe694819d6ed73cf64822d30c1",
+  "hash": "72de91a2e8e3e210a9b07f2ee327a3db",
   "date": "2026-11-19"
  },
  "/fr/guides/dead-pixel-stuck-pixel-fix/": {
-  "hash": "dcf7e9ed9f0949db64a694ac45a9ef10",
+  "hash": "3466b58cfcb6083f5095d752dcfe9f83",
   "date": "2026-11-19"
  },
  "/fr/guides/keyboard-keys-not-working/": {
-  "hash": "1a15448dfea4d92d63690ff6be6582ac",
+  "hash": "fd3084b66f641542ebd3c541d5c1634f",
   "date": "2026-11-19"
  },
  "/fr/guides/mic-camera-not-working-mac/": {
-  "hash": "41798dd617a11f148eb7553affb9e791",
+  "hash": "c93ca425e83ea07cef9e6c04087e361e",
   "date": "2026-11-19"
  },
  "/fr/guides/mic-not-working-discord-zoom-teams/": {
-  "hash": "a4c7794502987ba0e7261ad4595997a5",
+  "hash": "df497eb621c207eb1951a0baf12c08ea",
   "date": "2026-11-19"
  },
  "/fr/guides/microphone-not-working-windows/": {
-  "hash": "ce17541b063adc3920d120f6e76c2706",
+  "hash": "580e7ebd5ba10e14b03ae4261ae80894",
   "date": "2026-11-19"
  },
  "/fr/guides/mouse-double-clicking/": {
-  "hash": "efe8573605af407808e4e6d3b65ee9e1",
+  "hash": "4ac02bd67e1f8d779b71449f8be3d6d0",
   "date": "2026-11-19"
  },
  "/fr/guides/no-sound-speakers-headphones/": {
-  "hash": "b3eb893b4f631a5c6ebb6888c61a9867",
+  "hash": "d5ce3fbe1089b7f20aaf23edf33e284d",
   "date": "2026-11-19"
  },
  "/fr/guides/phone-mic-not-working/": {
-  "hash": "91122bc8222bd559491d78c8d3a1adb5",
+  "hash": "2444d6da472d2babf0b9ba92c19cb7f5",
   "date": "2026-11-19"
  },
  "/fr/guides/webcam-not-working/": {
-  "hash": "2f65336b8748a7b5bac8620773b2a91a",
+  "hash": "14c4204e94ed10f92321d3ba4bddc951",
   "date": "2026-11-19"
  },
  "/fr/headphone-test/": {
-  "hash": "196d0849d1c59cbde4856df35ac37953",
+  "hash": "da5e63a415ffca24665b611231ea97a4",
   "date": "2026-11-19"
  },
  "/fr/hearing-test/": {
-  "hash": "a181fef0d4951fa41b34500c005930e8",
+  "hash": "d2c4f6f749af32854dcc0c059ff7f36d",
   "date": "2026-11-19"
  },
  "/fr/iphone-mic-test/": {
-  "hash": "40932640e33af5c73df59179dc12c09d",
+  "hash": "79f02f637ecb98fd262f0300cde9d09e",
   "date": "2026-11-19"
  },
  "/fr/keyboard-test/": {
-  "hash": "67e2fc6c491d36a541ce97086e2ece3b",
+  "hash": "39c7b06deaf56b69eb1e49201a93d4f7",
   "date": "2026-11-19"
  },
  "/fr/mic-test/": {
-  "hash": "7fb90982a7fae51efcee53ccf5230983",
+  "hash": "275140be9156a4f6b94a7c223972362c",
   "date": "2026-11-19"
  },
  "/fr/mouse-test/": {
-  "hash": "3cb3b225a96a31016887860408d76c8c",
+  "hash": "ae5356578dd59c945a2fa3bb69402410",
   "date": "2026-11-19"
  },
  "/fr/reaction-time-test/": {
-  "hash": "c477d1c286fb44f03d460c2c8547a84b",
+  "hash": "eb15f1f20c817483c8f3023312c566bf",
   "date": "2026-11-19"
  },
  "/fr/refresh-rate-test/": {
-  "hash": "2feeaa932297f25ea279dfa3ef47cd66",
+  "hash": "8e902d615b09ebb74ee8a00073526f97",
   "date": "2026-11-19"
  },
  "/fr/speaker-test/": {
-  "hash": "0e0b9ab150f5e5aa0812ec3936f107b9",
+  "hash": "092f2167a3eb67b2e385efaa076ad34d",
   "date": "2026-11-19"
  },
  "/fr/typing-test/": {
-  "hash": "ee0598327381693adde30787504193c1",
+  "hash": "841f7b89aa7157761b555e541194f8ba",
   "date": "2026-11-19"
  },
  "/fr/voice-recorder/": {
-  "hash": "2f43c829a6811d37eb7c5eb6cdaf4b6e",
+  "hash": "843bf2ebf590a8bc43756b3406f96dfe",
   "date": "2026-11-19"
  },
  "/fr/water-eject/": {
-  "hash": "8f510c861c115b9556f91184a8aa935f",
+  "hash": "b61a4cac7fef50fe7c7f66b25e235899",
   "date": "2026-11-19"
  },
  "/fr/webcam-test/": {
-  "hash": "49545e8b90b5839a5b7bd8674cbcce02",
+  "hash": "1b31d187f4a24c12707693eccbea660f",
   "date": "2026-11-19"
  },
  "/fr/zoom-mic-test/": {
-  "hash": "52aa6ad124ddbe995c2b53a98b88c534",
+  "hash": "f610998525a90de1929faf5d78abc143",
   "date": "2026-11-19"
  },
  "/gamepad-test/": {
-  "hash": "5091759d6e16416bad7292ab9534303b",
+  "hash": "945f95608dc18c7961545be9f667f88d",
   "date": "2026-11-19"
  },
  "/guides/": {
-  "hash": "79cca13e45fd28dd6497580a20d5ecd6",
+  "hash": "2dec92ef557bdf24d1230ffc185db4fe",
   "date": "2026-11-19"
  },
  "/guides/dead-pixel-stuck-pixel-fix/": {
-  "hash": "2e9e60ca1555ce857f297dc81c47a0e2",
+  "hash": "d5a3e04d0ae2d3e985b29d678c55bee9",
   "date": "2026-11-19"
  },
  "/guides/keyboard-keys-not-working/": {
-  "hash": "ec3a0f21c7d30773ab6fc883215b3f23",
+  "hash": "e2b42bb7d70c0c672df434d277c5469e",
   "date": "2026-11-19"
  },
  "/guides/mic-camera-not-working-mac/": {
-  "hash": "df3590060e8e4fdddd3381849fae37ed",
+  "hash": "34b6bc184624a05108019ba37eb57997",
   "date": "2026-11-19"
  },
  "/guides/mic-not-working-discord-zoom-teams/": {
-  "hash": "32976a2096473bf8cb0c7eb28abbf01f",
+  "hash": "8ab39c6a3e0fc83d7159a1d7e5475420",
   "date": "2026-11-19"
  },
  "/guides/microphone-not-working-windows/": {
-  "hash": "af25ec91c137685048dff8505ac6dc82",
+  "hash": "37c47834b3389c5312ad28126936e463",
   "date": "2026-11-19"
  },
  "/guides/mouse-double-clicking/": {
-  "hash": "cbe6bf458ccbca6a8a41502910913265",
+  "hash": "1d648af6e8dcd2a06d64fe2b8aa81a0a",
   "date": "2026-11-19"
  },
  "/guides/no-sound-speakers-headphones/": {
-  "hash": "adb2c0dd9820990dc9c96bb57eb91821",
+  "hash": "348d7496c7cd687b83ee3812ad895370",
   "date": "2026-11-19"
  },
  "/guides/phone-mic-not-working/": {
-  "hash": "2fb5291ab8e16848f56f67de364745cb",
+  "hash": "56917a5e1dbc99c2e37ea6d7eecb0c5c",
   "date": "2026-11-19"
  },
  "/guides/webcam-not-working/": {
-  "hash": "a0c82c0132d76edc7d3a3143db0f5084",
+  "hash": "e0531253a0e4f53509b9ea40765cf120",
   "date": "2026-11-19"
  },
  "/he/": {
-  "hash": "87696a73b8d838cdf0834d66a6c37f39",
+  "hash": "48548a4bd8793396035cd28769726644",
   "date": "2026-11-19"
  },
  "/he/airpods-mic-test/": {
-  "hash": "42f226cfcc971c80212ec872cce30413",
+  "hash": "b925a904a577554192f2d8a1f571aca6",
   "date": "2026-11-19"
  },
  "/he/android-mic-test/": {
-  "hash": "0b7e475f264eccd28aec7b9a6257ad12",
+  "hash": "3dae8077705d0f61119eaf4a5a78a59e",
   "date": "2026-11-19"
  },
  "/he/cps-test/": {
-  "hash": "6b40cbccf8b439c0324a046a8b1dd448",
+  "hash": "7a30bc13e9508bf2052c9a518f65cd07",
   "date": "2026-11-19"
  },
  "/he/dead-pixel-test/": {
-  "hash": "b09e45180118f4d764838f17fc6adcb2",
+  "hash": "97d54065f5abf558e37377665ee9c069",
   "date": "2026-11-19"
  },
  "/he/decibel-meter/": {
-  "hash": "ecb07a755deeaae833e99c70b0402a2d",
+  "hash": "05c7339f00f6d27416b7519a4b14fd8d",
   "date": "2026-11-19"
  },
  "/he/discord-mic-test/": {
-  "hash": "e03c7a87f30066b02c61475d9200a406",
+  "hash": "6f3d5717799915977c82e709e1b97812",
   "date": "2026-11-19"
  },
  "/he/gamepad-test/": {
-  "hash": "297d3ad919e31b616cea20afcd24b83e",
+  "hash": "de42cfea36caf6986a9e62815fecf8a9",
   "date": "2026-11-19"
  },
  "/he/guides/": {
-  "hash": "5ecb571ab684799fce0b36a7423b8da4",
+  "hash": "bd10b4ced036a6734a1b0613299f328e",
   "date": "2026-11-19"
  },
  "/he/guides/dead-pixel-stuck-pixel-fix/": {
-  "hash": "8c1192837fd5ae96b8a5469f89e097b1",
+  "hash": "ada1d8567d5a5f00f395bbe2e18ce9fc",
   "date": "2026-11-19"
  },
  "/he/guides/keyboard-keys-not-working/": {
-  "hash": "31e4d4bc1583cb3f9975c42181476e31",
+  "hash": "3616a3b8599de954bc6d0502c1992578",
   "date": "2026-11-19"
  },
  "/he/guides/mic-camera-not-working-mac/": {
-  "hash": "d7c2dfc898fa0f510f736f48f337e280",
+  "hash": "c668541c9c6a51e2c8beb75d461f7ab7",
   "date": "2026-11-19"
  },
  "/he/guides/mic-not-working-discord-zoom-teams/": {
-  "hash": "a0289766c4de7d81b6d7083dad61a87d",
+  "hash": "89a203d1fd1ac8edca51fd98673cdd62",
   "date": "2026-11-19"
  },
  "/he/guides/microphone-not-working-windows/": {
-  "hash": "fdb6daeff905afa45605ee521ab4b6c3",
+  "hash": "f096f186c4679935baefed20f6312073",
   "date": "2026-11-19"
  },
  "/he/guides/mouse-double-clicking/": {
-  "hash": "ec46fdc1929b16c03e8edce3c9c4701a",
+  "hash": "c83e1bb972ee4aa88003f2922e5ce0ed",
   "date": "2026-11-19"
  },
  "/he/guides/no-sound-speakers-headphones/": {
-  "hash": "3518afa5a1807e6d489b440a6ff7b486",
+  "hash": "310fd45f69bbac3674e4c8e2bcbf5e1a",
   "date": "2026-11-19"
  },
  "/he/guides/phone-mic-not-working/": {
-  "hash": "fbe5e1abd8a25aacb4ad12dfa4c59325",
+  "hash": "bf06427c95a0dac97fc75b79da435a97",
   "date": "2026-11-19"
  },
  "/he/guides/webcam-not-working/": {
-  "hash": "dda5e76c78369ffc983dc7bbda7ce8c7",
+  "hash": "2dc70f74ea00c9d08ab1777e852b9e17",
   "date": "2026-11-19"
  },
  "/he/headphone-test/": {
-  "hash": "a56b714c9477a147d73328c48b2226f8",
+  "hash": "8702bd76aa4cffbf6d82d3afa9cfc5cb",
   "date": "2026-11-19"
  },
  "/he/hearing-test/": {
-  "hash": "8aee0e63f5990604aaa4e9a13c066294",
+  "hash": "de9f8e1a91cf77228762178196d65d47",
   "date": "2026-11-19"
  },
  "/he/iphone-mic-test/": {
-  "hash": "639fe0998ef90bcb3c5fd5d2c72af303",
+  "hash": "4eddf6592d3b7fc82e7d1c42205a5700",
   "date": "2026-11-19"
  },
  "/he/keyboard-test/": {
-  "hash": "0954f91efd91434c6000fb1758cef23b",
+  "hash": "b121f840d05140685ef63e712f01d6ae",
   "date": "2026-11-19"
  },
  "/he/mic-test/": {
-  "hash": "879c5d6dbb937682c6593d83511e7df9",
+  "hash": "0f7107a55eb9129e6918f1c5e143375d",
   "date": "2026-11-19"
  },
  "/he/mouse-test/": {
-  "hash": "935763e839812cabaaf3fe1588aa6a00",
+  "hash": "138edbccf157e7bcdeffbe68acbd85b1",
   "date": "2026-11-19"
  },
  "/he/reaction-time-test/": {
-  "hash": "d6ab024aeb291f248bd1f665df43e610",
+  "hash": "4f5d30cbf602fa2867bb510edfb84d00",
   "date": "2026-11-19"
  },
  "/he/refresh-rate-test/": {
-  "hash": "0fd86a4f92b413aa40fce853bf36cbeb",
+  "hash": "f9d8b1cd289054d0821d7589538e09cd",
   "date": "2026-11-19"
  },
  "/he/speaker-test/": {
-  "hash": "274716006e8629e36c55885f5fc4c9c1",
+  "hash": "6f24be482431a8eddba845d126a3e51d",
   "date": "2026-11-19"
  },
  "/he/typing-test/": {
-  "hash": "fafe1c2cc272f2dee96ef7f6cb6e9480",
+  "hash": "2ebc16f77371a068434eb233334d93a7",
   "date": "2026-11-19"
  },
  "/he/voice-recorder/": {
-  "hash": "546d4f3c37cb24b891caa5903c704467",
+  "hash": "1bc47d2b60cbd0e56317d52c664dc93b",
   "date": "2026-11-19"
  },
  "/he/water-eject/": {
-  "hash": "cc15bb042b9054e58035a03efd0b9e3e",
+  "hash": "17d6cd9246c0555716f3773ffded89dd",
   "date": "2026-11-19"
  },
  "/he/webcam-test/": {
-  "hash": "dd6d4189c38254854b34fabb59e25547",
+  "hash": "a85d93404b5f82515621a4e2f71657e5",
   "date": "2026-11-19"
  },
  "/he/zoom-mic-test/": {
-  "hash": "0860db3e0bd2874b3639f95617001f8d",
+  "hash": "a146ef600317bebeb5b6a02ad8db40f1",
   "date": "2026-11-19"
  },
  "/headphone-test/": {
-  "hash": "b323bce6559ada8a5fbede646fa45a40",
+  "hash": "51aee7fb655c36a6cc8e03788bf1c518",
   "date": "2026-11-19"
  },
  "/hearing-test/": {
-  "hash": "82872da030a1538317e87b307d096231",
+  "hash": "18c0a31087588210b56b73bb70025120",
   "date": "2026-11-19"
  },
  "/hi/": {
-  "hash": "2906989a78a0d75a2c2c55884563b6ae",
+  "hash": "6a281541adf090327c2483b5827f6047",
   "date": "2026-11-19"
  },
  "/hi/airpods-mic-test/": {
-  "hash": "edf2dc8546b2be360fbaa32c59188cf2",
+  "hash": "dcb917c3941b4c4e281b0483935b17c9",
   "date": "2026-11-19"
  },
  "/hi/android-mic-test/": {
-  "hash": "037788d1cb7ad549546d7394de6652f4",
+  "hash": "2f08e8421f3af23d9d4fb4414e284f9f",
   "date": "2026-11-19"
  },
  "/hi/cps-test/": {
-  "hash": "bbc7fe3adf55edc007c4f5902c01da32",
+  "hash": "aa6140db97fb96ee3439317a38467424",
   "date": "2026-11-19"
  },
  "/hi/dead-pixel-test/": {
-  "hash": "00b4ce9728a049038f2a6411e5134d84",
+  "hash": "6b7ff41803fb9eaf2a29010a2d8e2367",
   "date": "2026-11-19"
  },
  "/hi/decibel-meter/": {
-  "hash": "1f7f820a4c31895322193e16ced380ef",
+  "hash": "596b9f65e171e01ab2b1b2e5fb9ce5e0",
   "date": "2026-11-19"
  },
  "/hi/discord-mic-test/": {
-  "hash": "5b8c89df073ca7091eaae6f0996812ca",
+  "hash": "004016aebcab7c2e170d6fbdb82f800a",
   "date": "2026-11-19"
  },
  "/hi/gamepad-test/": {
-  "hash": "8c28a78f082ef81b337dd403fca14547",
+  "hash": "439f3f0eb48fcf6e7ecfed589415ba82",
   "date": "2026-11-19"
  },
  "/hi/guides/": {
-  "hash": "77103c73a25c8fbe39900cfeb716eec3",
+  "hash": "d7519cf4395285b2e839dbbde6fb6dbf",
   "date": "2026-11-19"
  },
  "/hi/guides/dead-pixel-stuck-pixel-fix/": {
-  "hash": "93be689e47f8ae13ec670a2dabb7ec1d",
+  "hash": "5e737b02cef6e337172643f0ed7b03bd",
   "date": "2026-11-19"
  },
  "/hi/guides/keyboard-keys-not-working/": {
-  "hash": "81523673931a42ded5c63f78c86556cd",
+  "hash": "fe09994e28a68f630a4439136a34699d",
   "date": "2026-11-19"
  },
  "/hi/guides/mic-camera-not-working-mac/": {
-  "hash": "ac2775727289999492cf138446b41a5d",
+  "hash": "7d1d8ca034dc2dd71179d0f90fc08aac",
   "date": "2026-11-19"
  },
  "/hi/guides/mic-not-working-discord-zoom-teams/": {
-  "hash": "dfb0d81dbaaba897d0c7d0e5fb6269bb",
+  "hash": "c96a482d1d906fc89a8b7b213e969cb2",
   "date": "2026-11-19"
  },
  "/hi/guides/microphone-not-working-windows/": {
-  "hash": "2f1fa4d4790c51c20e4f359ac53247ea",
+  "hash": "06ddd6a5aee1bd38cccaae12733bfb56",
   "date": "2026-11-19"
  },
  "/hi/guides/mouse-double-clicking/": {
-  "hash": "477ba670703050c9a540ee9e2f0eb415",
+  "hash": "7d4fca1ca3d7f4d00f03a544bb0901c2",
   "date": "2026-11-19"
  },
  "/hi/guides/no-sound-speakers-headphones/": {
-  "hash": "82ac1d54a2a9463ad7f8e49b0eef5ca4",
+  "hash": "ae44cabc7d4e34627699b6cff0a90aea",
   "date": "2026-11-19"
  },
  "/hi/guides/phone-mic-not-working/": {
-  "hash": "b51bba9814a6e395a7fb7669aa466412",
+  "hash": "cff081e75a5364a8ecffb914dd0538b4",
   "date": "2026-11-19"
  },
  "/hi/guides/webcam-not-working/": {
-  "hash": "ac12d6c45c841db4f801c37d048b8282",
+  "hash": "25c131b0822187aeb33f1f4fda66eeb4",
   "date": "2026-11-19"
  },
  "/hi/headphone-test/": {
-  "hash": "108e9f0bdef470584b3f81958fdd6e77",
+  "hash": "3766f215cf320bf54f4b2db864ccbe59",
   "date": "2026-11-19"
  },
  "/hi/hearing-test/": {
-  "hash": "ecf6ac61d09a65a3212074d3b5a510ea",
+  "hash": "2295c3a4d05897bb172b43ffa66b9255",
   "date": "2026-11-19"
  },
  "/hi/iphone-mic-test/": {
-  "hash": "36706278e3f749eaf86a04cec494e2a4",
+  "hash": "95aaa8455aa26da58095766e71c7538b",
   "date": "2026-11-19"
  },
  "/hi/keyboard-test/": {
-  "hash": "b00c2ce0e9466adc0b96d390a9fa885c",
+  "hash": "8cb254458e621cd95d9a4b66ad23907e",
   "date": "2026-11-19"
  },
  "/hi/mic-test/": {
-  "hash": "be4fa091f5560c24c237797ce8033924",
+  "hash": "3c950f6f01b9305b267f6262e421734e",
   "date": "2026-11-19"
  },
  "/hi/mouse-test/": {
-  "hash": "f850f237961e8c22c79d122a4b48c9bd",
+  "hash": "77ec234e5dec41aa7d002bb8c362aade",
   "date": "2026-11-19"
  },
  "/hi/reaction-time-test/": {
-  "hash": "9e7e9829c1ef917bbc26f7d058adf43c",
+  "hash": "ff020a89728a46f63d7fba5d417892f5",
   "date": "2026-11-19"
  },
  "/hi/refresh-rate-test/": {
-  "hash": "165b48810a9dafaec2d609abce87e563",
+  "hash": "1c1ed3dc9d7b2a2775135a21415dfb61",
   "date": "2026-11-19"
  },
  "/hi/speaker-test/": {
-  "hash": "36b45cc468faf70121194a8bc13ffce1",
+  "hash": "5f44ab84b328e281a4714517c055baf6",
   "date": "2026-11-19"
  },
  "/hi/typing-test/": {
-  "hash": "0b9019ecc735a7811f43f4808e70feb3",
+  "hash": "02741f156b48d851a1b155c5cbb649d3",
   "date": "2026-11-19"
  },
  "/hi/voice-recorder/": {
-  "hash": "a6174add9132ad0127e616ec39ff93fd",
+  "hash": "c7344eb788c609d06b70ff9fbc41550c",
   "date": "2026-11-19"
  },
  "/hi/water-eject/": {
-  "hash": "309d18e22121f11daabafd57df6efb97",
+  "hash": "16d04658ca4797913a5df8dad90be1e4",
   "date": "2026-11-19"
  },
  "/hi/webcam-test/": {
-  "hash": "1080ccc385612844b993ffb07a9f7d0d",
+  "hash": "b3121249c3585c2c060495816bf84d17",
   "date": "2026-11-19"
  },
  "/hi/zoom-mic-test/": {
-  "hash": "6cdba1d9753ff1947a1d5962167c773d",
+  "hash": "2a05b4619a74d658a6505d69672ac2d5",
   "date": "2026-11-19"
  },
  "/id/": {
-  "hash": "c9894eef64a3ef20590601b5334c1bbf",
+  "hash": "20ffb19c4cef7c71bcecc0784404ae03",
   "date": "2026-11-19"
  },
  "/id/airpods-mic-test/": {
-  "hash": "132b0a8c5baf29e88b55f57766c0fd3a",
+  "hash": "64b8416b38b87fc612386073a66e1e4a",
   "date": "2026-11-19"
  },
  "/id/android-mic-test/": {
-  "hash": "1c5a56193b981e1d349bd14a3c38d048",
+  "hash": "f7d4daec8d7863f3841a9e537733e887",
   "date": "2026-11-19"
  },
  "/id/cps-test/": {
-  "hash": "815c9bfd9188f8455c3adee334e07daf",
+  "hash": "5eaf9ee8274012caa745752fe682a89c",
   "date": "2026-11-19"
  },
  "/id/dead-pixel-test/": {
-  "hash": "ab49171e4badd997a9dcb6a4cefe73ad",
+  "hash": "1d2e103bbf655c58658eb12a82793cc8",
   "date": "2026-11-19"
  },
  "/id/decibel-meter/": {
-  "hash": "c26403757e6db541a293e483e850f232",
+  "hash": "7e6907398acd0435f8e71698a23ded56",
   "date": "2026-11-19"
  },
  "/id/discord-mic-test/": {
-  "hash": "8eb0b7d7e4eabe331e128699f85de46e",
+  "hash": "df2ca0c6319c639307cd263f6c0d307f",
   "date": "2026-11-19"
  },
  "/id/gamepad-test/": {
-  "hash": "1dce3399683995e77cf1e731d9f415d1",
+  "hash": "15a1cfa34829762383d488bc67387d91",
   "date": "2026-11-19"
  },
  "/id/guides/": {
-  "hash": "49f62a6cfaa5486f1a3bad26aee75b26",
+  "hash": "5a370dcfe803de3524925d1b485ff887",
   "date": "2026-11-19"
  },
  "/id/guides/dead-pixel-stuck-pixel-fix/": {
-  "hash": "a7ddfbf8e859d2899485230bebc192c4",
+  "hash": "60437bf45d94665e74c34ff953b71e88",
   "date": "2026-11-19"
  },
  "/id/guides/keyboard-keys-not-working/": {
-  "hash": "2ed76f46babe493043141b168ef12780",
+  "hash": "25e42d0ffd9c2a6602d3072825982cc0",
   "date": "2026-11-19"
  },
  "/id/guides/mic-camera-not-working-mac/": {
-  "hash": "2a9f41d79ecdcc3ca32bdd8e6c6c0428",
+  "hash": "f4a773e282a41c4f23cb5d86bd3e1021",
   "date": "2026-11-19"
  },
  "/id/guides/mic-not-working-discord-zoom-teams/": {
-  "hash": "0dc190255fcea4d3a6cce1689710bef8",
+  "hash": "534c41f0c40a5d629f1b6ff6419d5c7d",
   "date": "2026-11-19"
  },
  "/id/guides/microphone-not-working-windows/": {
-  "hash": "042737802131c9d91f38a4e623dd3875",
+  "hash": "33f585de3b891d2013b7fcc2edc07f7a",
   "date": "2026-11-19"
  },
  "/id/guides/mouse-double-clicking/": {
-  "hash": "4012ecf38ab196307322ee45ffc01f5e",
+  "hash": "9f12bd5618ae97e4eb676beebafa765f",
   "date": "2026-11-19"
  },
  "/id/guides/no-sound-speakers-headphones/": {
-  "hash": "823e155b3da61d086d21da03f4dd0656",
+  "hash": "208e0808ece0f739dc73de977fabea68",
   "date": "2026-11-19"
  },
  "/id/guides/phone-mic-not-working/": {
-  "hash": "1ce507f064ada43da9b94fc601551c90",
+  "hash": "37fdaa7c8c9cd1f28181ce3577ce039d",
   "date": "2026-11-19"
  },
  "/id/guides/webcam-not-working/": {
-  "hash": "3a31f36bc12d1a768b4dbfd7167bf036",
+  "hash": "febe94f44b497de650ac3f146a4d5610",
   "date": "2026-11-19"
  },
  "/id/headphone-test/": {
-  "hash": "9320984436ebd31f89e3cab77dcb587c",
+  "hash": "d8a0a17306ac284a66236fd868b04572",
   "date": "2026-11-19"
  },
  "/id/hearing-test/": {
-  "hash": "ae2ce68ccc10fd57bf73e5c7e39a8b3d",
+  "hash": "c1dad87f8540e484bcb4cf6e401d9c17",
   "date": "2026-11-19"
  },
  "/id/iphone-mic-test/": {
-  "hash": "5309a8ddfdd39a96b64452858e294a56",
+  "hash": "a818d3b89253338f97d566969f836216",
   "date": "2026-11-19"
  },
  "/id/keyboard-test/": {
-  "hash": "594136c34be0488fcd28bc7993e981fe",
+  "hash": "83d3ea9801dfadd2250b2175728f65e3",
   "date": "2026-11-19"
  },
  "/id/mic-test/": {
-  "hash": "a735f083eeb56494e5f86d1e4e9b01fd",
+  "hash": "d66d6f63673f2fedd7f3e314dd181817",
   "date": "2026-11-19"
  },
  "/id/mouse-test/": {
-  "hash": "59c5741de6af46a2c2bdc518156a2dbf",
+  "hash": "8cc3f2ce31be5fe4da9eebe6f78ec046",
   "date": "2026-11-19"
  },
  "/id/reaction-time-test/": {
-  "hash": "cd983e3dd97f5ec99ecab3f6887d0108",
+  "hash": "79822a3140e2751700bbf2ea4b105296",
   "date": "2026-11-19"
  },
  "/id/refresh-rate-test/": {
-  "hash": "d33a5e96142884ebe0ed2737b1b32368",
+  "hash": "1c05514c0351fb5b373d198c18923d94",
   "date": "2026-11-19"
  },
  "/id/speaker-test/": {
-  "hash": "845e07b6356316e7e5d2c23115098f35",
+  "hash": "777e46091f9a70365d3eea66a2dac09e",
   "date": "2026-11-19"
  },
  "/id/typing-test/": {
-  "hash": "da8d458a3445e3820fc0839d9ab032fa",
+  "hash": "e6ffe2ca29c93a2db548419a529c8051",
   "date": "2026-11-19"
  },
  "/id/voice-recorder/": {
-  "hash": "44f4c961bb08da30b0c7e9ce0520996d",
+  "hash": "040e78984908ec2e0880f7b4c81bbf4a",
   "date": "2026-11-19"
  },
  "/id/water-eject/": {
-  "hash": "65e311c854670a5157cc64e83b5ee80b",
+  "hash": "8c5be04d9d15750ca498950b0f39edd6",
   "date": "2026-11-19"
  },
  "/id/webcam-test/": {
-  "hash": "e5e5113f5ba48864a10c280980dc8897",
+  "hash": "f2ba18927cb02f54335af899a84d062f",
   "date": "2026-11-19"
  },
  "/id/zoom-mic-test/": {
-  "hash": "a5be5f81370f8dceb6eb8d8accf334c6",
+  "hash": "5cd282658377c166d3bf16b6cc17fcd0",
   "date": "2026-11-19"
  },
  "/iphone-mic-test/": {
-  "hash": "ec5ed809ebe14c84168d6b7e5f3914ea",
+  "hash": "ac55c431f1fc68cabc838ec037da1b13",
   "date": "2026-11-19"
  },
  "/it/": {
-  "hash": "2373622bc312880635ec0b9632d8dc0b",
+  "hash": "8fe7c88f5441ea44f59c40170701c257",
   "date": "2026-11-19"
  },
  "/it/airpods-mic-test/": {
-  "hash": "4a3d3bd069619944ec4329f5d89f43a5",
+  "hash": "c1984291badb361bb207fdd197e8dc3e",
   "date": "2026-11-19"
  },
  "/it/android-mic-test/": {
-  "hash": "cc436f6b61bc24649a8a02dcc881e1a2",
+  "hash": "0ae88cb49070cd3177652e846c38e60c",
   "date": "2026-11-19"
  },
  "/it/cps-test/": {
-  "hash": "eaa09aeebeeb7240458b9cac9d9099c2",
+  "hash": "5d89c3ee4938640890be78676e290dcb",
   "date": "2026-11-19"
  },
  "/it/dead-pixel-test/": {
-  "hash": "48f73e12b7e214b8f967ab71d039faba",
+  "hash": "ca73dd319d993a57f1c96c64a8746f4d",
   "date": "2026-11-19"
  },
  "/it/decibel-meter/": {
-  "hash": "494c9d458f35a9052d925ddafc4c0d20",
+  "hash": "b2d4bfd68108e5bc14a226ca7af7cf77",
   "date": "2026-11-19"
  },
  "/it/discord-mic-test/": {
-  "hash": "cad5b7e49c5d80801eb7a6f14cfecc5a",
+  "hash": "2ce04db80834752f89b30cd85e0461c9",
   "date": "2026-11-19"
  },
  "/it/gamepad-test/": {
-  "hash": "1c62efd381f2d251b5da6a223279b4e0",
+  "hash": "96f5c188ee18737ad0a8a462a1c1c8c6",
   "date": "2026-11-19"
  },
  "/it/guides/": {
-  "hash": "2f35ef29efb5f00fc3751201fe9f0ad4",
+  "hash": "930601848f9a82ce77f29ff9cd5086eb",
   "date": "2026-11-19"
  },
  "/it/guides/dead-pixel-stuck-pixel-fix/": {
-  "hash": "5f3d4e5bbc1d615c0b25b80b66666ae0",
+  "hash": "1021320aed3665197f57c04b62479995",
   "date": "2026-11-19"
  },
  "/it/guides/keyboard-keys-not-working/": {
-  "hash": "08c46d5828d735b186dd9ba87f9e963a",
+  "hash": "bd1da0cebd9e2eec1cbf0c34b66e34ec",
   "date": "2026-11-19"
  },
  "/it/guides/mic-camera-not-working-mac/": {
-  "hash": "b605019d86677371d6e4388a604a7549",
+  "hash": "2904b32c248acfe57102b9b29da8814e",
   "date": "2026-11-19"
  },
  "/it/guides/mic-not-working-discord-zoom-teams/": {
-  "hash": "54268b33d39f32f1d3302732bea2ea77",
+  "hash": "bfac4b9e573aff93ff75d17738491d59",
   "date": "2026-11-19"
  },
  "/it/guides/microphone-not-working-windows/": {
-  "hash": "05e074c94f07445186f1596daf7a96e3",
+  "hash": "7224fec03adfd80eba7919e421d3ea2d",
   "date": "2026-11-19"
  },
  "/it/guides/mouse-double-clicking/": {
-  "hash": "4741b6d3148172b1b2fe63f027ee0954",
+  "hash": "b993791a6b431241fb6a15576195e5d6",
   "date": "2026-11-19"
  },
  "/it/guides/no-sound-speakers-headphones/": {
-  "hash": "b763e7c0594d0aab9703ef93eaddc398",
+  "hash": "7a573ac67748d93c63ae0acfbef39a21",
   "date": "2026-11-19"
  },
  "/it/guides/phone-mic-not-working/": {
-  "hash": "b544f3f47815d480670753d6b750f1ca",
+  "hash": "d62e4fb704c8fe7aee95d2a40f777680",
   "date": "2026-11-19"
  },
  "/it/guides/webcam-not-working/": {
-  "hash": "f881316d36b0f43e70d98d325468b513",
+  "hash": "3c34ba68325cc9ae801e71a6ae06af7f",
   "date": "2026-11-19"
  },
  "/it/headphone-test/": {
-  "hash": "db8a5d8a9042bd51f1b2a46a707afb7a",
+  "hash": "440922070319ca6566e490645618c7a1",
   "date": "2026-11-19"
  },
  "/it/hearing-test/": {
-  "hash": "af1f50081fc47e0e980b48a6b3770e30",
+  "hash": "84b410b5df9da56b30a1b062a2c31f85",
   "date": "2026-11-19"
  },
  "/it/iphone-mic-test/": {
-  "hash": "79e4c051ee50e89684a2fc31f5b72e45",
+  "hash": "9e4ca7c0ee185817eda1a0d141c41f2b",
   "date": "2026-11-19"
  },
  "/it/keyboard-test/": {
-  "hash": "1879a7c0e9839f332ff5adb9484860ae",
+  "hash": "45b13944c7222d1fdbfd8cf5f7064cb7",
   "date": "2026-11-19"
  },
  "/it/mic-test/": {
-  "hash": "41a0662d392bca5ff2c8fdcba8eaf50a",
+  "hash": "8b742802def06187335b51682841d3d5",
   "date": "2026-11-19"
  },
  "/it/mouse-test/": {
-  "hash": "1cc577f5f2192b5004219cc7aa417d93",
+  "hash": "4dd2b4e1f25c7f1524f7c814d3dafe1d",
   "date": "2026-11-19"
  },
  "/it/reaction-time-test/": {
-  "hash": "eff7e58a0a24580a1eedfbdb9e8bb746",
+  "hash": "f03760fa7aa2cec66fdc9f4a26b0455c",
   "date": "2026-11-19"
  },
  "/it/refresh-rate-test/": {
-  "hash": "89a238fb719d3e68834e3abf9a4e7a73",
+  "hash": "620e26e6596fac4116ba6f43a97afaed",
   "date": "2026-11-19"
  },
  "/it/speaker-test/": {
-  "hash": "e53f3bb9ebbbb59fd3425083033c80ca",
+  "hash": "69a8a8d1c4f36319f796b47e19965449",
   "date": "2026-11-19"
  },
  "/it/typing-test/": {
-  "hash": "2d616cc0a6d21a3ac33c4e3f76b2b62a",
+  "hash": "a247ae3b6d5f69d5371e61396cbcff68",
   "date": "2026-11-19"
  },
  "/it/voice-recorder/": {
-  "hash": "c9a50e6f67853b1934a918aa93b4b278",
+  "hash": "465fb10d13ce1692e890726d151f2dda",
   "date": "2026-11-19"
  },
  "/it/water-eject/": {
-  "hash": "bd655761acd96c3f178937a2e94397a9",
+  "hash": "15dd2358c0a25613b0a7986ae70281af",
   "date": "2026-11-19"
  },
  "/it/webcam-test/": {
-  "hash": "cd751a2afc321bfd43bf404569bad779",
+  "hash": "140f1d1f0d9c982ff74cc8f149af9991",
   "date": "2026-11-19"
  },
  "/it/zoom-mic-test/": {
-  "hash": "6b143f35bd8ef652e46a8729e47304e8",
+  "hash": "d6995ee950c1cd3f57d0a576e2abbc19",
   "date": "2026-11-19"
  },
  "/ja/": {
-  "hash": "8ab47edd7412d6a0caee3501ea2b11c0",
+  "hash": "aa8e37b53f481e7450d256608a65c3eb",
   "date": "2026-11-19"
  },
  "/ja/airpods-mic-test/": {
-  "hash": "13d97fb236491e5bd034131051ec86a8",
+  "hash": "b3e7cfa1c5cd58cd0afa497ebebfd2d3",
   "date": "2026-11-19"
  },
  "/ja/android-mic-test/": {
-  "hash": "d14e00970b60e2feff8555c2452240a8",
+  "hash": "28947e61ee0a9dc5ac6b7b4dbb88edad",
   "date": "2026-11-19"
  },
  "/ja/cps-test/": {
-  "hash": "9c3f16b6203a07b399335f724ff375d2",
+  "hash": "fbd1838ee59d18696d186400484f44f3",
   "date": "2026-11-19"
  },
  "/ja/dead-pixel-test/": {
-  "hash": "dbcfa8bd0415c016665f8860e25b2ad2",
+  "hash": "6ac6ea0d192d8c2c5e849ac58af536bc",
   "date": "2026-11-19"
  },
  "/ja/decibel-meter/": {
-  "hash": "7fa3b96131ea8eb0ab52b9e3fc30dfd9",
+  "hash": "f36776e5904d1376d69ef24b61f29ae1",
   "date": "2026-11-19"
  },
  "/ja/discord-mic-test/": {
-  "hash": "babfabd57fde5fc76682dbdfe0a0a6b2",
+  "hash": "c3096179a2b9e6304fd61588e2bb18d3",
   "date": "2026-11-19"
  },
  "/ja/gamepad-test/": {
-  "hash": "0e62e833678e2b67d5e44ac72128d67d",
+  "hash": "96cad565f577f10df7c33249af4cac55",
   "date": "2026-11-19"
  },
  "/ja/guides/": {
-  "hash": "ae557c001bae69bcef4916717d5ce2ca",
+  "hash": "3512721801f1c828caa5568822bc7bdb",
   "date": "2026-11-19"
  },
  "/ja/guides/dead-pixel-stuck-pixel-fix/": {
-  "hash": "270e1dc3e9bb413b692217a255617c80",
+  "hash": "936ad4d273b1b42116b18ca50412c9d3",
   "date": "2026-11-19"
  },
  "/ja/guides/keyboard-keys-not-working/": {
-  "hash": "5fa6ddb8f72f30094f4ea41952a09216",
+  "hash": "5691727b9f705fda26f981a6b9460b4a",
   "date": "2026-11-19"
  },
  "/ja/guides/mic-camera-not-working-mac/": {
-  "hash": "5c1c7416bdcdd7c5da5c875f366daf9f",
+  "hash": "3da11e3a792d164fb44f2a8d0c13012c",
   "date": "2026-11-19"
  },
  "/ja/guides/mic-not-working-discord-zoom-teams/": {
-  "hash": "7020c55e9c6dfba3ade3a0dce4800935",
+  "hash": "b1f19523ef98f0f178e01ba9af2c9c15",
   "date": "2026-11-19"
  },
  "/ja/guides/microphone-not-working-windows/": {
-  "hash": "3e2c94fb1bb8dde52e2c05b1270e8c19",
+  "hash": "615729e7644d1c0304d6d22c358a4013",
   "date": "2026-11-19"
  },
  "/ja/guides/mouse-double-clicking/": {
-  "hash": "b437df8aba151e257d8bf4da7b0d7e54",
+  "hash": "573d0034143074650bec26b36625755a",
   "date": "2026-11-19"
  },
  "/ja/guides/no-sound-speakers-headphones/": {
-  "hash": "c7fdec22874ddfefd6dde640e9e1f5a7",
+  "hash": "2541d3d140c928e94cf0ca056cf724b0",
   "date": "2026-11-19"
  },
  "/ja/guides/phone-mic-not-working/": {
-  "hash": "7610bee6a1d4a741165c82603f29c516",
+  "hash": "dc020faaaa87279afa2aba23f272f907",
   "date": "2026-11-19"
  },
  "/ja/guides/webcam-not-working/": {
-  "hash": "61bb872b017292cd9a48fdb75e04fa98",
+  "hash": "9134261fff78ea72a674adb971f94fdf",
   "date": "2026-11-19"
  },
  "/ja/headphone-test/": {
-  "hash": "538f2255c442f045678696fa91d15733",
+  "hash": "e8097135f15cafdcfbd43be81ec02ea8",
   "date": "2026-11-19"
  },
  "/ja/hearing-test/": {
-  "hash": "019f9ccb0df007c248adac01eb0314f6",
+  "hash": "0b5fe2c12f689849126f463be18ad9a7",
   "date": "2026-11-19"
  },
  "/ja/iphone-mic-test/": {
-  "hash": "4524cf5db3bd7f8e73259ab672040f00",
+  "hash": "a1757c014678e3513dd183de7f25f306",
   "date": "2026-11-19"
  },
  "/ja/keyboard-test/": {
-  "hash": "b0b7f550a54f23873d0c480936fb4f04",
+  "hash": "bb8eb8a557759d0c6a72b94c34fbe108",
   "date": "2026-11-19"
  },
  "/ja/mic-test/": {
-  "hash": "c6c942a967af03772b4d42d6c32887a9",
+  "hash": "0e858e838bef4d87453ed9a0b93bce42",
   "date": "2026-11-19"
  },
  "/ja/mouse-test/": {
-  "hash": "4ce379eff63e12ce9061958847f71952",
+  "hash": "01751bd800340581c800bdc81e46263a",
   "date": "2026-11-19"
  },
  "/ja/reaction-time-test/": {
-  "hash": "6614d908cf5c9b15270135cf6068c7de",
+  "hash": "4834978bca08334c600b8eba74c6905b",
   "date": "2026-11-19"
  },
  "/ja/refresh-rate-test/": {
-  "hash": "0f4215c520d2d46d1608db76e0ce4e51",
+  "hash": "c426354742d4eae9122fde4c52978bfa",
   "date": "2026-11-19"
  },
  "/ja/speaker-test/": {
-  "hash": "da9adb71ebf2f9ec7c69f80e66fe9c11",
+  "hash": "9d451a264710ae7e738be13e62c11fdb",
   "date": "2026-11-19"
  },
  "/ja/typing-test/": {
-  "hash": "747dcc4ce27773e5982719def9e5f161",
+  "hash": "4869a6743d85941f8ff0b838e3273dc9",
   "date": "2026-11-19"
  },
  "/ja/voice-recorder/": {
-  "hash": "5f31626c200028a2d5f97e44be5dce63",
+  "hash": "bb1456c3b1899a709392380cc7e1edc5",
   "date": "2026-11-19"
  },
  "/ja/water-eject/": {
-  "hash": "ee2f6cb3909647fe7e862717f36c9c6f",
+  "hash": "e6ae00092c768d10956f805f14b91ecf",
   "date": "2026-11-19"
  },
  "/ja/webcam-test/": {
-  "hash": "ef046080b59a6b927a4dd17bd1cb7c76",
+  "hash": "64e965ac4aaa1cfefd3e577566bb986a",
   "date": "2026-11-19"
  },
  "/ja/zoom-mic-test/": {
-  "hash": "e5e6cb61b468abeeb2b26e876b2ccc5d",
+  "hash": "2391757eeecb8bcc9a7175eb7cf963b2",
   "date": "2026-11-19"
  },
  "/keyboard-test/": {
-  "hash": "931e6d2a54ebe03a679b61173802a656",
+  "hash": "91fa5cd56184e518a51e6e3e28566ed4",
   "date": "2026-11-19"
  },
  "/mic-test/": {
-  "hash": "64849a062b721a782b4fc73745c8fb85",
+  "hash": "d9e0c0ab76f716b6d001b9044a456a7f",
   "date": "2026-11-19"
  },
  "/mouse-test/": {
-  "hash": "78c58ea220028dcdb0ba94bd48cd5dfc",
+  "hash": "32832cb99a2eaff15d60add781ea4dbb",
   "date": "2026-11-19"
  },
  "/privacy/": {
-  "hash": "161a4b0fdc7a926b0b3b55580a243627",
+  "hash": "9877798f2fb34bda7b70d7b02c825adf",
   "date": "2026-11-19"
  },
  "/pt/": {
-  "hash": "423c25f99e32e62efabb28965dad14be",
+  "hash": "fe30457db47751e6e8beb006b626324b",
   "date": "2026-11-19"
  },
  "/pt/airpods-mic-test/": {
-  "hash": "4b412e58f0b9a6742d3fdaff05cf4cce",
+  "hash": "c6f6fab9adee3458d6e1e220e6a53742",
   "date": "2026-11-19"
  },
  "/pt/android-mic-test/": {
-  "hash": "7b40da050ae01e9b71a0a53edee87ded",
+  "hash": "2c3191bf424852147103e0fb080d4da7",
   "date": "2026-11-19"
  },
  "/pt/cps-test/": {
-  "hash": "2787609c8462342dee6a84cdab5213ed",
+  "hash": "f0245c35db0ded19294c3c787b04c535",
   "date": "2026-11-19"
  },
  "/pt/dead-pixel-test/": {
-  "hash": "642c7fb7bec08e27de3199ac7bdda5df",
+  "hash": "61032bb4dad8138ac795ffe9fca805c3",
   "date": "2026-11-19"
  },
  "/pt/decibel-meter/": {
-  "hash": "14a1640cbc33035d217f78708025485e",
+  "hash": "07c7fa13362df43c67efbe60e8fffc52",
   "date": "2026-11-19"
  },
  "/pt/discord-mic-test/": {
-  "hash": "1f38519e0c892dc093c49488fd971d6c",
+  "hash": "fca79ce11c7017b97491ef3b24bc1c7d",
   "date": "2026-11-19"
  },
  "/pt/gamepad-test/": {
-  "hash": "66141ae1d16d9e5dc2a89a5f1bab471b",
+  "hash": "0f6ce007cd0094920b6985b498e2eb5c",
   "date": "2026-11-19"
  },
  "/pt/guides/": {
-  "hash": "517d46a9be968654624d159af545050a",
+  "hash": "60afc9a28d543ee799cc68610cb8a963",
   "date": "2026-11-19"
  },
  "/pt/guides/dead-pixel-stuck-pixel-fix/": {
-  "hash": "3055d6497a2e70dcf45e205aae9100c5",
+  "hash": "d20bc38f775bec29032be959b6f3db0c",
   "date": "2026-11-19"
  },
  "/pt/guides/keyboard-keys-not-working/": {
-  "hash": "05fca9d89a104f2d40df1f4815e2ba57",
+  "hash": "018b1b42071e2cf0fe77c27b4946975f",
   "date": "2026-11-19"
  },
  "/pt/guides/mic-camera-not-working-mac/": {
-  "hash": "9031a928cb181d44128deb03f52517f1",
+  "hash": "edaad05362330f67f30fe7d29036d1d2",
   "date": "2026-11-19"
  },
  "/pt/guides/mic-not-working-discord-zoom-teams/": {
-  "hash": "2f5be2c2967843c30df6409a75ee7853",
+  "hash": "4003808e71e3df2e5fd6e4d2d3f2c551",
   "date": "2026-11-19"
  },
  "/pt/guides/microphone-not-working-windows/": {
-  "hash": "c7a0f502fe48653c26dbdba6e91245d2",
+  "hash": "fcf7d2d7217bbae1d8598101c3d4db7b",
   "date": "2026-11-19"
  },
  "/pt/guides/mouse-double-clicking/": {
-  "hash": "66516e67b0fd7f256df2fbe4fa9cbfdb",
+  "hash": "1e0e5fcc5d42d853f0999c9a2fb7eaf2",
   "date": "2026-11-19"
  },
  "/pt/guides/no-sound-speakers-headphones/": {
-  "hash": "9edd31b2f8bb3c1fb56fb95a0f1a2dfe",
+  "hash": "23268e7a644b09542c0d0f6c8e9efb01",
   "date": "2026-11-19"
  },
  "/pt/guides/phone-mic-not-working/": {
-  "hash": "90ac4aa450c353a5fe5c262a6ccbe23f",
+  "hash": "2a050724205b8d44d644ed8a5680ee02",
   "date": "2026-11-19"
  },
  "/pt/guides/webcam-not-working/": {
-  "hash": "654002c955a77c312720f9f5a5f641f7",
+  "hash": "4f13b37f9c67172e270f384b467d8076",
   "date": "2026-11-19"
  },
  "/pt/headphone-test/": {
-  "hash": "a974a70a59992a58ff741cb2ae4b2ab7",
+  "hash": "cbc6b29804f36d86e4eb034804480179",
   "date": "2026-11-19"
  },
  "/pt/hearing-test/": {
-  "hash": "127975a2be5350cbef30c1517a609436",
+  "hash": "0400c7666083ddd006b61067c70bbf3a",
   "date": "2026-11-19"
  },
  "/pt/iphone-mic-test/": {
-  "hash": "6db3caf036790e5eaea9c5cfe342b6eb",
+  "hash": "35b9842dc6b5233de96c9b4005ad712b",
   "date": "2026-11-19"
  },
  "/pt/keyboard-test/": {
-  "hash": "e51da028de6497ff97c9a7bc43e1f737",
+  "hash": "3b93cec8f48b2fcba88d964f7e3513db",
   "date": "2026-11-19"
  },
  "/pt/mic-test/": {
-  "hash": "bad27c25a9214caf8dc9a3f7de18e5a0",
+  "hash": "5730b567e86a53a65b7ea95da92f7ead",
   "date": "2026-11-19"
  },
  "/pt/mouse-test/": {
-  "hash": "6c961977fa87434b309b0d4a354c408e",
+  "hash": "0c8e2c8ac3203bfcedccccff7ce35e53",
   "date": "2026-11-19"
  },
  "/pt/reaction-time-test/": {
-  "hash": "07f01b48e59cc453daf84e73c62bb6f5",
+  "hash": "4e6e653cc19fdb34a2a698f433ab2390",
   "date": "2026-11-19"
  },
  "/pt/refresh-rate-test/": {
-  "hash": "2280e260186e2223489a5a39e73cf5f7",
+  "hash": "cef7f10b7226cca15a8fe1bd992c1c18",
   "date": "2026-11-19"
  },
  "/pt/speaker-test/": {
-  "hash": "cbbcb47626d144a2a10fc1531769621a",
+  "hash": "8e05bd6b6db3b810def81af9613e873e",
   "date": "2026-11-19"
  },
  "/pt/typing-test/": {
-  "hash": "114c3653debf81756f75224a0048774b",
+  "hash": "82fb410377ef02c0bdfc6ec278c18b2a",
   "date": "2026-11-19"
  },
  "/pt/voice-recorder/": {
-  "hash": "c815994f12ec983afadba845acdf8c57",
+  "hash": "6914caa0ed13b1a7f3557b9ae7b572be",
   "date": "2026-11-19"
  },
  "/pt/water-eject/": {
-  "hash": "20637044f05f059d06dff81058e061ac",
+  "hash": "f1a5713c62bf9b678e6d3787c6d18284",
   "date": "2026-11-19"
  },
  "/pt/webcam-test/": {
-  "hash": "33e647dcc2966af3fe36a105399589b6",
+  "hash": "7cda366f019d845eded392e33354b398",
   "date": "2026-11-19"
  },
  "/pt/zoom-mic-test/": {
-  "hash": "7c611d3c911686d836b4054d489a5c75",
+  "hash": "9d961f86b18645c8d269f9d7b9daed40",
   "date": "2026-11-19"
  },
  "/reaction-time-test/": {
-  "hash": "9d108e490078f199198631b13f75364c",
+  "hash": "6883ec8392c6c69af958c18c7a760424",
   "date": "2026-11-19"
  },
  "/refresh-rate-test/": {
-  "hash": "4bc9f1e1d68bf64b8ca3ee0a39cc467a",
+  "hash": "37f5977f4ac32c1f53192ccd4317f37b",
   "date": "2026-11-19"
  },
  "/ru/": {
-  "hash": "04ba7abdc3bacba4ba3f0ce003be9f2a",
+  "hash": "c91e30dc01bd7484a1d75a364e767c13",
   "date": "2026-11-19"
  },
  "/ru/airpods-mic-test/": {
-  "hash": "ac7918578f2783adb9e6f390a6588d46",
+  "hash": "fc31e08b0f49e8b4a8d74f4f68613fc3",
   "date": "2026-11-19"
  },
  "/ru/android-mic-test/": {
-  "hash": "78741dacd28a30f393ec24abc6087288",
+  "hash": "f0cbcc61304b255f95e81c1f988c2e83",
   "date": "2026-11-19"
  },
  "/ru/cps-test/": {
-  "hash": "0c1a2294f797f9d6b6927ade04e33bad",
+  "hash": "bceb5f2344d4736784b8476bc2b28b26",
   "date": "2026-11-19"
  },
  "/ru/dead-pixel-test/": {
-  "hash": "c711241a432d4bdc377e96efd568e285",
+  "hash": "057215f229798ba3ca246600971d7f9e",
   "date": "2026-11-19"
  },
  "/ru/decibel-meter/": {
-  "hash": "0cd8762922ea94541833b649fc9629b0",
+  "hash": "3e24cf64e8296fdd1d81d11e65986cdc",
   "date": "2026-11-19"
  },
  "/ru/discord-mic-test/": {
-  "hash": "714cca96b7edc45545aee743e634dcb5",
+  "hash": "1fcc5d1616f08f4dacb1fc7998508f11",
   "date": "2026-11-19"
  },
  "/ru/gamepad-test/": {
-  "hash": "d7a16151da5aba831f8a006b8d0c44f5",
+  "hash": "dde8614c7e22b2524a9a00f46f403132",
   "date": "2026-11-19"
  },
  "/ru/guides/": {
-  "hash": "146b7831bfef09133798b7c30d4c6579",
+  "hash": "34b180af00bc3d6e171e18ed35d832cc",
   "date": "2026-11-19"
  },
  "/ru/guides/dead-pixel-stuck-pixel-fix/": {
-  "hash": "f26cf5782f0bcd18f87e8361a725f7f6",
+  "hash": "f15df1bf05e49db54d8fbf9813b6a69a",
   "date": "2026-11-19"
  },
  "/ru/guides/keyboard-keys-not-working/": {
-  "hash": "cf391f5ed32600546278aa37ca0000e3",
+  "hash": "fb72897d21bae0712636de75ad426769",
   "date": "2026-11-19"
  },
  "/ru/guides/mic-camera-not-working-mac/": {
-  "hash": "591d47c1ccbbb51b49b4f253b51ca5c7",
+  "hash": "5852cd90f5b1539c1c5c833a24c7932f",
   "date": "2026-11-19"
  },
  "/ru/guides/mic-not-working-discord-zoom-teams/": {
-  "hash": "17cd8dd38dc8880ed18c859b3942fc4a",
+  "hash": "1545a5b4296d5a7759be6e05097388ef",
   "date": "2026-11-19"
  },
  "/ru/guides/microphone-not-working-windows/": {
-  "hash": "03e833783fe96fc4cf74fc5431cc16a3",
+  "hash": "a4f268a995c8a8282e04232f4363c524",
   "date": "2026-11-19"
  },
  "/ru/guides/mouse-double-clicking/": {
-  "hash": "f1f83ea1e22bd9808d8e31b07d7bc3ad",
+  "hash": "9c66aaf691d86e8312e58d7493a55be5",
   "date": "2026-11-19"
  },
  "/ru/guides/no-sound-speakers-headphones/": {
-  "hash": "7d7082ef33c84f4da6bc6310bceb28f1",
+  "hash": "8323b91b7eb353081454893620bd1bbe",
   "date": "2026-11-19"
  },
  "/ru/guides/phone-mic-not-working/": {
-  "hash": "e5f9c71c36c60bc1b24c902b901e2160",
+  "hash": "c06be726af314f4449756a08c3eb1693",
   "date": "2026-11-19"
  },
  "/ru/guides/webcam-not-working/": {
-  "hash": "705d958730e19fb47330dba512ab19de",
+  "hash": "ce032459330b9c65bb702b92bfa2b3a0",
   "date": "2026-11-19"
  },
  "/ru/headphone-test/": {
-  "hash": "6577df6ed992a2c1e92a258852de5fae",
+  "hash": "766707ed23b81d5a151f06adc11d6f0c",
   "date": "2026-11-19"
  },
  "/ru/hearing-test/": {
-  "hash": "ce979a2c5bdac9efb5a3f80685b50598",
+  "hash": "3c6ad825f76f7ca035feca7e86dff317",
   "date": "2026-11-19"
  },
  "/ru/iphone-mic-test/": {
-  "hash": "cb91b75b94bd4f0b7d89aaae336add48",
+  "hash": "bfb77c73499516e4a0c74940b21bf4b7",
   "date": "2026-11-19"
  },
  "/ru/keyboard-test/": {
-  "hash": "23de0af4f6a568f4512d89439ba9302b",
+  "hash": "0c216fb13c8690d7a534549a423e34ec",
   "date": "2026-11-19"
  },
  "/ru/mic-test/": {
-  "hash": "31e6ec36983511ffdafe745579309cad",
+  "hash": "d0f1cccff588ac4bfb9d4d35c9dbac66",
   "date": "2026-11-19"
  },
  "/ru/mouse-test/": {
-  "hash": "dd825b39b12aad7f3f92fcdc8ff1b780",
+  "hash": "2436e1f5b76772b6856c68b02b3e3b98",
   "date": "2026-11-19"
  },
  "/ru/reaction-time-test/": {
-  "hash": "3276b62e6b3fad5a3698cad6103a2184",
+  "hash": "2064868916326bd816d6c2da85484468",
   "date": "2026-11-19"
  },
  "/ru/refresh-rate-test/": {
-  "hash": "416a475db5e1e66f65d64d42ff2f6694",
+  "hash": "27c32afb9b984c64aac0c807e85e0f97",
   "date": "2026-11-19"
  },
  "/ru/speaker-test/": {
-  "hash": "ac888f4c8b9fe64ef0d3276fc05cd6e0",
+  "hash": "25474a73c5550cc0720bce0f7ca16f67",
   "date": "2026-11-19"
  },
  "/ru/typing-test/": {
-  "hash": "5409256d57194bd8b16cd7a551a906b5",
+  "hash": "325154fd305cbc7e107f0ce26d521db9",
   "date": "2026-11-19"
  },
  "/ru/voice-recorder/": {
-  "hash": "a1cb3ee958430fbd00e0851e10acb643",
+  "hash": "b307884330e99b60835db8317299d306",
   "date": "2026-11-19"
  },
  "/ru/water-eject/": {
-  "hash": "c9310ff4bd2535112eeef333650be506",
+  "hash": "b17cf6eb74029c4f61a53bd9c08c2fee",
   "date": "2026-11-19"
  },
  "/ru/webcam-test/": {
-  "hash": "f572c069ce907ecb408f275eb4c85ea6",
+  "hash": "6c086a18250b2d95ce23cc9b820c28ca",
   "date": "2026-11-19"
  },
  "/ru/zoom-mic-test/": {
-  "hash": "d596bb67500637f4308be27df749590d",
+  "hash": "eade15f35bc2860abcc50f2073ab22e2",
   "date": "2026-11-19"
  },
  "/speaker-test/": {
-  "hash": "a14e79b497f5dab2cf1f7d2501016e12",
+  "hash": "9f7c207c3471a34e60c83b5e52376d1c",
   "date": "2026-11-19"
  },
  "/tr/": {
-  "hash": "d47c3bbe9c98d63841e8462a12fbd232",
+  "hash": "6d8b6823e1a07c3fc0f8d93b8c921f88",
   "date": "2026-11-19"
  },
  "/tr/airpods-mic-test/": {
-  "hash": "35748c7512a7c1dee0f32d78a3885be3",
+  "hash": "724d171622ceb78b998fb342fd388b1d",
   "date": "2026-11-19"
  },
  "/tr/android-mic-test/": {
-  "hash": "d8f93402f08da8d806091721f9164505",
+  "hash": "aafb5415e666e17d45a728d627638909",
   "date": "2026-11-19"
  },
  "/tr/cps-test/": {
-  "hash": "7d9a55aa02291af7f81e29a5aa97dc20",
+  "hash": "306390bd94298555a6ca8d87c2593120",
   "date": "2026-11-19"
  },
  "/tr/dead-pixel-test/": {
-  "hash": "57602a9a2aa9a404ca4cb8d48c3c6e61",
+  "hash": "6c98ac92cacf7138a4fd691d4d1d8c17",
   "date": "2026-11-19"
  },
  "/tr/decibel-meter/": {
-  "hash": "e14c7b5e9035ab6bd3fb3faf9a23709d",
+  "hash": "22a53f97cc62ccf14431bdcabc85daf3",
   "date": "2026-11-19"
  },
  "/tr/discord-mic-test/": {
-  "hash": "cbaeb45722bd438c2b84d33fa7ff85e1",
+  "hash": "488203bafc5dc0c28675bc5730d837dd",
   "date": "2026-11-19"
  },
  "/tr/gamepad-test/": {
-  "hash": "e92c6bb902d6174c617d5dac22b476ac",
+  "hash": "89140e54df949d6e9c8b52bade73e6ac",
   "date": "2026-11-19"
  },
  "/tr/guides/": {
-  "hash": "accbef9e90292b4a7ac6fff6f3522eea",
+  "hash": "2c2995736aa1b623e6456775081ec5a9",
   "date": "2026-11-19"
  },
  "/tr/guides/dead-pixel-stuck-pixel-fix/": {
-  "hash": "415443bb8b8ed21e8ce3338206ebedfe",
+  "hash": "3872a573c084906cd4048dea150225cf",
   "date": "2026-11-19"
  },
  "/tr/guides/keyboard-keys-not-working/": {
-  "hash": "d38ccac267d53dd5135055074ac8460c",
+  "hash": "95d69f858aee780cd1ae89bc43207d1a",
   "date": "2026-11-19"
  },
  "/tr/guides/mic-camera-not-working-mac/": {
-  "hash": "4e9159834359a1cb3f94e479ceeb3458",
+  "hash": "5958d7fa485ccebde1aabb964abc05ed",
   "date": "2026-11-19"
  },
  "/tr/guides/mic-not-working-discord-zoom-teams/": {
-  "hash": "d04c5f9279f90377741084ca6981ac42",
+  "hash": "d7381a8aa1afc74b4333045448dcf203",
   "date": "2026-11-19"
  },
  "/tr/guides/microphone-not-working-windows/": {
-  "hash": "064847ec29d1a89af61e5210180705ca",
+  "hash": "68e45af5fc3732732d200af4ff356e27",
   "date": "2026-11-19"
  },
  "/tr/guides/mouse-double-clicking/": {
-  "hash": "9a44cbc5016086139d80628c48540682",
+  "hash": "35b99f211af995b3f9f103099a5d2829",
   "date": "2026-11-19"
  },
  "/tr/guides/no-sound-speakers-headphones/": {
-  "hash": "c20291729477dc36b08f9ae18374c0d9",
+  "hash": "1bce1a97bcb9d175da454fd27c69b5ed",
   "date": "2026-11-19"
  },
  "/tr/guides/phone-mic-not-working/": {
-  "hash": "c8410d783949865151782817e796f93f",
+  "hash": "08a0d4242d90eead5083f8faf8267be4",
   "date": "2026-11-19"
  },
  "/tr/guides/webcam-not-working/": {
-  "hash": "4e1dba3129e5e33fdb8d5224c51cf651",
+  "hash": "e668f2e6285ca998705cefd8befcd7a7",
   "date": "2026-11-19"
  },
  "/tr/headphone-test/": {
-  "hash": "a315db08df5969d54660a4e0e06fcc84",
+  "hash": "a17add19f67c2140145cc5fa665ac6c9",
   "date": "2026-11-19"
  },
  "/tr/hearing-test/": {
-  "hash": "b0f468b64b7b4e612a674ca2ddeab5b5",
+  "hash": "0e277c2e9d42f8fd9763dba68782e5a0",
   "date": "2026-11-19"
  },
  "/tr/iphone-mic-test/": {
-  "hash": "e6230122c5b3e02f733ab13d457bfa45",
+  "hash": "8bd06a1c3be36c11ecdd6e1634954cb7",
   "date": "2026-11-19"
  },
  "/tr/keyboard-test/": {
-  "hash": "3a2f90b19f422969d0985f2e01fb2efc",
+  "hash": "48b3137ff817f3595014e0c24767dc71",
   "date": "2026-11-19"
  },
  "/tr/mic-test/": {
-  "hash": "1478caca10cbcc4583b33634bcb559c9",
+  "hash": "df692e648b66c50aee07a2813c3fe071",
   "date": "2026-11-19"
  },
  "/tr/mouse-test/": {
-  "hash": "c7b13731e2b1d1a9b1e11e2a4027dca2",
+  "hash": "78fa3f88a454bf12341c732274d06535",
   "date": "2026-11-19"
  },
  "/tr/reaction-time-test/": {
-  "hash": "6ea0ef07729a1853ccbdbaf6c8dff751",
+  "hash": "f5be4b065b56e997cfecc2e43ef7f977",
   "date": "2026-11-19"
  },
  "/tr/refresh-rate-test/": {
-  "hash": "81508f4e8d020b7f3934c71deb63ed3c",
+  "hash": "697068c191b7024745be79049b321d46",
   "date": "2026-11-19"
  },
  "/tr/speaker-test/": {
-  "hash": "c2ee9aa5987721c3a21181f4f4c1e7fa",
+  "hash": "180b224c9a76c64290cf47318f09c6f0",
   "date": "2026-11-19"
  },
  "/tr/typing-test/": {
-  "hash": "4a142e3b66c9db49302650679ff2b508",
+  "hash": "b613d3ed11bd5e1bc47641f2fe889ae5",
   "date": "2026-11-19"
  },
  "/tr/voice-recorder/": {
-  "hash": "048e1f27ea7af6869423ffd89c96eb6d",
+  "hash": "29c1b13cd988578f9893395acb009241",
   "date": "2026-11-19"
  },
  "/tr/water-eject/": {
-  "hash": "5cd8be50deb868ac8a11efe3af6ede2a",
+  "hash": "50ca06f2f5dbd82d5e958e56eecf90cb",
   "date": "2026-11-19"
  },
  "/tr/webcam-test/": {
-  "hash": "ec4128587d56d12863c4ec7a57dc0ee8",
+  "hash": "5ced9c95d184626f9da0cb620a710948",
   "date": "2026-11-19"
  },
  "/tr/zoom-mic-test/": {
-  "hash": "9960e3f19025accfb0e1a24c9a99b8b4",
+  "hash": "cf3612a9d59fdc1766bb7c0ab27b2c16",
   "date": "2026-11-19"
  },
  "/typing-test/": {
-  "hash": "968f2067791d0e516d6356143ca6bb77",
+  "hash": "0fadff89b858ec89b9d4eaf2b569f3d9",
   "date": "2026-11-19"
  },
  "/voice-recorder/": {
-  "hash": "d596f1159d0c0c0a143718ed41f58e2f",
+  "hash": "546f44545e41ea9a9c7ab5fea8fb3e6e",
   "date": "2026-11-19"
  },
  "/water-eject/": {
-  "hash": "af430296a5c9f651208508b78e4cfec1",
+  "hash": "26f3d86e7037aef92830da01a4dd76d1",
   "date": "2026-11-19"
  },
  "/webcam-test/": {
-  "hash": "e2b7b02094c93b0cefb4072cb5e74ef3",
+  "hash": "9dd98e299f2417695886934c64d20d2e",
   "date": "2026-11-19"
  },
  "/widget/": {
-  "hash": "35d2a9a58dbde67ecb1f8ac881b54fe9",
+  "hash": "4baf115604133eb6fc6155554c77f5dc",
   "date": "2026-11-19"
  },
  "/zoom-mic-test/": {
-  "hash": "d3d635dae1667128ea4cc1de88088695",
+  "hash": "ba4f734349bb48c4dd55793794f3b3ba",
   "date": "2026-11-19"
  }
 }

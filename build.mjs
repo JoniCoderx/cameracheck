@@ -83,10 +83,10 @@ const gitDay = (rel) => { try { return execSync(`git log -1 --format=%cs -- "doc
 const write = (rel, content) => {
   if (/(^|\/)index\.html$/.test(rel) && !/^(admin|embed)\//.test(rel)) {
     const url = '/' + rel.replace(/index\.html$/, '');
-    const norm = content.split(BUILD_DAY).join('').replace(/<time [^>]*>[^<]*<\/time>/g, '');
+    const norm = content.split(BUILD_DAY).join('').replace(/<time [^>]*>[^<]*<\/time>/g, '').replace(/<script>[\s\S]*?<\/script>|<style>[\s\S]*?<\/style>/g, ''); // content only: code and styling changes don't count as an update
     const hash = crypto.createHash('md5').update(norm).digest('hex');
     const prev = LM[url];
-    const day = prev && prev.hash === hash ? prev.date : prev ? BUILD_DAY : (gitDay(rel) || BUILD_DAY);
+    const day = prev && (prev.hash === hash || process.env.LM_REHASH) ? prev.date : prev ? BUILD_DAY : (gitDay(rel) || BUILD_DAY);
     LM[url] = { hash, date: day };
     if (day !== BUILD_DAY) {
       const lang = (content.match(/<html lang="([^"]+)"/) || [, 'en'])[1];
@@ -126,13 +126,33 @@ if (fs.existsSync(OG_DIR)) for (const l of fs.readdirSync(OG_DIR)) {
 const minCss = (c) => c.replace(/\/\*[\s\S]*?\*\//g, '').replace(/\s+/g, ' ').replace(/\s*([{};,>])\s*/g, '$1').replace(/:\s+/g, ':').replace(/;}/g, '}').trim();
 const CSS_INLINE = minCss(fs.readFileSync(path.join(SRC, 'static/styles.css'), 'utf8'));
 
-/* ---------- inline + minified JS (no extra request, no cache-lifetime penalty) ---------- */
-let JS_INLINE = fs.readFileSync(path.join(SRC, 'static/app.js'), 'utf8');
-try {
-  const esb = await import('esbuild');
-  JS_INLINE = (await esb.transform(JS_INLINE, { minify: true, target: 'es2019' })).code.trim();
-} catch (e) { console.warn('! esbuild not installed (npm i): app.js inlined without minification'); }
-JS_INLINE = JS_INLINE.replace(/<\/script/gi, '<\\/script');
+/* ---------- inline + minified JS: each page gets only the sections its tools need ---------- */
+const APP_SRC = fs.readFileSync(path.join(SRC, 'static/app.js'), 'utf8');
+const SEC_GROUP = { 'MIC': 'media', 'CAMERA': 'media', 'SPEAKERS': 'media', 'DEVICES': 'media', 'results summary': 'media', 'DECIBEL METER': 'media', 'VOICE RECORDER': 'media', 'MEDIA INIT': 'media',
+  'KEYBOARD TESTER': 'kb', 'MOUSE TESTER': 'ms', 'DEAD PIXEL TEST': 'px', 'shared': 'new', 'CONTROLLER TESTER': 'gp', 'TYPING TEST': 'ty', 'CLICK SPEED (CPS) TEST': 'cps',
+  'REACTION TIME TEST': 'rt', 'REFRESH RATE TEST': 'hz', 'HEARING TEST': 'hr', 'WATER EJECT': 'we' };
+const ALWAYS = /^(preamble|i18n|theme|helpers|hero button|language hint|tail)/;
+const APP_SECS = APP_SRC.split(/(?=\n  \/\* -{16} )/).map((code) => {
+  const m = code.match(/^\n  \/\* -{16} ([^\n]*)/);
+  const name = m ? m[1].replace(/\s*-{4,}.*$/, '').replace(/:.*$/, '').trim() : 'preamble';
+  return { name, code };
+});
+for (const sec of APP_SECS) if (!(sec.name in SEC_GROUP) && !ALWAYS.test(sec.name)) throw new Error('app.js section without a group: ' + sec.name);
+const NEW_TOOLS = ['gp', 'ty', 'cps', 'rt', 'hz', 'hr', 'we'];
+let esb = null; try { esb = await import('esbuild'); } catch (e) { console.warn('! esbuild not installed (npm i): app.js inlined without minification'); }
+const JS_CACHE = {};
+async function buildJs(tools) {
+  const key = tools === 'all' ? 'all' : [...new Set(tools)].sort().join(',');
+  if (JS_CACHE[key]) return JS_CACHE[key];
+  const want = (g) => tools === 'all' || (g === 'media' ? tools.some((k) => MEDIA_TOOLS.includes(k) || k === 'rec' || k === 'db') : g === 'new' ? tools.some((k) => NEW_TOOLS.includes(k)) : tools.includes(g));
+  let code = APP_SECS.filter((sec) => !(sec.name in SEC_GROUP) || want(SEC_GROUP[sec.name])).map((sec) => sec.code).join('');
+  if (esb) code = (await esb.transform(code, { minify: true, target: 'es2019' })).code.trim();
+  return (JS_CACHE[key] = code.replace(/<\/script/gi, '<\\/script'));
+}
+const JS_INLINE = await buildJs('all');
+const JS_BASE = await buildJs([]);
+const JS_FOR = {}; for (const [p, d] of Object.entries(PAGES)) JS_FOR[p] = await buildJs(d.tools);
+
 const LOGO_SVG = fs.readFileSync(path.join(SRC, 'static/favicon.svg'), 'utf8').replace(/\s*\n\s*/g, '').replace('<svg ', '<svg aria-hidden="true" ');
 
 /* ---------- guides (English) ---------- */
@@ -967,8 +987,8 @@ ${header(lang, page)}
   ${adSlot('beforeFooter', u.ad)}
 </main>
 ${footer(lang)}
-<script>window.I18N=${JSON.stringify(u).replace(/</g, '\\u003c')};window.PAGE=${JSON.stringify(runtime)};</script>
-<script>${JS_INLINE}</script>
+<script>window.I18N=${JSON.stringify(Object.fromEntries(Object.entries(u).filter(([k]) => { const m = k.match(/^(gp|ty|cps|rt|hz|hr|we|kb|ms|px)[A-Z0-9]/); return !m || def.tools.includes(m[1]); }))).replace(/</g, '\\u003c')};window.PAGE=${JSON.stringify(runtime)};</script>
+<script>${JS_FOR[page]}</script>
 </body>
 </html>
 `;
@@ -986,7 +1006,8 @@ function crumbs(items) {
 const guideAlts = (slug) => GUIDE_LANGS.map((l) => [l, guideUrl(l, slug)]).concat([['x-default', guideUrl('en', slug)]]);
 const guideAltMap = (slug) => Object.fromEntries(GUIDE_LANGS.map((l) => [l, guideUrl(l, slug)]));
 const fmtDate = (lang, d) => { try { return new Date(d).toLocaleDateString(lang, { year: 'numeric', month: 'long', day: 'numeric' }); } catch (e) { return d; } };
-const guideRuntime = (lang, page, slug) => `<script>window.I18N=${JSON.stringify(locales[lang].ui).replace(/</g, '\\u003c')};window.PAGE=${JSON.stringify({ lang, page, tools: [], alts: guideAltMap(slug), names: Object.fromEntries(GUIDE_LANGS.map((l) => [l, locales[l].meta.langName])) })};</script>`;
+const baseUi = (ui) => Object.fromEntries(Object.entries(ui).filter(([k]) => !/^(gp|ty|cps|rt|hz|hr|we|kb|ms|px|db|rec|scr|col)[A-Z0-9]/.test(k)));
+const guideRuntime = (lang, page, slug) => `<script>window.I18N=${JSON.stringify(baseUi(locales[lang].ui)).replace(/</g, '\\u003c')};window.PAGE=${JSON.stringify({ lang, page, tools: [], alts: guideAltMap(slug), names: Object.fromEntries(GUIDE_LANGS.map((l) => [l, locales[l].meta.langName])) })};</script>`;
 
 function guidePage(lang, g) {
   const G = GUIDES_BY_LANG[lang], u = locales[lang].ui, gu = G.ui;
@@ -1038,7 +1059,7 @@ ${header(lang, 'guides', guideAltMap(g.slug))}
 </main>
 ${footer(lang)}
 ${guideRuntime(lang, 'guide', g.slug)}
-<script>${JS_INLINE}</script>
+<script>${JS_BASE}</script>
 </body>
 </html>
 `;
@@ -1068,7 +1089,7 @@ ${header(lang, 'guides', guideAltMap(''))}
 </main>
 ${footer(lang)}
 ${guideRuntime(lang, 'guides', '')}
-<script>${JS_INLINE}</script>
+<script>${JS_BASE}</script>
 </body>
 </html>
 `;
@@ -1084,8 +1105,8 @@ ${header('en', null)}
   <div class="card prose">${bodyHtml}</div>
 </main>
 ${footer('en')}
-<script>window.I18N=${JSON.stringify(en.ui)};window.PAGE={"lang":"en","page":"${slug}","tools":[]};</script>
-<script>${JS_INLINE}</script>
+<script>window.I18N=${JSON.stringify(baseUi(en.ui))};window.PAGE={"lang":"en","page":"${slug}","tools":[]};</script>
+<script>${JS_BASE}</script>
 </body>
 </html>
 `;

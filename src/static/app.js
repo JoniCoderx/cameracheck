@@ -1428,6 +1428,7 @@
     if (header) header.after(bar);
   })();
 
+  /* ---------------- MEDIA INIT ---------------- */
   // pause camera loops when tab hidden on mobile to save battery
   document.addEventListener('visibilitychange', () => {
     if (!audioCtx) return;
@@ -1435,12 +1436,13 @@
     else if ((mic.stream || recActive || dbActive) && audioCtx.state !== 'running') audioCtx.resume().catch(() => {});
   });
 
-  setText('#year', new Date().getFullYear());
   renderStatuses();
   renderResults();
   fillInfo();
   refreshDevices();
 
+  /* ---------------- tail ---------------- */
+  setText('#year', new Date().getFullYear());
   $$('ins.adsbygoogle').forEach(() => { try { (window.adsbygoogle = window.adsbygoogle || []).push({}); } catch (e) {} });
 
   if ('serviceWorker' in navigator && location.protocol === 'https:') {
