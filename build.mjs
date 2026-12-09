@@ -951,7 +951,9 @@ function renderPage(lang, page) {
   <h2 id="guidesTitle">${esc(u.guides)}</h2>
   <div class="other-grid">${rel.map((g) => `<a class="other-card" href="${guideUrl(GL, g.slug)}" hreflang="${GL}"><span class="other-ico">${ic(GTOOL[g.tool].icon)}</span><span lang="${GL}" dir="${locales[GL].meta.dir}"><b>${esc(g.h1)}</b><small>${esc(g.description.split('. ')[0].replace(/\.+$/, ''))}.</small></span></a>`).join('')}</div>
 </section>` : '';
-  const runtime = { lang, page, tools: def.tools, alts: Object.fromEntries(pageLangs(page).map((l) => [l, urlFor(l, page)])), names: Object.fromEntries(LANGS.map((l) => [l, locales[l].meta.langName])) };
+  const FIXG = { win: 'microphone-not-working-windows', mac: 'mic-camera-not-working-mac', cam: 'webcam-not-working', sound: 'no-sound-speakers-headphones', phone: 'phone-mic-not-working' };
+  const fix = def.tools.some((k) => MEDIA_TOOLS.includes(k)) ? Object.fromEntries(Object.entries(FIXG).map(([k, slug]) => { const g = GUIDES_BY_LANG[GL].guides.find((x) => x.slug === slug); return [k, g ? [guideUrl(GL, slug), g.h1] : null]; }).filter(([, v]) => v)) : undefined;
+  const runtime = { lang, page, tools: def.tools, fix, alts: Object.fromEntries(pageLangs(page).map((l) => [l, urlFor(l, page)])), names: Object.fromEntries(LANGS.map((l) => [l, locales[l].meta.langName])) };
 
   const ogMain = { mic: [u.navMic, u.cardMicDesc, 'mic'], webcam: [u.navCam, u.cardCamDesc, 'cam'], speaker: [u.navSpk, u.cardSpkDesc, 'spk'] }[page];
   const og = isHome ? { file: `${lang}/home.png`, alt: `${BRAND}: ${u.navMic}, ${u.navCam}, ${u.navSpk}`, lines: [u.navMic, u.navCam, u.navSpk], icon: '', foot: u.heroPill }
@@ -1267,6 +1269,35 @@ ${header('en', null)}
       <li>13 languages and a light or dark theme to match your site.</li>
       <li>Nothing is recorded or uploaded, so there's nothing to add to your privacy policy.</li>
     </ul></section>
+    <section class="art-sec" id="docs"><h2>Integration reference</h2>
+      <p>The widget is a plain <code>&lt;iframe&gt;</code>. There is no script to load, no API key and no cookie.</p>
+      <div class="table-wrap"><table class="w-table">
+        <thead><tr><th>Option</th><th>Values</th><th>Default</th></tr></thead>
+        <tbody>
+          <tr><td><code>lang</code></td><td dir="ltr">${LANGS.map((l) => `<code>${l}</code>`).join(' ')}</td><td><code>en</code></td></tr>
+          <tr><td><code>theme</code></td><td><code>dark</code>, <code>light</code></td><td><code>dark</code></td></tr>
+          <tr><td>Height</td><td>180 px fits the meter and verdict on every screen width</td><td>180</td></tr>
+          <tr><td>Width</td><td>Fluid; up to 560 px looks best</td><td>100%</td></tr>
+        </tbody></table></div>
+      <h3>Requirements</h3>
+      <ul>
+        <li>Your page must be served over <b>HTTPS</b>. Browsers block the microphone on plain HTTP.</li>
+        <li>Keep <code>allow="microphone"</code> on the iframe. Without it the browser never shows the permission prompt.</li>
+        <li>If your site sends a Content-Security-Policy header, add <code>frame-src https://mictestplus.com</code>.</li>
+        <li>Don't add a <code>sandbox</code> attribute: it blocks the microphone.</li>
+      </ul>
+      <h3>If the widget doesn't ask for the microphone</h3>
+      <ul>
+        <li>Check that the code was pasted as HTML, not as text (look for a Custom HTML or Embed block).</li>
+        <li>Some page builders wrap embeds in their own iframe without microphone access. Test the page in a normal browser tab, not inside the editor preview.</li>
+        <li>Safari on iPhone may ask again on each visit. That is normal.</li>
+      </ul>
+    </section>
+    <section class="art-sec" id="link"><h2>Prefer a simple link?</h2>
+      <p>If you'd rather not embed anything, a plain link helps your readers just as much:</p>
+      <pre class="w-snippet" dir="ltr"><code>&lt;a href="https://mictestplus.com/"&gt;Free online mic and webcam test&lt;/a&gt;</code></pre>
+      <p>Writing a troubleshooting article? You can link straight to the matching guide, for example <a href="/guides/microphone-not-working-windows/">microphone not working on Windows</a> or <a href="/guides/webcam-not-working/">webcam not working</a>, all available in 13 languages.</p>
+    </section>
   </article>
   <section class="wrap faq"><h2>${esc(u.faqTitle)}</h2>
     ${faq.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('\n    ')}
@@ -1274,7 +1305,7 @@ ${header('en', null)}
 </main>
 ${footer('en')}
 <script>window.I18N=${JSON.stringify(u).replace(/</g, '\\u003c')};window.PAGE={"lang":"en","page":"widget","tools":[]};window.WIDGET=${JSON.stringify({ domain: DOMAIN, meta })};</script>
-<script>${JS_INLINE}</script>
+<script>${JS_BASE}</script>
 <script>
 (function(){var W=window.WIDGET,t=document.getElementById('wTheme'),l=document.getElementById('wLang'),f=document.getElementById('wFrame'),c=document.getElementById('wCode'),b=document.getElementById('wCopy'),ok=document.getElementById('wCopied');
 function code(){var lang=l.value,th=t.value,src=W.domain+'/embed/mic/?lang='+lang+'&theme='+th,m=W.meta[lang];

@@ -306,7 +306,8 @@
     "we2": "Sujeta el móvil con el altavoz hacia abajo.",
     "we3": "Pulsa el botón y deja que suene. Repite 2 o 3 veces si el sonido sigue apagado.",
     "weNote": "Puede ayudar a sacar el agua, pero no arregla un altavoz dañado. Si el sonido sigue apagado tras varios intentos, deja secar el móvil unas horas.",
-    "startWe": "Expulsar agua ahora"
+    "startWe": "Expulsar agua ahora",
+    "fixIt": "¿No funciona? Solución paso a paso:"
   },
   "pages": {
     "home": {

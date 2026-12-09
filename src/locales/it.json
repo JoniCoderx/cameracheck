@@ -306,7 +306,8 @@
     "we2": "Tieni il telefono con l'altoparlante rivolto verso il basso.",
     "we3": "Premi il pulsante e lascialo suonare. Ripeti 2 o 3 volte se il suono è ancora ovattato.",
     "weNote": "Può aiutare a spingere fuori l'acqua, ma non ripara un altoparlante danneggiato. Se il suono resta ovattato dopo qualche tentativo, lascia asciugare il telefono per qualche ora.",
-    "startWe": "Espelli l'acqua ora"
+    "startWe": "Espelli l'acqua ora",
+    "fixIt": "Non funziona? Soluzione passo passo:"
   },
   "pages": {
     "home": {

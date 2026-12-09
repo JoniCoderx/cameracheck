@@ -86,6 +86,17 @@
   }
 
   /* ---------------- MIC ---------------- */
+  // link to the guide that matches a real failure (never shown without one)
+  const FIX = (window.PAGE && window.PAGE.fix) || {};
+  const plat = /iPhone|iPad|Android/i.test(navigator.userAgent) ? 'phone' : /Mac/i.test(navigator.platform || navigator.userAgent) ? 'mac' : 'win';
+  function showFix(sec, key) {
+    const g = FIX[key]; const card = $('#' + sec + ' .card'); if (!g || !card) return;
+    let el = $('#fix-' + sec);
+    if (!el) { el = document.createElement('p'); el.className = 'fix-line'; el.id = 'fix-' + sec; card.append(el); }
+    el.textContent = t('fixIt') + ' '; const a = document.createElement('a'); a.href = g[0]; a.textContent = g[1]; el.append(a); el.hidden = false;
+    logEvent('fix_shown', { tool: sec, guide: key });
+  }
+  const hideFix = (sec) => { const el = $('#fix-' + sec); if (el) el.hidden = true; };
   const mic = { stream: null, src: null, analyser: null, raf: 0, peak: 0, peakT: 0, heard: false, echo: false, recorder: null };
   const waveC = $('#waveCanvas'), specC = $('#specCanvas');
 
@@ -108,7 +119,8 @@
       mic.analyser.fftSize = 2048;
       mic.analyser.smoothingTimeConstant = 0.75;
       mic.src.connect(mic.analyser);
-      mic.heard = false; mic.samples = []; mic.clips = 0; mic.scored = false;
+      mic.heard = false; mic.samples = []; mic.clips = 0; mic.scored = false; hideFix('mic');
+      clearTimeout(mic.silT); mic.silT = setTimeout(() => { if (mic.stream && !mic.heard) showFix('mic', plat === 'phone' ? 'phone' : plat); }, 12000);
       const sc = $('#micScore'); if (sc) { sc.hidden = false; sc.classList.remove('done'); setText('#scoreTip', t('scoreWait')); setText('#scoreNum', '–'); setText('#scoreGrade', ''); $('#scoreRing').className = 'score-ring'; $('#scoreRing').style.setProperty('--p', 0); $('#scoreProg').style.setProperty('--w', '0%'); setText('#sNoise', '–'); setText('#sVoice', '–'); }
       $('#mic').classList.add('live');
       $('#micBtn').textContent = t('stop'); $('#micBtn').classList.add('on');
@@ -129,6 +141,7 @@
     } catch (e) {
       setStatus('mic', 'failed');
       $('#micVerdict').textContent = errMsg(e); $('#micVerdict').className = 'verdict bad';
+      showFix('mic', plat === 'phone' ? 'phone' : plat);
       toast(errMsg(e));
     }
   }
@@ -183,7 +196,7 @@
         else if (db < -42) { txt = t('vLow'); cls += ' warn'; }
         else if (pk > 0.98) { txt = t('vLoud'); cls += ' bad'; }
         else { txt = t('vGood'); cls += ' ok'; }
-        if (db > -50 && !mic.heard) { mic.heard = true; setStatus('mic', 'working'); }
+        if (db > -50 && !mic.heard) { mic.heard = true; setStatus('mic', 'working'); hideFix('mic'); }
         if (mic.heard) { mic.samples.push(isFinite(db) ? db : -100); if (pk > 0.98) mic.clips++; if (mic.samples.length > 125) mic.samples.shift(); updateScore(); }
         if (mic.heard && db < -55) cls += ' ok';
         verdict.textContent = txt; verdict.className = cls;
@@ -338,6 +351,7 @@
     } catch (e) {
       setStatus('cam', 'failed');
       toast(errMsg(e));
+      showFix('cam', plat === 'mac' ? 'mac' : 'cam');
     }
   }
 
@@ -390,6 +404,8 @@
     for (let i = 0; i < d.length; i += 4) s += 0.2126 * d[i] + 0.7152 * d[i + 1] + 0.0722 * d[i + 2];
     const pct = Math.round((s / (d.length / 4) / 255) * 100);
     $('#cBri').textContent = pct + '%';
+    cam.dark = pct < 3 ? (cam.dark || 0) + 1 : 0;
+    if (cam.dark === 3) showFix('cam', 'cam'); else if (cam.dark === 0) hideFix('cam');
   }
 
   function stopCam(silent) {
@@ -531,7 +547,7 @@
     if (osc && !sweepOn) osc.frequency.setValueAtTime(Number(freqRange.value), getCtx().currentTime);
   });
   on('#spkYes', 'click', () => { setStatus('spk', 'working'); toast(t('spkThanks')); });
-  on('#spkNo', 'click', () => { setStatus('spk', 'failed'); toast(t('spkSorry')); });
+  on('#spkNo', 'click', () => { setStatus('spk', 'failed'); toast(t('spkSorry')); showFix('speaker', 'sound'); });
 
   /* ---------------- DEVICES ---------------- */
   let devices = [];

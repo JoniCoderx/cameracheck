@@ -306,7 +306,8 @@
     "we2": "Tenez le téléphone haut-parleur vers le bas.",
     "we3": "Appuyez sur le bouton et laissez jouer. Recommencez 2 ou 3 fois si le son reste étouffé.",
     "weNote": "Cela peut aider à chasser l'eau, mais ne répare pas un haut-parleur abîmé. Si le son reste étouffé après plusieurs essais, laissez sécher le téléphone quelques heures.",
-    "startWe": "Éjecter l'eau maintenant"
+    "startWe": "Éjecter l'eau maintenant",
+    "fixIt": "Ça ne marche pas ? Solution pas à pas :"
   },
   "pages": {
     "home": {

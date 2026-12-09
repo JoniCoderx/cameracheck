@@ -306,7 +306,8 @@
     "we2": "Telefonu hoparlörü aşağı bakacak şekilde tut.",
     "we3": "Düğmeye bas ve sesin çalmasına izin ver. Ses hâlâ boğuksa 2 veya 3 kez tekrarla.",
     "weNote": "Bu, suyun dışarı atılmasına yardımcı olabilir ama hasarlı bir hoparlörü onaramaz. Birkaç denemeden sonra ses hâlâ boğuksa telefonu birkaç saat kurumaya bırak.",
-    "startWe": "Suyu şimdi at"
+    "startWe": "Suyu şimdi at",
+    "fixIt": "Çalışmıyor mu? Adım adım çözüm:"
   },
   "pages": {
     "home": {

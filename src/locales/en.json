@@ -306,7 +306,8 @@
     "we2": "Hold the phone with the speaker facing down.",
     "we3": "Press the button and let it play. Repeat 2 or 3 times if the sound is still muffled.",
     "weNote": "This can help push water out, but it can't fix a damaged speaker. If the sound stays muffled after a few tries, let the phone dry for a few hours.",
-    "startWe": "Eject water now"
+    "startWe": "Eject water now",
+    "fixIt": "Not working? Step-by-step fix:"
   },
   "pages": {
     "home": {
