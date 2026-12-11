@@ -307,7 +307,12 @@
     "we3": "Aperte o botão e deixe tocar. Repita 2 ou 3 vezes se o som continuar abafado.",
     "weNote": "Isso pode ajudar a tirar a água, mas não conserta um alto-falante danificado. Se o som continuar abafado depois de algumas tentativas, deixe o celular secar por algumas horas.",
     "startWe": "Tirar água agora",
-    "fixIt": "Não funciona? Solução passo a passo:"
+    "fixIt": "Não funciona? Solução passo a passo:",
+    "net": "Conexão",
+    "jitter": "jitter",
+    "lightDark": "muito escuro",
+    "lightBright": "muito claro",
+    "netNote": "Conexão = latência e jitter até o servidor deste site. Menos de 150 ms e 30 ms de jitter basta para chamadas de vídeo. Não mede a velocidade de banda."
   },
   "pages": {
     "home": {

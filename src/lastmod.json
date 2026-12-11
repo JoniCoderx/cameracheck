@@ -1,31 +1,31 @@
 {
  "/": {
-  "hash": "b9076b488378ad1f7dd6ccb7b21813ea",
-  "date": "2026-11-19"
+  "hash": "2299996a1eea1493ab31844873c01a92",
+  "date": "2026-12-11"
  },
  "/about/": {
   "hash": "60dd9b4e4299935217bda0a1f552b6ae",
   "date": "2026-11-19"
  },
  "/airpods-mic-test/": {
-  "hash": "2aab0648fc236032908de64f7938d364",
-  "date": "2026-11-19"
+  "hash": "25de349a00c5fc80ac8bc95b10af9331",
+  "date": "2026-12-11"
  },
  "/android-mic-test/": {
-  "hash": "6a867dfd6c654bee83cb1a28a1447131",
-  "date": "2026-11-19"
+  "hash": "7f17b4383f468118fc77a26b46840017",
+  "date": "2026-12-11"
  },
  "/ar/": {
-  "hash": "c379b3f2fe4f1257fcfcc7e3086f3d62",
-  "date": "2026-11-19"
+  "hash": "97bc9c5e5ee63655c93449269e223b05",
+  "date": "2026-12-11"
  },
  "/ar/airpods-mic-test/": {
-  "hash": "c636f9af15c6841ac93f311075cae415",
-  "date": "2026-11-19"
+  "hash": "d7e9648150cae3ab07063b39a3143c44",
+  "date": "2026-12-11"
  },
  "/ar/android-mic-test/": {
-  "hash": "97b91112cba32790d94116cbacb87daf",
-  "date": "2026-11-19"
+  "hash": "40ca90c255fa45e94504eb3d002389cf",
+  "date": "2026-12-11"
  },
  "/ar/cps-test/": {
   "hash": "c72b0f306d2deaf77b3ef2e3968851ee",
@@ -40,8 +40,8 @@
   "date": "2026-11-19"
  },
  "/ar/discord-mic-test/": {
-  "hash": "c6c99c9356e4d0031e37a3ff5e7d9333",
-  "date": "2026-11-19"
+  "hash": "392f3bf339e9425863acdaf27df3db04",
+  "date": "2026-12-11"
  },
  "/ar/gamepad-test/": {
   "hash": "3680d481fa6f332a310b9669ff2959de",
@@ -88,24 +88,24 @@
   "date": "2026-11-19"
  },
  "/ar/headphone-test/": {
-  "hash": "8c8640da4ece14d4717c68c409e3d573",
-  "date": "2026-11-19"
+  "hash": "bb9a73668820303d096d1e9771c0aa11",
+  "date": "2026-12-11"
  },
  "/ar/hearing-test/": {
   "hash": "6f1dede544e8fecf44db1cb8ae5cf5dc",
   "date": "2026-11-19"
  },
  "/ar/iphone-mic-test/": {
-  "hash": "d6cba09cd8514d6c52ff8d6e7f0af28e",
-  "date": "2026-11-19"
+  "hash": "664d8e44ae1f1f80c7669e3a5c0d028d",
+  "date": "2026-12-11"
  },
  "/ar/keyboard-test/": {
   "hash": "9b1672fc4ea574652f3f03e9dde6db12",
   "date": "2026-11-19"
  },
  "/ar/mic-test/": {
-  "hash": "11c95798bfb27b2f0d7384a801be1dc7",
-  "date": "2026-11-19"
+  "hash": "755593f331e9d140484640388ff7eec6",
+  "date": "2026-12-11"
  },
  "/ar/mouse-test/": {
   "hash": "3f01249b6001a9621fd3d90f3728fd6d",
@@ -120,8 +120,8 @@
   "date": "2026-11-19"
  },
  "/ar/speaker-test/": {
-  "hash": "97854c49e5fdd2943cd81e72827fa687",
-  "date": "2026-11-19"
+  "hash": "90ac1eea95c0d9acc694d2f78a67de95",
+  "date": "2026-12-11"
  },
  "/ar/typing-test/": {
   "hash": "f2232c2c64fbc99205cf4488ea1f84c6",
@@ -136,28 +136,28 @@
   "date": "2026-11-19"
  },
  "/ar/webcam-test/": {
-  "hash": "2888e65d7d24d8ca0453d7332a624987",
-  "date": "2026-11-19"
+  "hash": "fe75c246c1da7a11d704d0183219fa94",
+  "date": "2026-12-11"
  },
  "/ar/zoom-mic-test/": {
-  "hash": "47929a9ffc72264d8ec6db036b6df71e",
-  "date": "2026-11-19"
+  "hash": "f1eec48a6444599a6fd3c1d108a94448",
+  "date": "2026-12-11"
  },
  "/cps-test/": {
   "hash": "cbfea652a5fec238aea350da745e0c3f",
   "date": "2026-11-19"
  },
  "/de/": {
-  "hash": "da5f3859d958bae343020fe40cb70d2f",
-  "date": "2026-11-19"
+  "hash": "0b190794cbdc0125bade4c0eec742fde",
+  "date": "2026-12-11"
  },
  "/de/airpods-mic-test/": {
-  "hash": "63530a0faf6fa6ea50e9600e5b81823e",
-  "date": "2026-11-19"
+  "hash": "20fb688018cbeb2d667dacb800875dca",
+  "date": "2026-12-11"
  },
  "/de/android-mic-test/": {
-  "hash": "cc69530923f24a4924b89c02d7a7af3c",
-  "date": "2026-11-19"
+  "hash": "1e3485971e3b976039222a11e2943a58",
+  "date": "2026-12-11"
  },
  "/de/cps-test/": {
   "hash": "2bf48c89a3d9149d50e0a14e89cfc733",
@@ -172,8 +172,8 @@
   "date": "2026-11-19"
  },
  "/de/discord-mic-test/": {
-  "hash": "bca59cf2d52082ccea041f68559a9b1a",
-  "date": "2026-11-19"
+  "hash": "cad01c1ed02fe1a792073ead3f6aa4f3",
+  "date": "2026-12-11"
  },
  "/de/gamepad-test/": {
   "hash": "5f085496cc2c8ff15902aaabb7cb04ae",
@@ -220,24 +220,24 @@
   "date": "2026-11-19"
  },
  "/de/headphone-test/": {
-  "hash": "b75b93e3b010a01941f6c1c8de651ad6",
-  "date": "2026-11-19"
+  "hash": "33f7cab971cbfb9e5bcd29b51f71e90b",
+  "date": "2026-12-11"
  },
  "/de/hearing-test/": {
   "hash": "7c5ffe5f47e08a5d50f68026d8abb041",
   "date": "2026-11-19"
  },
  "/de/iphone-mic-test/": {
-  "hash": "023dd18a5eb4d970fbdd2282703371a8",
-  "date": "2026-11-19"
+  "hash": "c1055ead19f8d7175f50b37ae0d854dd",
+  "date": "2026-12-11"
  },
  "/de/keyboard-test/": {
   "hash": "90005cf7a24b6efea33bf357289f272a",
   "date": "2026-11-19"
  },
  "/de/mic-test/": {
-  "hash": "20726b4672214f0114d7c7d8d86ff2bd",
-  "date": "2026-11-19"
+  "hash": "5b15154e5fc49c16dfe50874daea22ef",
+  "date": "2026-12-11"
  },
  "/de/mouse-test/": {
   "hash": "3d583c7c465afc71787d18718487517e",
@@ -252,8 +252,8 @@
   "date": "2026-11-19"
  },
  "/de/speaker-test/": {
-  "hash": "247a8308922f73d2fa0db7f2a54a83bd",
-  "date": "2026-11-19"
+  "hash": "6fe6d18c436e1eaf5451d9739240b7af",
+  "date": "2026-12-11"
  },
  "/de/typing-test/": {
   "hash": "3b901a084bdd9815a203900da1254fc4",
@@ -268,12 +268,12 @@
   "date": "2026-11-19"
  },
  "/de/webcam-test/": {
-  "hash": "6690cc511aa9bed4e0ae0c46a98050e2",
-  "date": "2026-11-19"
+  "hash": "168fbe48cc31f419c77742a8fb416a95",
+  "date": "2026-12-11"
  },
  "/de/zoom-mic-test/": {
-  "hash": "4eefc5ec0ce4ebc10a92b666b8baba13",
-  "date": "2026-11-19"
+  "hash": "4b26bb8de9ab8c005648b3eb5fa1126d",
+  "date": "2026-12-11"
  },
  "/dead-pixel-test/": {
   "hash": "d5876137b4849a9238627c68f06bcbb7",
@@ -284,20 +284,20 @@
   "date": "2026-11-19"
  },
  "/discord-mic-test/": {
-  "hash": "f36e695d96309404ad439ccbfe2681a6",
-  "date": "2026-11-19"
+  "hash": "ba3aa2a49ff039c43a67ba0eb103cf8d",
+  "date": "2026-12-11"
  },
  "/es/": {
-  "hash": "83aa413143d32c3428c851e6b192d09c",
-  "date": "2026-11-19"
+  "hash": "9a179ecc26951b6954f49804c781cb2d",
+  "date": "2026-12-11"
  },
  "/es/airpods-mic-test/": {
-  "hash": "26251c5a02013e860c06f2516da729ef",
-  "date": "2026-11-19"
+  "hash": "37ceede0e3080082b8626df195564a80",
+  "date": "2026-12-11"
  },
  "/es/android-mic-test/": {
-  "hash": "b1769c17a08736ecca3d46ae0fde566b",
-  "date": "2026-11-19"
+  "hash": "9292418efb2ca021efb3573d9f030307",
+  "date": "2026-12-11"
  },
  "/es/cps-test/": {
   "hash": "7a87822675d6f54eef360e93a97591ba",
@@ -312,8 +312,8 @@
   "date": "2026-11-19"
  },
  "/es/discord-mic-test/": {
-  "hash": "4714b2ff46b9a13770916fe12424849d",
-  "date": "2026-11-19"
+  "hash": "6bcb5cee38c6d623b5e8aad17341e37a",
+  "date": "2026-12-11"
  },
  "/es/gamepad-test/": {
   "hash": "72630a0ef3472d3fc2026c65b6cbf6cd",
@@ -360,24 +360,24 @@
   "date": "2026-11-19"
  },
  "/es/headphone-test/": {
-  "hash": "5a9b1468ae465e82b5db585e894f825d",
-  "date": "2026-11-19"
+  "hash": "03bb626cc627391b628320b0c981dad7",
+  "date": "2026-12-11"
  },
  "/es/hearing-test/": {
   "hash": "1aae9af6013b69abcd5ccadbf16d2b50",
   "date": "2026-11-19"
  },
  "/es/iphone-mic-test/": {
-  "hash": "9fb5b53e7081d0028c182a8c02370a71",
-  "date": "2026-11-19"
+  "hash": "24f983c748d503cd0518688278e570e5",
+  "date": "2026-12-11"
  },
  "/es/keyboard-test/": {
   "hash": "67bcf557b725ed4724b5d5d4b4e68833",
   "date": "2026-11-19"
  },
  "/es/mic-test/": {
-  "hash": "deafa768a223f1a444c520342d6dc92c",
-  "date": "2026-11-19"
+  "hash": "e495a63c8d426d28b382d11efa359781",
+  "date": "2026-12-11"
  },
  "/es/mouse-test/": {
   "hash": "242466d5dc955c3f4762eb2ebdfec38d",
@@ -392,8 +392,8 @@
   "date": "2026-11-19"
  },
  "/es/speaker-test/": {
-  "hash": "807884b2c3f5620e4c129d8ff0091c1c",
-  "date": "2026-11-19"
+  "hash": "159774c98e080e3ff2640c186d5e2816",
+  "date": "2026-12-11"
  },
  "/es/typing-test/": {
   "hash": "27ec19aae7b9dcf0c433fdfcfbc63d6b",
@@ -408,24 +408,24 @@
   "date": "2026-11-19"
  },
  "/es/webcam-test/": {
-  "hash": "6e9b5a26ace9ce54285929b455292c36",
-  "date": "2026-11-19"
+  "hash": "cec0a8bede49373384047649551100c2",
+  "date": "2026-12-11"
  },
  "/es/zoom-mic-test/": {
-  "hash": "76f27d93831895e024bc30cf97d1bd96",
-  "date": "2026-11-19"
+  "hash": "8b92c7ea933cea5324de1d9215196f46",
+  "date": "2026-12-11"
  },
  "/fr/": {
-  "hash": "82ec8f3c9cc99897ce3216db7871035b",
-  "date": "2026-11-19"
+  "hash": "cc16ffe4e337e817b82c2db526ac8c19",
+  "date": "2026-12-11"
  },
  "/fr/airpods-mic-test/": {
-  "hash": "ca89775ccec34e76619beeea777290b5",
-  "date": "2026-11-19"
+  "hash": "7feb827fbb3a5a06f2459de2bcb84d78",
+  "date": "2026-12-11"
  },
  "/fr/android-mic-test/": {
-  "hash": "98f2f9e295e568f7eeab4411f533fc51",
-  "date": "2026-11-19"
+  "hash": "02ccfa96db913f2fba0f2e9ce4874d76",
+  "date": "2026-12-11"
  },
  "/fr/cps-test/": {
   "hash": "b524705c5a66f23db40bfcfac30e1c34",
@@ -440,8 +440,8 @@
   "date": "2026-11-19"
  },
  "/fr/discord-mic-test/": {
-  "hash": "7ace0fb8797cb695bdf0a5725c901543",
-  "date": "2026-11-19"
+  "hash": "d04df76b44b4d67d079bfbb0a160b79b",
+  "date": "2026-12-11"
  },
  "/fr/gamepad-test/": {
   "hash": "7248bb28a312271d36774bb6294305b0",
@@ -488,24 +488,24 @@
   "date": "2026-11-19"
  },
  "/fr/headphone-test/": {
-  "hash": "da5e63a415ffca24665b611231ea97a4",
-  "date": "2026-11-19"
+  "hash": "61a1f530bbb88fd93313bbc88d19b744",
+  "date": "2026-12-11"
  },
  "/fr/hearing-test/": {
   "hash": "d2c4f6f749af32854dcc0c059ff7f36d",
   "date": "2026-11-19"
  },
  "/fr/iphone-mic-test/": {
-  "hash": "79f02f637ecb98fd262f0300cde9d09e",
-  "date": "2026-11-19"
+  "hash": "633f8961bb2c06cbf7c6dab781235797",
+  "date": "2026-12-11"
  },
  "/fr/keyboard-test/": {
   "hash": "39c7b06deaf56b69eb1e49201a93d4f7",
   "date": "2026-11-19"
  },
  "/fr/mic-test/": {
-  "hash": "275140be9156a4f6b94a7c223972362c",
-  "date": "2026-11-19"
+  "hash": "beb434925c4eedd4281551603d3380a9",
+  "date": "2026-12-11"
  },
  "/fr/mouse-test/": {
   "hash": "ae5356578dd59c945a2fa3bb69402410",
@@ -520,8 +520,8 @@
   "date": "2026-11-19"
  },
  "/fr/speaker-test/": {
-  "hash": "092f2167a3eb67b2e385efaa076ad34d",
-  "date": "2026-11-19"
+  "hash": "d5f308c263642489b71f1445f4003157",
+  "date": "2026-12-11"
  },
  "/fr/typing-test/": {
   "hash": "841f7b89aa7157761b555e541194f8ba",
@@ -536,12 +536,12 @@
   "date": "2026-11-19"
  },
  "/fr/webcam-test/": {
-  "hash": "1b31d187f4a24c12707693eccbea660f",
-  "date": "2026-11-19"
+  "hash": "8f7db3b5e4ff0ef798b7bd64977250bd",
+  "date": "2026-12-11"
  },
  "/fr/zoom-mic-test/": {
-  "hash": "f610998525a90de1929faf5d78abc143",
-  "date": "2026-11-19"
+  "hash": "299de8fa03d3ea72ca25c85e116735d6",
+  "date": "2026-12-11"
  },
  "/gamepad-test/": {
   "hash": "945f95608dc18c7961545be9f667f88d",
@@ -588,16 +588,16 @@
   "date": "2026-11-19"
  },
  "/he/": {
-  "hash": "48548a4bd8793396035cd28769726644",
-  "date": "2026-11-19"
+  "hash": "2bbf1e83d7778d4c5cbc285435030ee8",
+  "date": "2026-12-11"
  },
  "/he/airpods-mic-test/": {
-  "hash": "b925a904a577554192f2d8a1f571aca6",
-  "date": "2026-11-19"
+  "hash": "019f9cb9dcc37980dfa0de757052b8d1",
+  "date": "2026-12-11"
  },
  "/he/android-mic-test/": {
-  "hash": "3dae8077705d0f61119eaf4a5a78a59e",
-  "date": "2026-11-19"
+  "hash": "2be5fde11d64cc99b6aea3c63760770d",
+  "date": "2026-12-11"
  },
  "/he/cps-test/": {
   "hash": "7a30bc13e9508bf2052c9a518f65cd07",
@@ -612,8 +612,8 @@
   "date": "2026-11-19"
  },
  "/he/discord-mic-test/": {
-  "hash": "6f3d5717799915977c82e709e1b97812",
-  "date": "2026-11-19"
+  "hash": "44446b89752e0937c2621fde4b9a539a",
+  "date": "2026-12-11"
  },
  "/he/gamepad-test/": {
   "hash": "de42cfea36caf6986a9e62815fecf8a9",
@@ -660,24 +660,24 @@
   "date": "2026-11-19"
  },
  "/he/headphone-test/": {
-  "hash": "8702bd76aa4cffbf6d82d3afa9cfc5cb",
-  "date": "2026-11-19"
+  "hash": "e81d520533b891c9d903fcb264a0d8b6",
+  "date": "2026-12-11"
  },
  "/he/hearing-test/": {
   "hash": "de9f8e1a91cf77228762178196d65d47",
   "date": "2026-11-19"
  },
  "/he/iphone-mic-test/": {
-  "hash": "4eddf6592d3b7fc82e7d1c42205a5700",
-  "date": "2026-11-19"
+  "hash": "ec93ca4a4116f5d0a4a27811864dcb60",
+  "date": "2026-12-11"
  },
  "/he/keyboard-test/": {
   "hash": "b121f840d05140685ef63e712f01d6ae",
   "date": "2026-11-19"
  },
  "/he/mic-test/": {
-  "hash": "0f7107a55eb9129e6918f1c5e143375d",
-  "date": "2026-11-19"
+  "hash": "1a9c175f5ca685c47d0b0bc0a745e410",
+  "date": "2026-12-11"
  },
  "/he/mouse-test/": {
   "hash": "138edbccf157e7bcdeffbe68acbd85b1",
@@ -692,8 +692,8 @@
   "date": "2026-11-19"
  },
  "/he/speaker-test/": {
-  "hash": "6f24be482431a8eddba845d126a3e51d",
-  "date": "2026-11-19"
+  "hash": "4e7c21781c9e15d305ce06e02071058b",
+  "date": "2026-12-11"
  },
  "/he/typing-test/": {
   "hash": "2ebc16f77371a068434eb233334d93a7",
@@ -708,32 +708,32 @@
   "date": "2026-11-19"
  },
  "/he/webcam-test/": {
-  "hash": "a85d93404b5f82515621a4e2f71657e5",
-  "date": "2026-11-19"
+  "hash": "ad1d5db0f6d38dc2964add875973deaa",
+  "date": "2026-12-11"
  },
  "/he/zoom-mic-test/": {
-  "hash": "a146ef600317bebeb5b6a02ad8db40f1",
-  "date": "2026-11-19"
+  "hash": "0535a70f378553b4a3d1adbdda953d49",
+  "date": "2026-12-11"
  },
  "/headphone-test/": {
-  "hash": "51aee7fb655c36a6cc8e03788bf1c518",
-  "date": "2026-11-19"
+  "hash": "f17c0995cd05f87ff553743afb9fc798",
+  "date": "2026-12-11"
  },
  "/hearing-test/": {
   "hash": "18c0a31087588210b56b73bb70025120",
   "date": "2026-11-19"
  },
  "/hi/": {
-  "hash": "6a281541adf090327c2483b5827f6047",
-  "date": "2026-11-19"
+  "hash": "7d90b96bd6decf60b84b4aee937cfb5d",
+  "date": "2026-12-11"
  },
  "/hi/airpods-mic-test/": {
-  "hash": "dcb917c3941b4c4e281b0483935b17c9",
-  "date": "2026-11-19"
+  "hash": "c4f8c4358715adbcc226c3c383b2848f",
+  "date": "2026-12-11"
  },
  "/hi/android-mic-test/": {
-  "hash": "2f08e8421f3af23d9d4fb4414e284f9f",
-  "date": "2026-11-19"
+  "hash": "99a195336277f5ea1cb3877e2ad2130d",
+  "date": "2026-12-11"
  },
  "/hi/cps-test/": {
   "hash": "aa6140db97fb96ee3439317a38467424",
@@ -748,8 +748,8 @@
   "date": "2026-11-19"
  },
  "/hi/discord-mic-test/": {
-  "hash": "004016aebcab7c2e170d6fbdb82f800a",
-  "date": "2026-11-19"
+  "hash": "97ca38b2d12c933b2d12642cccf1c15e",
+  "date": "2026-12-11"
  },
  "/hi/gamepad-test/": {
   "hash": "439f3f0eb48fcf6e7ecfed589415ba82",
@@ -796,24 +796,24 @@
   "date": "2026-11-19"
  },
  "/hi/headphone-test/": {
-  "hash": "3766f215cf320bf54f4b2db864ccbe59",
-  "date": "2026-11-19"
+  "hash": "23bd950984e73890ce8694c48cfc9a13",
+  "date": "2026-12-11"
  },
  "/hi/hearing-test/": {
   "hash": "2295c3a4d05897bb172b43ffa66b9255",
   "date": "2026-11-19"
  },
  "/hi/iphone-mic-test/": {
-  "hash": "95aaa8455aa26da58095766e71c7538b",
-  "date": "2026-11-19"
+  "hash": "f2a5f907787d79c040be7f2e03221179",
+  "date": "2026-12-11"
  },
  "/hi/keyboard-test/": {
   "hash": "8cb254458e621cd95d9a4b66ad23907e",
   "date": "2026-11-19"
  },
  "/hi/mic-test/": {
-  "hash": "3c950f6f01b9305b267f6262e421734e",
-  "date": "2026-11-19"
+  "hash": "33b1f5b557ab2297425294304c46fee2",
+  "date": "2026-12-11"
  },
  "/hi/mouse-test/": {
   "hash": "77ec234e5dec41aa7d002bb8c362aade",
@@ -828,8 +828,8 @@
   "date": "2026-11-19"
  },
  "/hi/speaker-test/": {
-  "hash": "5f44ab84b328e281a4714517c055baf6",
-  "date": "2026-11-19"
+  "hash": "970d7f38e5957ffcffe8d54edd280c2b",
+  "date": "2026-12-11"
  },
  "/hi/typing-test/": {
   "hash": "02741f156b48d851a1b155c5cbb649d3",
@@ -844,24 +844,24 @@
   "date": "2026-11-19"
  },
  "/hi/webcam-test/": {
-  "hash": "b3121249c3585c2c060495816bf84d17",
-  "date": "2026-11-19"
+  "hash": "e49fcb6472cbf217ed73237b9c06ccdf",
+  "date": "2026-12-11"
  },
  "/hi/zoom-mic-test/": {
-  "hash": "2a05b4619a74d658a6505d69672ac2d5",
-  "date": "2026-11-19"
+  "hash": "c247f9d584aecf4c0bc7d63e9819909c",
+  "date": "2026-12-11"
  },
  "/id/": {
-  "hash": "20ffb19c4cef7c71bcecc0784404ae03",
-  "date": "2026-11-19"
+  "hash": "c7cd29a457477dab34840c656d31b71c",
+  "date": "2026-12-11"
  },
  "/id/airpods-mic-test/": {
-  "hash": "64b8416b38b87fc612386073a66e1e4a",
-  "date": "2026-11-19"
+  "hash": "dfc1ee53b97d45901d79919d2267edfe",
+  "date": "2026-12-11"
  },
  "/id/android-mic-test/": {
-  "hash": "f7d4daec8d7863f3841a9e537733e887",
-  "date": "2026-11-19"
+  "hash": "cabafe121710d1c8776d841785fcee92",
+  "date": "2026-12-11"
  },
  "/id/cps-test/": {
   "hash": "5eaf9ee8274012caa745752fe682a89c",
@@ -876,8 +876,8 @@
   "date": "2026-11-19"
  },
  "/id/discord-mic-test/": {
-  "hash": "df2ca0c6319c639307cd263f6c0d307f",
-  "date": "2026-11-19"
+  "hash": "6763596ef103896e61db817012c8a38a",
+  "date": "2026-12-11"
  },
  "/id/gamepad-test/": {
   "hash": "15a1cfa34829762383d488bc67387d91",
@@ -924,24 +924,24 @@
   "date": "2026-11-19"
  },
  "/id/headphone-test/": {
-  "hash": "d8a0a17306ac284a66236fd868b04572",
-  "date": "2026-11-19"
+  "hash": "94f683bc06fc1dbab6c4f581541de30f",
+  "date": "2026-12-11"
  },
  "/id/hearing-test/": {
   "hash": "c1dad87f8540e484bcb4cf6e401d9c17",
   "date": "2026-11-19"
  },
  "/id/iphone-mic-test/": {
-  "hash": "a818d3b89253338f97d566969f836216",
-  "date": "2026-11-19"
+  "hash": "787a1a87f8d3ac72749329dd17d067f2",
+  "date": "2026-12-11"
  },
  "/id/keyboard-test/": {
   "hash": "83d3ea9801dfadd2250b2175728f65e3",
   "date": "2026-11-19"
  },
  "/id/mic-test/": {
-  "hash": "d66d6f63673f2fedd7f3e314dd181817",
-  "date": "2026-11-19"
+  "hash": "a5ad9d88f567efdced55208996900556",
+  "date": "2026-12-11"
  },
  "/id/mouse-test/": {
   "hash": "8cc3f2ce31be5fe4da9eebe6f78ec046",
@@ -956,8 +956,8 @@
   "date": "2026-11-19"
  },
  "/id/speaker-test/": {
-  "hash": "777e46091f9a70365d3eea66a2dac09e",
-  "date": "2026-11-19"
+  "hash": "0dd7733142e155f96c55c981ea8ac189",
+  "date": "2026-12-11"
  },
  "/id/typing-test/": {
   "hash": "e6ffe2ca29c93a2db548419a529c8051",
@@ -972,28 +972,28 @@
   "date": "2026-11-19"
  },
  "/id/webcam-test/": {
-  "hash": "f2ba18927cb02f54335af899a84d062f",
-  "date": "2026-11-19"
+  "hash": "ae78e112437b5c4893d48892515bd0f9",
+  "date": "2026-12-11"
  },
  "/id/zoom-mic-test/": {
-  "hash": "5cd282658377c166d3bf16b6cc17fcd0",
-  "date": "2026-11-19"
+  "hash": "03361941eae6585c738da292178df61b",
+  "date": "2026-12-11"
  },
  "/iphone-mic-test/": {
-  "hash": "ac55c431f1fc68cabc838ec037da1b13",
-  "date": "2026-11-19"
+  "hash": "eb0cfa31910d99780a7f01dd3bae88e7",
+  "date": "2026-12-11"
  },
  "/it/": {
-  "hash": "8fe7c88f5441ea44f59c40170701c257",
-  "date": "2026-11-19"
+  "hash": "f98f9b5f94c82f3a8f7f6f9482ace837",
+  "date": "2026-12-11"
  },
  "/it/airpods-mic-test/": {
-  "hash": "c1984291badb361bb207fdd197e8dc3e",
-  "date": "2026-11-19"
+  "hash": "f011579fcb7a55261c690ef9a1594fbe",
+  "date": "2026-12-11"
  },
  "/it/android-mic-test/": {
-  "hash": "0ae88cb49070cd3177652e846c38e60c",
-  "date": "2026-11-19"
+  "hash": "ed3a3ab760ba022bf013c105c2a0c25e",
+  "date": "2026-12-11"
  },
  "/it/cps-test/": {
   "hash": "5d89c3ee4938640890be78676e290dcb",
@@ -1008,8 +1008,8 @@
   "date": "2026-11-19"
  },
  "/it/discord-mic-test/": {
-  "hash": "2ce04db80834752f89b30cd85e0461c9",
-  "date": "2026-11-19"
+  "hash": "99cf815ec66b681bc4b4fe60b63e1dfd",
+  "date": "2026-12-11"
  },
  "/it/gamepad-test/": {
   "hash": "96f5c188ee18737ad0a8a462a1c1c8c6",
@@ -1056,24 +1056,24 @@
   "date": "2026-11-19"
  },
  "/it/headphone-test/": {
-  "hash": "440922070319ca6566e490645618c7a1",
-  "date": "2026-11-19"
+  "hash": "3688da4b5767d657dc81569cb5b2b16a",
+  "date": "2026-12-11"
  },
  "/it/hearing-test/": {
   "hash": "84b410b5df9da56b30a1b062a2c31f85",
   "date": "2026-11-19"
  },
  "/it/iphone-mic-test/": {
-  "hash": "9e4ca7c0ee185817eda1a0d141c41f2b",
-  "date": "2026-11-19"
+  "hash": "7e5be2c4735523483589d9aaec910be1",
+  "date": "2026-12-11"
  },
  "/it/keyboard-test/": {
   "hash": "45b13944c7222d1fdbfd8cf5f7064cb7",
   "date": "2026-11-19"
  },
  "/it/mic-test/": {
-  "hash": "8b742802def06187335b51682841d3d5",
-  "date": "2026-11-19"
+  "hash": "e3c337bc8592dd035d8e56ec60b526d4",
+  "date": "2026-12-11"
  },
  "/it/mouse-test/": {
   "hash": "4dd2b4e1f25c7f1524f7c814d3dafe1d",
@@ -1088,8 +1088,8 @@
   "date": "2026-11-19"
  },
  "/it/speaker-test/": {
-  "hash": "69a8a8d1c4f36319f796b47e19965449",
-  "date": "2026-11-19"
+  "hash": "ee49c2ada0400f283fc3459ee1dda69a",
+  "date": "2026-12-11"
  },
  "/it/typing-test/": {
   "hash": "a247ae3b6d5f69d5371e61396cbcff68",
@@ -1104,24 +1104,24 @@
   "date": "2026-11-19"
  },
  "/it/webcam-test/": {
-  "hash": "140f1d1f0d9c982ff74cc8f149af9991",
-  "date": "2026-11-19"
+  "hash": "ab3ff77a5b270665bde5affc5b33e194",
+  "date": "2026-12-11"
  },
  "/it/zoom-mic-test/": {
-  "hash": "d6995ee950c1cd3f57d0a576e2abbc19",
-  "date": "2026-11-19"
+  "hash": "2453cf930b90910ffdced99a6bdeaa63",
+  "date": "2026-12-11"
  },
  "/ja/": {
-  "hash": "aa8e37b53f481e7450d256608a65c3eb",
-  "date": "2026-11-19"
+  "hash": "e0af5aa3985a60eddc467b45afcfbfb0",
+  "date": "2026-12-11"
  },
  "/ja/airpods-mic-test/": {
-  "hash": "b3e7cfa1c5cd58cd0afa497ebebfd2d3",
-  "date": "2026-11-19"
+  "hash": "e1bc8f98dfaf450de733af3cd851ec34",
+  "date": "2026-12-11"
  },
  "/ja/android-mic-test/": {
-  "hash": "28947e61ee0a9dc5ac6b7b4dbb88edad",
-  "date": "2026-11-19"
+  "hash": "59d29cf0216f9fae2297a5e83236b5e1",
+  "date": "2026-12-11"
  },
  "/ja/cps-test/": {
   "hash": "fbd1838ee59d18696d186400484f44f3",
@@ -1136,8 +1136,8 @@
   "date": "2026-11-19"
  },
  "/ja/discord-mic-test/": {
-  "hash": "c3096179a2b9e6304fd61588e2bb18d3",
-  "date": "2026-11-19"
+  "hash": "57dcd9c4c504838606dac516ace33f3a",
+  "date": "2026-12-11"
  },
  "/ja/gamepad-test/": {
   "hash": "96cad565f577f10df7c33249af4cac55",
@@ -1184,24 +1184,24 @@
   "date": "2026-11-19"
  },
  "/ja/headphone-test/": {
-  "hash": "e8097135f15cafdcfbd43be81ec02ea8",
-  "date": "2026-11-19"
+  "hash": "90ea3ed0047aa9cfd59a806dadfd5936",
+  "date": "2026-12-11"
  },
  "/ja/hearing-test/": {
   "hash": "0b5fe2c12f689849126f463be18ad9a7",
   "date": "2026-11-19"
  },
  "/ja/iphone-mic-test/": {
-  "hash": "a1757c014678e3513dd183de7f25f306",
-  "date": "2026-11-19"
+  "hash": "ae0c9b5b8e9c47cb847643be4639e4fa",
+  "date": "2026-12-11"
  },
  "/ja/keyboard-test/": {
   "hash": "bb8eb8a557759d0c6a72b94c34fbe108",
   "date": "2026-11-19"
  },
  "/ja/mic-test/": {
-  "hash": "0e858e838bef4d87453ed9a0b93bce42",
-  "date": "2026-11-19"
+  "hash": "426e1287bfd98832363fd180aa1e7206",
+  "date": "2026-12-11"
  },
  "/ja/mouse-test/": {
   "hash": "01751bd800340581c800bdc81e46263a",
@@ -1216,8 +1216,8 @@
   "date": "2026-11-19"
  },
  "/ja/speaker-test/": {
-  "hash": "9d451a264710ae7e738be13e62c11fdb",
-  "date": "2026-11-19"
+  "hash": "3a5639087151c08aedf5e2858cec2eee",
+  "date": "2026-12-11"
  },
  "/ja/typing-test/": {
   "hash": "4869a6743d85941f8ff0b838e3273dc9",
@@ -1232,20 +1232,20 @@
   "date": "2026-11-19"
  },
  "/ja/webcam-test/": {
-  "hash": "64e965ac4aaa1cfefd3e577566bb986a",
-  "date": "2026-11-19"
+  "hash": "e74eb346d6c9cd48f6c656ea6149bcc9",
+  "date": "2026-12-11"
  },
  "/ja/zoom-mic-test/": {
-  "hash": "2391757eeecb8bcc9a7175eb7cf963b2",
-  "date": "2026-11-19"
+  "hash": "2eeaaebfb5f353d8a0c305fdba52c5bb",
+  "date": "2026-12-11"
  },
  "/keyboard-test/": {
   "hash": "91fa5cd56184e518a51e6e3e28566ed4",
   "date": "2026-11-19"
  },
  "/mic-test/": {
-  "hash": "d9e0c0ab76f716b6d001b9044a456a7f",
-  "date": "2026-11-19"
+  "hash": "caab8f93f286b0715324e7d352c87c62",
+  "date": "2026-12-11"
  },
  "/mouse-test/": {
   "hash": "32832cb99a2eaff15d60add781ea4dbb",
@@ -1256,16 +1256,16 @@
   "date": "2026-11-19"
  },
  "/pt/": {
-  "hash": "fe30457db47751e6e8beb006b626324b",
-  "date": "2026-11-19"
+  "hash": "d62851eb5b21a4e6ba3adfba6ef0bf7a",
+  "date": "2026-12-11"
  },
  "/pt/airpods-mic-test/": {
-  "hash": "c6f6fab9adee3458d6e1e220e6a53742",
-  "date": "2026-11-19"
+  "hash": "f9deb53af2eb014dd3207eacd607c957",
+  "date": "2026-12-11"
  },
  "/pt/android-mic-test/": {
-  "hash": "2c3191bf424852147103e0fb080d4da7",
-  "date": "2026-11-19"
+  "hash": "6445278aa6b7a562fcf8799f97a96767",
+  "date": "2026-12-11"
  },
  "/pt/cps-test/": {
   "hash": "f0245c35db0ded19294c3c787b04c535",
@@ -1280,8 +1280,8 @@
   "date": "2026-11-19"
  },
  "/pt/discord-mic-test/": {
-  "hash": "fca79ce11c7017b97491ef3b24bc1c7d",
-  "date": "2026-11-19"
+  "hash": "22ceacaddb8d816e26877f3db27add8a",
+  "date": "2026-12-11"
  },
  "/pt/gamepad-test/": {
   "hash": "0f6ce007cd0094920b6985b498e2eb5c",
@@ -1328,24 +1328,24 @@
   "date": "2026-11-19"
  },
  "/pt/headphone-test/": {
-  "hash": "cbc6b29804f36d86e4eb034804480179",
-  "date": "2026-11-19"
+  "hash": "e3f513a088319f24aa2b27cd37f954b2",
+  "date": "2026-12-11"
  },
  "/pt/hearing-test/": {
   "hash": "0400c7666083ddd006b61067c70bbf3a",
   "date": "2026-11-19"
  },
  "/pt/iphone-mic-test/": {
-  "hash": "35b9842dc6b5233de96c9b4005ad712b",
-  "date": "2026-11-19"
+  "hash": "e7ac6fb7a7a7ddf1499652bd8ebb5623",
+  "date": "2026-12-11"
  },
  "/pt/keyboard-test/": {
   "hash": "3b93cec8f48b2fcba88d964f7e3513db",
   "date": "2026-11-19"
  },
  "/pt/mic-test/": {
-  "hash": "5730b567e86a53a65b7ea95da92f7ead",
-  "date": "2026-11-19"
+  "hash": "6a8203f1b94965ba7272c18fcaf43f63",
+  "date": "2026-12-11"
  },
  "/pt/mouse-test/": {
   "hash": "0c8e2c8ac3203bfcedccccff7ce35e53",
@@ -1360,8 +1360,8 @@
   "date": "2026-11-19"
  },
  "/pt/speaker-test/": {
-  "hash": "8e05bd6b6db3b810def81af9613e873e",
-  "date": "2026-11-19"
+  "hash": "5eba3c995b259884fb451862373aa8bf",
+  "date": "2026-12-11"
  },
  "/pt/typing-test/": {
   "hash": "82fb410377ef02c0bdfc6ec278c18b2a",
@@ -1376,12 +1376,12 @@
   "date": "2026-11-19"
  },
  "/pt/webcam-test/": {
-  "hash": "7cda366f019d845eded392e33354b398",
-  "date": "2026-11-19"
+  "hash": "6d04b64f4ec24b129eec11c3ed3f9a7e",
+  "date": "2026-12-11"
  },
  "/pt/zoom-mic-test/": {
-  "hash": "9d961f86b18645c8d269f9d7b9daed40",
-  "date": "2026-11-19"
+  "hash": "645a018312a4dfbde5048c6fba9fd7d4",
+  "date": "2026-12-11"
  },
  "/reaction-time-test/": {
   "hash": "6883ec8392c6c69af958c18c7a760424",
@@ -1392,16 +1392,16 @@
   "date": "2026-11-19"
  },
  "/ru/": {
-  "hash": "c91e30dc01bd7484a1d75a364e767c13",
-  "date": "2026-11-19"
+  "hash": "59e0b8cc45a379d217c66006167974dc",
+  "date": "2026-12-11"
  },
  "/ru/airpods-mic-test/": {
-  "hash": "fc31e08b0f49e8b4a8d74f4f68613fc3",
-  "date": "2026-11-19"
+  "hash": "f56c960ce8ef88de5f5f1c236b430834",
+  "date": "2026-12-11"
  },
  "/ru/android-mic-test/": {
-  "hash": "f0cbcc61304b255f95e81c1f988c2e83",
-  "date": "2026-11-19"
+  "hash": "528dc6c0d0db9197136838a6be6616cc",
+  "date": "2026-12-11"
  },
  "/ru/cps-test/": {
   "hash": "bceb5f2344d4736784b8476bc2b28b26",
@@ -1416,8 +1416,8 @@
   "date": "2026-11-19"
  },
  "/ru/discord-mic-test/": {
-  "hash": "1fcc5d1616f08f4dacb1fc7998508f11",
-  "date": "2026-11-19"
+  "hash": "7b97ee8d91f3c6495b667557832e5dec",
+  "date": "2026-12-11"
  },
  "/ru/gamepad-test/": {
   "hash": "dde8614c7e22b2524a9a00f46f403132",
@@ -1464,24 +1464,24 @@
   "date": "2026-11-19"
  },
  "/ru/headphone-test/": {
-  "hash": "766707ed23b81d5a151f06adc11d6f0c",
-  "date": "2026-11-19"
+  "hash": "456371624ad3cd9a2fad94c3ef052e20",
+  "date": "2026-12-11"
  },
  "/ru/hearing-test/": {
   "hash": "3c6ad825f76f7ca035feca7e86dff317",
   "date": "2026-11-19"
  },
  "/ru/iphone-mic-test/": {
-  "hash": "bfb77c73499516e4a0c74940b21bf4b7",
-  "date": "2026-11-19"
+  "hash": "f7b21cbfd594866c0a00204298332b2c",
+  "date": "2026-12-11"
  },
  "/ru/keyboard-test/": {
   "hash": "0c216fb13c8690d7a534549a423e34ec",
   "date": "2026-11-19"
  },
  "/ru/mic-test/": {
-  "hash": "d0f1cccff588ac4bfb9d4d35c9dbac66",
-  "date": "2026-11-19"
+  "hash": "f98bb9c3a6f710dff4315f9c1fced6b7",
+  "date": "2026-12-11"
  },
  "/ru/mouse-test/": {
   "hash": "2436e1f5b76772b6856c68b02b3e3b98",
@@ -1496,8 +1496,8 @@
   "date": "2026-11-19"
  },
  "/ru/speaker-test/": {
-  "hash": "25474a73c5550cc0720bce0f7ca16f67",
-  "date": "2026-11-19"
+  "hash": "72a4ee0d530e94603baeb59a22c94538",
+  "date": "2026-12-11"
  },
  "/ru/typing-test/": {
   "hash": "325154fd305cbc7e107f0ce26d521db9",
@@ -1512,28 +1512,28 @@
   "date": "2026-11-19"
  },
  "/ru/webcam-test/": {
-  "hash": "6c086a18250b2d95ce23cc9b820c28ca",
-  "date": "2026-11-19"
+  "hash": "8b52863043cc2f665e1e232aa8942b64",
+  "date": "2026-12-11"
  },
  "/ru/zoom-mic-test/": {
-  "hash": "eade15f35bc2860abcc50f2073ab22e2",
-  "date": "2026-11-19"
+  "hash": "931057ef84078aff530c58a3c051add9",
+  "date": "2026-12-11"
  },
  "/speaker-test/": {
-  "hash": "9f7c207c3471a34e60c83b5e52376d1c",
-  "date": "2026-11-19"
+  "hash": "623dca58e3e0583a076ec102bc9d7d87",
+  "date": "2026-12-11"
  },
  "/tr/": {
-  "hash": "6d8b6823e1a07c3fc0f8d93b8c921f88",
-  "date": "2026-11-19"
+  "hash": "63e4d57ec3ea8f3602904d178bb2f2de",
+  "date": "2026-12-11"
  },
  "/tr/airpods-mic-test/": {
-  "hash": "724d171622ceb78b998fb342fd388b1d",
-  "date": "2026-11-19"
+  "hash": "27414b9777de52173877895c2502a63a",
+  "date": "2026-12-11"
  },
  "/tr/android-mic-test/": {
-  "hash": "aafb5415e666e17d45a728d627638909",
-  "date": "2026-11-19"
+  "hash": "d1d67072635c3b1d3ac57a0fc8c63588",
+  "date": "2026-12-11"
  },
  "/tr/cps-test/": {
   "hash": "306390bd94298555a6ca8d87c2593120",
@@ -1548,8 +1548,8 @@
   "date": "2026-11-19"
  },
  "/tr/discord-mic-test/": {
-  "hash": "488203bafc5dc0c28675bc5730d837dd",
-  "date": "2026-11-19"
+  "hash": "dcccebc041eacd84209c71cf88546225",
+  "date": "2026-12-11"
  },
  "/tr/gamepad-test/": {
   "hash": "89140e54df949d6e9c8b52bade73e6ac",
@@ -1596,24 +1596,24 @@
   "date": "2026-11-19"
  },
  "/tr/headphone-test/": {
-  "hash": "a17add19f67c2140145cc5fa665ac6c9",
-  "date": "2026-11-19"
+  "hash": "1282567aa0549331cd8b74ca54fe2f68",
+  "date": "2026-12-11"
  },
  "/tr/hearing-test/": {
   "hash": "0e277c2e9d42f8fd9763dba68782e5a0",
   "date": "2026-11-19"
  },
  "/tr/iphone-mic-test/": {
-  "hash": "8bd06a1c3be36c11ecdd6e1634954cb7",
-  "date": "2026-11-19"
+  "hash": "c074439d8e7aa32206ba3d570111853d",
+  "date": "2026-12-11"
  },
  "/tr/keyboard-test/": {
   "hash": "48b3137ff817f3595014e0c24767dc71",
   "date": "2026-11-19"
  },
  "/tr/mic-test/": {
-  "hash": "df692e648b66c50aee07a2813c3fe071",
-  "date": "2026-11-19"
+  "hash": "10e4fe0d40c979dc595f4870bc5176c4",
+  "date": "2026-12-11"
  },
  "/tr/mouse-test/": {
   "hash": "78fa3f88a454bf12341c732274d06535",
@@ -1628,8 +1628,8 @@
   "date": "2026-11-19"
  },
  "/tr/speaker-test/": {
-  "hash": "180b224c9a76c64290cf47318f09c6f0",
-  "date": "2026-11-19"
+  "hash": "7eb240b15fcd4907f6b7184f1f9c3ec7",
+  "date": "2026-12-11"
  },
  "/tr/typing-test/": {
   "hash": "b613d3ed11bd5e1bc47641f2fe889ae5",
@@ -1644,12 +1644,12 @@
   "date": "2026-11-19"
  },
  "/tr/webcam-test/": {
-  "hash": "5ced9c95d184626f9da0cb620a710948",
-  "date": "2026-11-19"
+  "hash": "63f4c87e27398d168d40b08276705892",
+  "date": "2026-12-11"
  },
  "/tr/zoom-mic-test/": {
-  "hash": "cf3612a9d59fdc1766bb7c0ab27b2c16",
-  "date": "2026-11-19"
+  "hash": "335401902c78d9ab6ed998bb594921a9",
+  "date": "2026-12-11"
  },
  "/typing-test/": {
   "hash": "0fadff89b858ec89b9d4eaf2b569f3d9",
@@ -1664,15 +1664,15 @@
   "date": "2026-11-19"
  },
  "/webcam-test/": {
-  "hash": "9dd98e299f2417695886934c64d20d2e",
-  "date": "2026-11-19"
+  "hash": "6409b8e3d465101b2457b7c1c9c673ef",
+  "date": "2026-12-11"
  },
  "/widget/": {
   "hash": "08e83c1872cb00c4aa98dfc997ee7f19",
   "date": "2026-12-09"
  },
  "/zoom-mic-test/": {
-  "hash": "ba4f734349bb48c4dd55793794f3b3ba",
-  "date": "2026-11-19"
+  "hash": "a700365dc4ff4c2c6546b9fc4191c377",
+  "date": "2026-12-11"
  }
 }

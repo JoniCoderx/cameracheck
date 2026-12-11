@@ -307,7 +307,12 @@
     "we3": "Tekan tombol dan biarkan suaranya berbunyi. Ulangi 2 atau 3 kali jika suara masih teredam.",
     "weNote": "Ini bisa membantu mendorong air keluar, tetapi tidak bisa memperbaiki speaker yang rusak. Jika suara tetap teredam setelah beberapa kali, biarkan ponsel mengering beberapa jam.",
     "startWe": "Keluarkan air sekarang",
-    "fixIt": "Tidak berfungsi? Solusi langkah demi langkah:"
+    "fixIt": "Tidak berfungsi? Solusi langkah demi langkah:",
+    "net": "Koneksi",
+    "jitter": "jitter",
+    "lightDark": "terlalu gelap",
+    "lightBright": "terlalu terang",
+    "netNote": "Koneksi = latensi dan jitter ke server situs ini. Di bawah 150 ms dan jitter 30 ms cukup untuk panggilan video. Kecepatan bandwidth tidak diukur."
   },
   "pages": {
     "home": {

@@ -307,7 +307,12 @@
     "we3": "Press the button and let it play. Repeat 2 or 3 times if the sound is still muffled.",
     "weNote": "This can help push water out, but it can't fix a damaged speaker. If the sound stays muffled after a few tries, let the phone dry for a few hours.",
     "startWe": "Eject water now",
-    "fixIt": "Not working? Step-by-step fix:"
+    "fixIt": "Not working? Step-by-step fix:",
+    "net": "Connection",
+    "jitter": "jitter",
+    "lightDark": "too dark",
+    "lightBright": "too bright",
+    "netNote": "Connection = round-trip time and jitter to this site's server. Under 150 ms and 30 ms jitter is fine for video calls. It doesn't measure bandwidth."
   },
   "pages": {
     "home": {

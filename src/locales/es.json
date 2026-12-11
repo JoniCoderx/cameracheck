@@ -307,7 +307,12 @@
     "we3": "Pulsa el botón y deja que suene. Repite 2 o 3 veces si el sonido sigue apagado.",
     "weNote": "Puede ayudar a sacar el agua, pero no arregla un altavoz dañado. Si el sonido sigue apagado tras varios intentos, deja secar el móvil unas horas.",
     "startWe": "Expulsar agua ahora",
-    "fixIt": "¿No funciona? Solución paso a paso:"
+    "fixIt": "¿No funciona? Solución paso a paso:",
+    "net": "Conexión",
+    "jitter": "jitter",
+    "lightDark": "muy oscuro",
+    "lightBright": "muy brillante",
+    "netNote": "Conexión = latencia y jitter hasta el servidor de este sitio. Menos de 150 ms y 30 ms de jitter es suficiente para videollamadas. No mide el ancho de banda."
   },
   "pages": {
     "home": {

@@ -307,7 +307,12 @@
     "we3": "Appuyez sur le bouton et laissez jouer. Recommencez 2 ou 3 fois si le son reste étouffé.",
     "weNote": "Cela peut aider à chasser l'eau, mais ne répare pas un haut-parleur abîmé. Si le son reste étouffé après plusieurs essais, laissez sécher le téléphone quelques heures.",
     "startWe": "Éjecter l'eau maintenant",
-    "fixIt": "Ça ne marche pas ? Solution pas à pas :"
+    "fixIt": "Ça ne marche pas ? Solution pas à pas :",
+    "net": "Connexion",
+    "jitter": "gigue",
+    "lightDark": "trop sombre",
+    "lightBright": "trop lumineux",
+    "netNote": "Connexion = latence et gigue vers le serveur de ce site. Moins de 150 ms et 30 ms de gigue suffisent pour les appels vidéo. Le débit n'est pas mesuré."
   },
   "pages": {
     "home": {

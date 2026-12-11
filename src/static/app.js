@@ -405,6 +405,8 @@
     const pct = Math.round((s / (d.length / 4) / 255) * 100);
     $('#cBri').textContent = pct + '%';
     cam.dark = pct < 3 ? (cam.dark || 0) + 1 : 0;
+    const light = pct < 22 ? 'lightDark' : pct > 88 ? 'lightBright' : '';
+    if (light !== cam.light) { cam.light = light; renderResults(); }
     if (cam.dark === 3) showFix('cam', 'cam'); else if (cam.dark === 0) hideFix('cam');
   }
 
@@ -629,12 +631,33 @@
   function resultValue(k) {
     const s = status[k];
     if (k === 'mic' && mic.score != null) return mic.score + '/100 · ' + mic.grade;
-    if (k === 'cam' && s === 'working' && cam.res) return cam.res + (cam.fps ? ' · ' + cam.fps + ' fps' : '');
+    if (k === 'cam' && s === 'working' && cam.res) return cam.res + (cam.fps ? ' · ' + cam.fps + ' fps' : '') + (cam.light ? ' · ' + t(cam.light) : '');
+    if (k === 'net') return net.ms == null ? t(net.busy ? 'testing' : 'notTested') : net.ms + ' ms · ' + t('jitter') + ' ' + net.jit + ' ms';
     return t(s);
   }
+  // connection: 10 uncached round trips to this site's own server (no third party). Latency and jitter only, not bandwidth.
+  const net = { ms: null, jit: null, busy: false };
+  ICO.net = '<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9M12 3C9.5 5.6 8.2 8.6 8.2 12s1.3 6.4 3.8 9"/></svg>';
+  async function testNet() {
+    if (net.busy || !window.fetch) return; net.busy = true; status.net = 'testing'; renderResults();
+    const rt = [];
+    for (let i = 0; i < 11; i++) {
+      const t0 = performance.now();
+      try { await fetch('/favicon.svg?n=' + Date.now() + i, { cache: 'no-store', method: 'HEAD' }); if (i) rt.push(performance.now() - t0); } catch (e) {}
+    }
+    net.busy = false;
+    if (rt.length < 5) { status.net = 'failed'; renderResults(); return; }
+    const sorted = [...rt].sort((a, b) => a - b);
+    net.ms = Math.round(sorted[sorted.length >> 1]);
+    let d = 0; for (let i = 1; i < rt.length; i++) d += Math.abs(rt[i] - rt[i - 1]);
+    net.jit = Math.round(d / (rt.length - 1));
+    status.net = net.ms < 200 && net.jit < 40 ? 'working' : 'failed';
+    logEvent('net_test', { ms: net.ms, jitter: net.jit }); renderResults();
+  }
+  window.__netTest = testNet;
   function renderResults() {
     const grid = $('#resGrid'); if (!grid) return;
-    const keys = (PAGE.tools || []).filter((k) => k !== 'rec');
+    const keys = (PAGE.tools || []).filter((k) => k !== 'rec').concat(PAGE.page === 'home' ? ['net'] : []);
     grid.innerHTML = '';
     keys.forEach((k) => {
       const tile = document.createElement('div');
@@ -651,7 +674,7 @@
     const h = $('#resHint'); if (h) h.hidden = any;
   }
   function resultsText() {
-    const keys = (PAGE.tools || []).filter((k) => k !== 'rec' && status[k] !== 'notTested');
+    const keys = (PAGE.tools || []).concat(PAGE.page === 'home' && net.ms != null ? ['net'] : []).filter((k) => k !== 'rec' && (status[k] || 'notTested') !== 'notTested');
     return 'MicTest+ · ' + keys.map((k) => t(k) + ': ' + resultValue(k)).join(' · ');
   }
   const shareUrl = () => location.origin + location.pathname;
@@ -711,6 +734,7 @@
     if (['all', 'mic', 'cam', 'spk', 'rec', 'db', 'hr', 'we'].includes(action)) getCtx();
     const target = { all: '#mic', mic: '#mic', cam: '#cam', spk: '#speaker', rec: '#recorder', db: '#dbm', kb: '#kbd', ms: '#mouse', px: '#pixel', gp: '#gpad', ty: '#typing', cps: '#cpst', rt: '#react', hz: '#hzt', hr: '#hearing', we: '#water' }[action];
     if ($(target)) $(target).scrollIntoView({ behavior: 'smooth' });
+    if (action === 'all' && window.__netTest) window.__netTest();
     if ((action === 'all' || action === 'mic') && !mic.stream) await startMic();
     if ((action === 'all' || action === 'cam') && !cam.stream) await startCam();
     if (action === 'db') { const b = $('#dbBtn'); if (b && !b.classList.contains('on')) b.click(); }

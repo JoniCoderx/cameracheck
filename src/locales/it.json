@@ -307,7 +307,12 @@
     "we3": "Premi il pulsante e lascialo suonare. Ripeti 2 o 3 volte se il suono è ancora ovattato.",
     "weNote": "Può aiutare a spingere fuori l'acqua, ma non ripara un altoparlante danneggiato. Se il suono resta ovattato dopo qualche tentativo, lascia asciugare il telefono per qualche ora.",
     "startWe": "Espelli l'acqua ora",
-    "fixIt": "Non funziona? Soluzione passo passo:"
+    "fixIt": "Non funziona? Soluzione passo passo:",
+    "net": "Connessione",
+    "jitter": "jitter",
+    "lightDark": "troppo scuro",
+    "lightBright": "troppo luminoso",
+    "netNote": "Connessione = latenza e jitter verso il server di questo sito. Sotto 150 ms e 30 ms di jitter va bene per le videochiamate. Non misura la banda."
   },
   "pages": {
     "home": {

@@ -307,7 +307,12 @@
     "we3": "Drücken Sie die Taste und lassen Sie den Ton laufen. Wiederholen Sie es 2 bis 3 Mal, wenn der Klang noch dumpf ist.",
     "weNote": "Das kann helfen, Wasser hinauszudrücken, repariert aber keinen beschädigten Lautsprecher. Bleibt der Klang nach einigen Versuchen dumpf, lassen Sie das Handy ein paar Stunden trocknen.",
     "startWe": "Jetzt Wasser auswerfen",
-    "fixIt": "Funktioniert nicht? Schritt-für-Schritt-Lösung:"
+    "fixIt": "Funktioniert nicht? Schritt-für-Schritt-Lösung:",
+    "net": "Verbindung",
+    "jitter": "Jitter",
+    "lightDark": "zu dunkel",
+    "lightBright": "zu hell",
+    "netNote": "Verbindung = Antwortzeit und Jitter zum Server dieser Website. Unter 150 ms und 30 ms Jitter reicht für Videoanrufe. Die Bandbreite wird nicht gemessen."
   },
   "pages": {
     "home": {

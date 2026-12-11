@@ -851,7 +851,7 @@ const devicesTool = (u) => `
   </div>
 </section>`;
 
-const resultsCard = (u) => `
+const resultsCard = (u, home) => `
 <section class="wrap tool" id="results" aria-labelledby="resTitle">
   <div class="card results">
     <div class="card-head">
@@ -866,6 +866,7 @@ const resultsCard = (u) => `
       </div>
     </div>
     <div class="res-grid" id="resGrid"></div>
+    ${home ? `<p class="muted tool-note">${esc(u.netNote)}</p>` : ''}
   </div>
 </section>`;
 
@@ -975,7 +976,7 @@ ${header(lang, page)}
   <div class="alert wrap" id="secureAlert" hidden></div>
   ${tools}
   ${def.devices ? devicesTool(u) : ''}
-  ${def.tools.some((k) => MEDIA_TOOLS.includes(k)) ? resultsCard(u) : ''}
+  ${def.tools.some((k) => MEDIA_TOOLS.includes(k)) ? resultsCard(u, isHome) : ''}
   ${adSlot('afterTool', u.ad)}
   ${others}
   <article class="wrap article">
