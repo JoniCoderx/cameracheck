@@ -1,0 +1,201 @@
+{
+  "ui": {
+    "title": "Why can't anyone hear me?",
+    "lead": "A 10-second check: the browser listens to your mic, tells you what it found and shows the next fix.",
+    "step1": "Where is the problem?",
+    "step2": "Speak normally for a few seconds",
+    "step3": "Result and next fix",
+    "go": "Start the check",
+    "listening": "Listening… say a few sentences at your normal volume.",
+    "observed": "What the browser measured",
+    "peak": "Loudest moment",
+    "speech": "Speech level",
+    "noise": "Background",
+    "clip": "Clipping",
+    "units": "Levels are dBFS: relative to your mic's maximum, not calibrated loudness.",
+    "next": "Do this next",
+    "limits": "The browser only hears what your mic sends to this page. It can't see {app}'s settings or what other people hear, so the steps for {app} are the most likely fixes, not a measurement.",
+    "play": "Record 5 s and hear yourself",
+    "retest": "Test again",
+    "other": "Try another input",
+    "verify": "Fixed something? Press Test again to check it.",
+    "homeCta": "Find my mic problem"
+  },
+  "apps": {
+    "discord": "Discord",
+    "zoom": "Zoom",
+    "teams": "Microsoft Teams",
+    "meet": "Google Meet",
+    "airpods": "AirPods / Bluetooth",
+    "other": "Another app"
+  },
+  "results": {
+    "good": {
+      "title": "Your microphone works",
+      "why": "Your voice reaches the browser clearly, without clipping or heavy background noise. If people still can't hear you, the problem is almost certainly a setting inside {app}, not the mic."
+    },
+    "quiet": {
+      "title": "Your microphone is too quiet",
+      "why": "The browser hears you, but your speech peaks around {speech} dBFS. Clear call audio usually sits between -30 and -10 dBFS, so others may hear you faintly or have their app cut you out."
+    },
+    "silent": {
+      "title": "Your browser hears no sound",
+      "why": "The microphone is connected and allowed, but the signal stayed at {peak} dBFS for the whole test: practically silence. The selected input is probably muted, the wrong one, or switched off."
+    },
+    "loud": {
+      "title": "Your microphone is too loud (clipping)",
+      "why": "{clip} of the test hit the maximum level. That distortion makes you sound crackly or robotic to others."
+    },
+    "noisy": {
+      "title": "Background noise is drowning out your voice",
+      "why": "Your speech is only {gap} dB above the background noise ({noise} dBFS). Apps may treat your voice as noise and suppress it."
+    },
+    "denied": {
+      "title": "Microphone access is blocked",
+      "why": "The browser refused access to the microphone, so it couldn't test it. The same block often stops call apps too."
+    },
+    "missing": {
+      "title": "No microphone was found",
+      "why": "Your device reports no audio input at all, so there is nothing to test."
+    },
+    "busy": {
+      "title": "Another app is holding the microphone",
+      "why": "The microphone exists but couldn't be opened. Another app or tab is probably using it right now."
+    },
+    "lost": {
+      "title": "The microphone disconnected during the test",
+      "why": "The input stopped while we were listening: a cable, USB port or Bluetooth connection dropped."
+    },
+    "unsupported": {
+      "title": "This browser can't test microphones",
+      "why": "This browser or page doesn't give websites access to the microphone."
+    }
+  },
+  "steps": {
+    "denied": [
+      "Click the lock or settings icon next to the address bar, set Microphone to Allow, then press Test again.",
+      {
+        "win": "Windows: Settings → Privacy & security → Microphone → turn on Microphone access and Let desktop apps access your microphone.",
+        "mac": "Mac: System Settings → Privacy & Security → Microphone → turn on your browser (and your call app).",
+        "phone": "Phone: allow the microphone for your browser in the system Settings app, then reload this page."
+      }
+    ],
+    "missing": [
+      "Plug the headset or USB mic in directly (not through a hub) and press Test again.",
+      {
+        "win": "Windows: Settings → System → Sound → Input. If nothing is listed, open Device Manager → Audio inputs and outputs and check for a disabled device.",
+        "mac": "Mac: System Settings → Sound → Input should list your microphone.",
+        "phone": "Phone: disconnect Bluetooth devices, the phone's own mic should then be used."
+      }
+    ],
+    "busy": [
+      "Close Zoom, Teams, Discord, OBS and other tabs that use the mic, then press Test again.",
+      {
+        "win": "Windows: Settings → System → Sound → your mic → Properties → Advanced → untick Allow applications to take exclusive control of this device.",
+        "mac": "Mac: quit apps that show the orange microphone dot in the menu bar.",
+        "phone": "Phone: end any call or recording app, then reload this page."
+      }
+    ],
+    "lost": [
+      "Reconnect the microphone (or re-pair the Bluetooth headset), select it in the list above and press Test again."
+    ],
+    "unsupported": [
+      "Open this page in a current version of Chrome, Edge, Firefox or Safari. Inside some apps' built-in browsers the mic is blocked: use the real browser instead."
+    ],
+    "silent": [
+      "Check the mute switch or button on the headset or the cable.",
+      "Pick another input in the microphone list above: the browser may be listening to a mic you're not using.",
+      {
+        "win": "Windows: Settings → System → Sound → Input → choose your mic and make sure Input volume isn't 0.",
+        "mac": "Mac: System Settings → Sound → Input → choose your mic and raise Input volume.",
+        "phone": "Phone: remove the case and disconnect Bluetooth, then test again."
+      }
+    ],
+    "quiet": [
+      "Move the mic closer: about a hand's width from your mouth for headsets and desk mics.",
+      {
+        "win": "Windows: Settings → System → Sound → your mic → raise Input volume to 80-100. Under Advanced, try Microphone Boost +10 dB if your driver offers it.",
+        "mac": "Mac: System Settings → Sound → Input → move Input volume to the right.",
+        "phone": "Phone: make sure nothing covers the mic hole and remove the case."
+      }
+    ],
+    "loud": [
+      "Move the mic a little further away and avoid blowing into it.",
+      {
+        "win": "Windows: Settings → System → Sound → your mic → lower Input volume and turn Microphone Boost off.",
+        "mac": "Mac: System Settings → Sound → Input → lower Input volume.",
+        "phone": "Phone: hold the phone further from your mouth."
+      },
+      "On USB or XLR mics, turn the gain knob down until loud words stay below the red."
+    ],
+    "noisy": [
+      "Close the window, turn off fans or move away from them, and use a headset mic instead of a laptop mic if you can."
+    ]
+  },
+  "appSteps": {
+    "discord": {
+      "good": [
+        "Discord: User Settings (gear) → Voice & Video → Input Device → pick this mic by name instead of Default.",
+        "Under Input Mode, check you're not on Push to Talk without knowing the key. Turn off Automatically determine input sensitivity and drag the slider left until your voice lights the bar.",
+        "Still nothing? On the same page, set Audio Subsystem to Standard (or Legacy) and press Reset Voice Settings at the bottom."
+      ],
+      "quiet": [
+        "Discord: Voice & Video → raise Input Volume and lower the Input Sensitivity threshold so quiet speech still opens the mic."
+      ],
+      "noisy": [
+        "Discord: Voice & Video → Noise Suppression → Krisp. It removes fans and keyboard noise before others hear it."
+      ]
+    },
+    "zoom": {
+      "good": [
+        "In the meeting: click the arrow next to Mute and choose this microphone. If you see Join Audio, click it and choose Join with Computer Audio.",
+        "Zoom app → Settings → Audio → Microphone → choose this mic and press Test Mic. Untick Automatically adjust microphone volume if your level keeps dropping.",
+        "If the host muted everyone, the mic icon stays crossed out: ask the host to let participants unmute."
+      ],
+      "quiet": [
+        "Zoom: Settings → Audio → untick Automatically adjust microphone volume and drag the Input Volume slider up."
+      ],
+      "noisy": [
+        "Zoom: Settings → Audio → Background noise suppression → set it to Auto or High."
+      ]
+    },
+    "teams": {
+      "good": [
+        "Teams: Settings and more (…) → Settings → Devices (Devices and audio in new Teams) → Microphone → choose this mic.",
+        "Use Make a test call on the same page: it records you and plays it back.",
+        "In a meeting, check the mic button isn't crossed out and that the meeting allows attendees to unmute."
+      ],
+      "quiet": [
+        "Teams has no separate input volume: raise it in your system settings (see above), then make a test call."
+      ],
+      "noisy": [
+        "Teams: Settings → Devices → Noise suppression → set it to Auto or High."
+      ]
+    },
+    "meet": {
+      "good": [
+        "Google Meet: More options (⋮) → Settings → Audio → Microphone → choose this mic. The dots next to it move when you speak.",
+        "If Meet says the mic is blocked, click the camera/mic icon in the address bar and choose Always allow, then reload the meeting."
+      ],
+      "quiet": [
+        "Meet has no input volume: raise it in your system settings (see above)."
+      ],
+      "noisy": [
+        "Meet: Settings → Audio → turn on Noise cancellation (available on many Workspace plans)."
+      ]
+    },
+    "airpods": {
+      "good": [
+        "On Windows, choose the AirPods entry called Headset or Hands-Free as the input in your call app. The other entry has no microphone.",
+        "Calls sound worse than music on Bluetooth: when the mic is on, the connection switches to a lower-quality hands-free mode. That's normal, not a fault."
+      ],
+      "quiet": [
+        "iPhone: Settings → Bluetooth → (i) next to your AirPods → Microphone → try Always Left, then Always Right. If one side is much quieter, clean that AirPod's mic mesh with a dry cotton swab.",
+        "During a call on iPhone, open Control Center → Mic Mode and try Standard instead of Voice Isolation."
+      ],
+      "noisy": [
+        "During a call on iPhone, open Control Center → Mic Mode → Voice Isolation to cut background noise."
+      ]
+    }
+  }
+}

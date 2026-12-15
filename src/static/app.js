@@ -97,6 +97,72 @@
     logEvent('fix_shown', { tool: sec, guide: key });
   }
   const hideFix = (sec) => { const el = $('#fix-' + sec); if (el) el.hidden = true; };
+
+  // ---- guided "why can't anyone hear me?" check: classifies only what the browser measured ----
+  const DXT = window.DX, dxEl = $('#dx');
+  const dx = { on: false, buf: [], clip: 0, app: dxEl ? dxEl.dataset.app : 'other', timer: 0, runs: 0 };
+  const dxFmt = (str, o) => String(str).replace(/\{(\w+)\}/g, (m, k) => (k in o ? o[k] : m));
+  function dxShow(state) { // 0 choose, 1 listening, 2 result
+    if (!dxEl) return;
+    $$('#dx .dx-steps li').forEach((li, i) => li.classList.toggle('on', i <= state));
+    $('#dxLive').hidden = state !== 1; $('#dxRes').hidden = state !== 2; $('#dxGo').hidden = state !== 0;
+  }
+  function dxFinish(kind, m) {
+    dx.on = false; clearInterval(dx.timer);
+    const R = DXT.results[kind], appName = DXT.apps[dx.app] || '';
+    const vals = m ? { peak: m.peak, speech: m.speech, noise: m.noise, gap: m.speech - m.noise, clip: m.clip + '%', app: appName } : { app: appName };
+    setText('#dxH', R.title); setText('#dxWhy', dxFmt(R.why, vals));
+    $('#dxRes').className = 'dx-result ' + (kind === 'good' ? 'ok' : 'bad');
+    $('#dxObs').hidden = $('#dxUnits').hidden = !m;
+    const lv = (v) => (v <= -90 ? '< -90' : v) + ' dBFS';
+    if (m) { setText('#dxPeak', lv(m.peak)); setText('#dxSpeech', lv(m.speech)); setText('#dxNoise', lv(m.noise)); setText('#dxClip', m.clip + '%'); }
+    const pick = (x) => (typeof x === 'string' ? x : x[plat] || x.win);
+    const own = ((DXT.appSteps[dx.app] || {})[kind]) || [];
+    const steps = (kind === 'good' ? own : (DXT.steps[kind] || []).map(pick).concat(own));
+    const ol = $('#dxNext'); ol.innerHTML = '';
+    steps.forEach((x) => { const li = document.createElement('li'); li.textContent = x; ol.append(li); });
+    setText('#dxLimits', dx.app === 'other' ? '' : dxFmt(DXT.ui.limits, { app: appName }));
+    $('#dxOther').hidden = !['silent', 'quiet', 'missing', 'lost'].includes(kind) || $$('#micSelect option').length < 2;
+    dxShow(2); $('#dxRes').focus({ preventScroll: true });
+    logEvent('dx_result', { result: kind, app: dx.app, run: dx.runs });
+  }
+  function dxMeasure() {
+    dx.buf = []; dx.clip = 0; dx.on = true; dxShow(1);
+    const t0 = performance.now(), DUR = 7000;
+    clearInterval(dx.timer);
+    dx.timer = setInterval(() => {
+      const p = Math.min(1, (performance.now() - t0) / DUR); $('#dxProg').style.width = Math.round(p * 100) + '%';
+      if (!mic.stream) { dxFinish(mic.err ? 'denied' : 'lost'); return; }
+      if (p < 1) return;
+      const b = dx.buf, n = b.length; if (n < 10) { dxFinish('silent', { peak: -100, speech: -100, noise: -100, clip: 0 }); return; }
+      const sorted = [...b].sort((a, c) => a - c), q = (x) => Math.round(sorted[Math.min(n - 1, Math.floor(x * n))]);
+      const m = { peak: Math.round(sorted[n - 1]), speech: q(0.9), noise: q(0.05), clip: Math.round((dx.clip / n) * 1000) / 10 };
+      const kind = m.peak < -55 ? 'silent' : m.clip > 2 ? 'loud' : m.speech < -38 ? 'quiet' : m.noise > -50 && m.speech - m.noise < 12 ? 'noisy' : 'good';
+      dxFinish(kind, m);
+    }, 100);
+  }
+  async function dxStart(retest) {
+    if (!DXT || !dxEl) return;
+    dx.runs++; logEvent(retest ? 'dx_retest' : 'dx_start', { app: dx.app });
+    if (!hasMedia) { dxFinish('unsupported'); return; }
+    if (!mic.stream) await startMic();
+    if (!mic.stream) {
+      const e = mic.err; dxFinish(e === 'NotAllowedError' || e === 'SecurityError' ? 'denied' : e === 'NotFoundError' || e === 'OverconstrainedError' || e === 'DevicesNotFoundError' ? 'missing' : e === 'NotReadableError' || e === 'AbortError' || e === 'TrackStartError' ? 'busy' : 'unsupported');
+      return;
+    }
+    dxMeasure();
+  }
+  if (dxEl && DXT) {
+    $$('#dx .dx-app').forEach((b) => b.addEventListener('click', () => {
+      dx.app = b.dataset.app; $$('#dx .dx-app').forEach((x) => { x.classList.toggle('on', x === b); x.setAttribute('aria-checked', x === b); });
+    }));
+    on('#dxGo', 'click', () => dxStart(false));
+    on('#dxRetest', 'click', () => dxStart(true));
+    on('#dxPlay', 'click', () => { const r = $('#recBtn'); if (r && !r.disabled) r.click(); else dxStart(true); });
+    on('#dxOther', 'click', () => { const sel = $('#micSelect'); if (sel) { sel.scrollIntoView({ block: 'center', behavior: 'smooth' }); sel.focus(); } });
+    window.__dxStart = () => { dxEl.scrollIntoView({ block: 'start', behavior: 'smooth' }); dxStart(false); };
+    if (location.hash === '#dx') setTimeout(() => dxEl.scrollIntoView({ block: 'start' }), 50);
+  }
   const mic = { stream: null, src: null, analyser: null, raf: 0, peak: 0, peakT: 0, heard: false, echo: false, recorder: null };
   const waveC = $('#waveCanvas'), specC = $('#specCanvas');
 
@@ -133,12 +199,14 @@
       $('#mCh').textContent = st.channelCount ? (st.channelCount === 1 ? t('mono') : st.channelCount === 2 ? t('stereo') : st.channelCount) : t('unknown');
       $('#mEc').textContent = st.echoCancellation === undefined ? t('unknown') : st.echoCancellation ? t('on') : t('off');
       $('#mNs').textContent = st.noiseSuppression === undefined ? t('unknown') : st.noiseSuppression ? t('on') : t('off');
-      track.addEventListener('ended', () => stopMic());
+      mic.err = null;
+      track.addEventListener('ended', () => { if (dx.on) dxFinish('lost'); stopMic(); });
       logEvent('mic_test');
       await refreshDevices();
       if (st.deviceId) $('#micSelect').value = st.deviceId;
       loopMic();
     } catch (e) {
+      mic.err = (e && e.name) || 'Error';
       setStatus('mic', 'failed');
       $('#micVerdict').textContent = errMsg(e); $('#micVerdict').className = 'verdict bad';
       showFix('mic', plat === 'phone' ? 'phone' : plat);
@@ -196,6 +264,7 @@
         else if (db < -42) { txt = t('vLow'); cls += ' warn'; }
         else if (pk > 0.98) { txt = t('vLoud'); cls += ' bad'; }
         else { txt = t('vGood'); cls += ' ok'; }
+        if (dx.on) { dx.buf.push(isFinite(db) ? db : -100); if (pk > 0.98) dx.clip++; }
         if (db > -50 && !mic.heard) { mic.heard = true; setStatus('mic', 'working'); hideFix('mic'); }
         if (mic.heard) { mic.samples.push(isFinite(db) ? db : -100); if (pk > 0.98) mic.clips++; if (mic.samples.length > 125) mic.samples.shift(); updateScore(); }
         if (mic.heard && db < -55) cls += ' ok';
@@ -735,6 +804,7 @@
     const target = { all: '#mic', mic: '#mic', cam: '#cam', spk: '#speaker', rec: '#recorder', db: '#dbm', kb: '#kbd', ms: '#mouse', px: '#pixel', gp: '#gpad', ty: '#typing', cps: '#cpst', rt: '#react', hz: '#hzt', hr: '#hearing', we: '#water' }[action];
     if ($(target)) $(target).scrollIntoView({ behavior: 'smooth' });
     if (action === 'all' && window.__netTest) window.__netTest();
+    if (action === 'mic' && window.__dxStart) return window.__dxStart();
     if ((action === 'all' || action === 'mic') && !mic.stream) await startMic();
     if ((action === 'all' || action === 'cam') && !cam.stream) await startCam();
     if (action === 'db') { const b = $('#dbBtn'); if (b && !b.classList.contains('on')) b.click(); }

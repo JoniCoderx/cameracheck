@@ -316,10 +316,10 @@
   },
   "pages": {
     "home": {
-      "title": "Mic & Webcam Test: Free Online Microphone and Camera Check",
-      "description": "Mic test and webcam test in one click. Live mic level meter, recording and playback, camera resolution and FPS check. Free, private, nothing is uploaded.",
-      "h1Html": "Is your <span class=\"grad\">mic &amp; camera</span> working?",
-      "lead": "Test your microphone, webcam and speakers in seconds. No sign‑up, no downloads, nothing leaves your device.",
+      "title": "Mic Test: Find and Fix Your Microphone Problem (Free)",
+      "description": "Nobody can hear you? Test your mic in 10 seconds, see what's wrong (silent, too quiet, noisy or clipping) and get the fix for Discord, Zoom, Teams or AirPods.",
+      "h1Html": "Find and fix your <span class=\"grad\">microphone problem</span>",
+      "lead": "Test your mic in seconds, see exactly what's wrong and get the next fix for Discord, Zoom, Teams or AirPods. Webcam and speaker tests are here too. Nothing leaves your device.",
       "article": [
         {
           "h": "How to test your microphone and webcam online",
@@ -595,57 +595,61 @@
         "name": "Discord mic test",
         "desc": "Check your mic before you join voice."
       },
-      "title": "Discord Mic Test: Check Your Microphone Before Voice Chat",
-      "description": "Free Discord mic test. Check your mic level, hear yourself back and fix the Discord settings that stop friends from hearing you. Runs in your browser.",
-      "h1Html": "<span class=\"grad\">Discord mic test</span>",
-      "lead": "Make sure your mic works before you hop into a voice channel. Test it here, then match the same settings in Discord.",
+      "title": "Discord Mic Works but Nobody Can Hear You? Test and Fix It",
+      "description": "Your mic works but friends can't hear you on Discord? Check what your mic sends in 10 seconds, then fix input device, Push to Talk, sensitivity and server mute.",
+      "h1Html": "Discord mic works but <span class=\"grad\">nobody can hear you?</span>",
+      "lead": "First check that your mic reaches the browser, then work through the Discord settings that silently block your voice. Each step tells you how to confirm it worked.",
       "article": [
         {
-          "h": "How to test your mic for Discord",
+          "h": "1. Check what your microphone actually sends",
+          "p": [
+            "Run the check above with Discord selected. If it says your microphone works, the hardware and your system are fine and the fix is inside Discord. If it finds silence, low volume, noise or clipping, fix that first: Discord can't send a voice your system doesn't deliver."
+          ]
+        },
+        {
+          "h": "2. Fix the Discord voice settings",
           "ol": [
-            "Press \"Start mic test\" and allow microphone access.",
-            "Pick the same microphone you use in Discord from the drop-down.",
-            "Talk at your normal volume and watch the level meter.",
-            "Record 5 seconds and play it back to hear what your friends hear."
+            "Open User Settings (the gear next to your name) → Voice & Video.",
+            "Input Device: choose your microphone by name. \"Default\" can point to a different mic, such as a webcam or a disconnected headset.",
+            "Input Mode: if it is set to Push to Talk, Discord only sends your voice while the key is held. Switch to Voice Activity to test.",
+            "Turn off \"Automatically determine input sensitivity\" and drag the slider left until your normal voice lights the bar.",
+            "Still nothing: set Audio Subsystem to Standard (or Legacy), then press Reset Voice Settings at the bottom of the page."
           ]
         },
         {
-          "h": "Mic works here but not in Discord?",
-          "p": [
-            "If the meter moves on this page, your microphone and your system are fine. The problem is a Discord setting. Open User Settings (the gear next to your name) → Voice & Video and check these, in order:"
-          ],
+          "h": "3. Rule out mutes and blocks outside the settings",
           "ul": [
-            "Input Device: choose your microphone by name instead of \"Default\". Discord often stays on an old default after you plug in a headset.",
-            "Input Sensitivity: turn off \"Automatically determine input sensitivity\" and drag the slider left until your voice lights up the bar.",
-            "Input Mode: if you use Push to Talk, check the keybind. Holding the wrong key looks exactly like a dead mic.",
-            "A red mic icon with a slash next to your name means you are server muted. Only a moderator can undo that.",
-            "If your voice cuts in and out, set Noise Suppression to None for a moment and test again.",
-            "Still nothing? Scroll down and press \"Reset Voice Settings\", then pick your mic again."
+            "A red crossed-out microphone next to your name in a voice channel means you are server muted by a moderator. Only they can lift it.",
+            "If the channel doesn't allow you to speak, the mic button stays greyed out. Ask a server admin to check the Speak permission for your role.",
+            "Windows: Settings → Privacy & security → Microphone → turn on \"Let desktop apps access your microphone\". Discord counts as a desktop app.",
+            "Mac: System Settings → Privacy & Security → Microphone → turn on Discord, then restart Discord."
           ]
         },
         {
-          "h": "Getting a clean sound on Discord",
-          "p": [
-            "Aim for speech that peaks between −20 dB and −10 dB on the meter here. Lower than that and friends will turn you up and hear your fan. Higher than that and you will clip when you laugh or shout. If you play without headphones, keep Echo Cancellation on in Discord so your speakers don't feed back into the mic."
+          "h": "4. Verify the fix",
+          "ol": [
+            "In Voice & Video, press \"Let's Check\" and talk: the bar should move.",
+            "Join a voice channel: a green ring appears around your avatar while you speak. If the ring lights up, others receive your voice.",
+            "Press Test again above. A pass there plus the green ring means the problem is solved."
           ]
         }
       ],
       "faq": [
         {
-          "q": "Why can't my friends hear me on Discord?",
-          "a": "Usually Discord is listening to a different device, the input sensitivity is set too high, or you are muted. Pick your mic by name in Voice & Video, lower the sensitivity and check the mic icon next to your name."
+          "q": "Why does my Discord mic test work but nobody can hear me?",
+          "a": "The test only shows that Discord hears your mic. In a call, Push to Talk, a high sensitivity threshold, a server mute or the Speak permission can still stop your voice from being sent."
         },
         {
-          "q": "How do I test my mic inside Discord?",
-          "a": "Go to User Settings → Voice & Video and press \"Let's Check\" under Mic Test. The bar should move while you talk."
+          "q": "Why can people hear me in other apps but not Discord?",
+          "a": "Discord keeps its own input device setting. Choose your microphone by name in Voice & Video instead of Default."
         },
         {
-          "q": "Does Discord work with USB and Bluetooth mics?",
-          "a": "Yes. Connect the mic, then select it by name in Discord's Input Device list. Bluetooth headsets may switch to a lower quality mode while the mic is in use, which is normal."
+          "q": "Does this check use my Discord account?",
+          "a": "No. It runs in your browser and only measures your microphone. It can't see Discord's settings, so the Discord steps are the most likely fixes, not a measurement."
         },
         {
-          "q": "Is this test connected to my Discord account?",
-          "a": "No. This page runs in your browser and never talks to Discord. Nothing is uploaded."
+          "q": "My voice cuts in and out on Discord. What helps?",
+          "a": "Lower the input sensitivity threshold, or turn on Noise Suppression (Krisp) instead of relying on a high threshold."
         }
       ]
     },
@@ -654,55 +658,67 @@
         "name": "Zoom mic test",
         "desc": "Be ready before your next meeting."
       },
-      "title": "Zoom Mic Test: Check Your Microphone Before a Meeting",
-      "description": "Test your microphone before a Zoom call. Check the level, record and listen back, then fix the Zoom audio settings that make you sound quiet or silent.",
-      "h1Html": "<span class=\"grad\">Zoom mic test</span>",
-      "lead": "Thirty seconds here saves the \"can you hear me?\" at the start of every meeting. Test your mic, then check the same settings in Zoom.",
+      "title": "Zoom Microphone Not Working? Test It and Fix It Step by Step",
+      "description": "People can't hear you on Zoom? Test your mic in 10 seconds, then fix Zoom's mic selection, audio join, mute and permissions. Verify with Zoom's own test.",
+      "h1Html": "Zoom <span class=\"grad\">microphone not working?</span>",
+      "lead": "Find out in 10 seconds whether your microphone or Zoom is the problem, then follow the steps for what you see. Each step ends with a way to verify it.",
       "article": [
         {
-          "h": "How to test your mic before a Zoom call",
+          "h": "1. Check your microphone outside Zoom",
+          "p": [
+            "Run the check above with Zoom selected. If your microphone works here, the fix is in Zoom or in your computer's permissions for Zoom. If it is silent, too quiet or noisy, fix that first."
+          ]
+        },
+        {
+          "h": "2. Fix it inside the meeting",
           "ol": [
-            "Press \"Start mic test\" and allow microphone access.",
-            "Choose the microphone you will use in the meeting.",
-            "Speak normally. The meter should reach the green zone.",
-            "Record a short clip and listen to it with headphones."
+            "If you see \"Join Audio\" at the bottom left, click it and choose Join with Computer Audio. Until you do, Zoom sends no sound at all.",
+            "A crossed-out microphone means you are muted. Click it to unmute. If it stays crossed out, the host has muted participants and has to allow unmuting.",
+            "Click the small arrow next to Mute and choose the microphone you are speaking into."
           ]
         },
         {
-          "h": "Zoom audio settings that matter",
-          "ul": [
-            "Settings → Audio → Microphone: pick your mic by name and press \"Test Mic\".",
-            "If your volume keeps drifting, untick \"Automatically adjust microphone volume\" and set the slider yourself.",
-            "\"Suppress background noise\" on Auto works for most rooms. Set it to Low if your voice sounds choppy.",
-            "Playing music or teaching an instrument? Turn on \"Original sound for musicians\" so Zoom stops filtering your audio."
+          "h": "3. Check Zoom's audio settings",
+          "ol": [
+            "Zoom app → Settings → Audio.",
+            "Microphone: choose your mic and press Test Mic. The input level bar should move as you talk.",
+            "If your level keeps dropping, untick \"Automatically adjust microphone volume\" and set the slider yourself.",
+            "If your voice cuts out, set Background noise suppression to Auto or Low."
           ]
         },
         {
-          "h": "Nobody can hear you in the meeting?",
+          "h": "4. Allow Zoom to use the microphone",
           "ul": [
-            "Check the microphone icon at the bottom left. A red line means you are muted.",
-            "If you see \"Join Audio\" instead of a mic icon, click it and choose \"Join with Computer Audio\".",
-            "The host may have muted everyone. Ask in the chat or press \"Raise Hand\".",
-            "Close other apps that use the mic, such as Teams, Discord or another browser tab, then rejoin."
+            "Windows: Settings → Privacy & security → Microphone → turn on \"Let desktop apps access your microphone\".",
+            "Mac: System Settings → Privacy & Security → Microphone → turn on zoom.us, then quit and reopen Zoom.",
+            "Close other apps that use the microphone (Teams, Discord, OBS). On Windows they can block Zoom from opening it."
+          ]
+        },
+        {
+          "h": "5. Verify the fix",
+          "ol": [
+            "In a meeting, click the arrow next to Mute and choose Test Speaker & Microphone. Speak, and Zoom plays your voice back.",
+            "Before a meeting, join Zoom's test meeting at zoom.us/test.",
+            "Press Test again above to confirm your mic level, noise and clipping are fine."
           ]
         }
       ],
       "faq": [
         {
-          "q": "How do I test my mic before a Zoom meeting?",
-          "a": "Use the mic test on this page, or open Zoom's Settings → Audio → Test Mic. Zoom also offers a test meeting at zoom.us/test."
+          "q": "Why does my mic work in Zoom's settings but not in the meeting?",
+          "a": "Usually you haven't joined computer audio, you are muted, or a different microphone is selected in the meeting. Use the arrow next to Mute to pick the right one."
         },
         {
-          "q": "Why does Zoom say my microphone is not available?",
-          "a": "Another app is probably using it, or Zoom has no permission. Close other call apps and allow Zoom in your system's microphone privacy settings."
+          "q": "How do I test my microphone before a Zoom call?",
+          "a": "Run the check on this page, then use Zoom app → Settings → Audio → Test Mic, or join zoom.us/test."
+        },
+        {
+          "q": "Does this page connect to Zoom?",
+          "a": "No. It only measures your microphone in the browser. It can't see your Zoom settings, so the Zoom steps are the likely fixes, not a measurement."
         },
         {
           "q": "Why do I sound quiet on Zoom?",
-          "a": "The system input volume is low or Zoom's automatic volume pulled it down. Raise the input volume and untick automatic adjustment in Zoom."
-        },
-        {
-          "q": "Does this page record or send my audio?",
-          "a": "No. Everything runs in your browser and nothing is uploaded."
+          "a": "Turn off \"Automatically adjust microphone volume\" in Settings → Audio, move the input volume up, and raise the input level in your computer's sound settings."
         }
       ]
     },
@@ -822,52 +838,65 @@
         "name": "AirPods mic test",
         "desc": "Check the mic in your AirPods."
       },
-      "title": "AirPods Mic Test: Check Your AirPods Microphone Online",
-      "description": "Test the microphone in your AirPods on iPhone, Mac or Windows. Pick AirPods as input, check the level and fix the settings that make them sound bad.",
-      "h1Html": "<span class=\"grad\">AirPods mic test</span>",
-      "lead": "Connect your AirPods, select them in the microphone list and speak. The meter and a quick recording tell you if the AirPods mic works and how it sounds.",
+      "title": "AirPods Mic Sounds Muffled or Quiet? Test and Fix It",
+      "description": "People say your AirPods mic sounds muffled or quiet? Test it in 10 seconds, then try the left/right mic setting, Mic Mode and cleaning. Works on iPhone and PC.",
+      "h1Html": "AirPods mic sounds <span class=\"grad\">muffled or quiet?</span>",
+      "lead": "Test your AirPods microphone here, find out whether it's quiet, noisy or fine, and try the fixes that change how you sound on calls.",
       "article": [
         {
-          "h": "How to test your AirPods microphone",
-          "ol": [
-            "Put your AirPods in and connect them to your device.",
-            "Press \"Start mic test\" and allow microphone access.",
-            "Choose your AirPods in the microphone drop-down.",
-            "Talk normally, then record 5 seconds and play it back."
-          ]
-        },
-        {
-          "h": "Choosing AirPods as the microphone",
-          "ul": [
-            "iPhone: AirPods are used automatically once connected. Open this page in Safari and allow the microphone.",
-            "Mac: open System Settings → Sound → Input and select your AirPods.",
-            "Windows: AirPods appear twice, as \"Headphones\" and \"Headset\". Pick the \"Headset\" entry as your input, or the mic won't work.",
-            "Only one ear? On iPhone go to Settings → Bluetooth → the ⓘ next to your AirPods → Microphone, and choose Automatic, Always Left or Always Right."
-          ]
-        },
-        {
-          "h": "Why AirPods sound worse on calls",
+          "h": "1. Test the AirPods microphone",
           "p": [
-            "When the microphone is active, Bluetooth switches to a hands-free mode that carries audio in both directions at a lower quality. That's why music sounds great but calls sound thin, especially on Windows and Android. It's normal behavior, not a fault. For the best voice quality in long calls on a computer, a wired or USB microphone still beats any Bluetooth earbuds."
+            "Connect your AirPods, choose them in the microphone list above (on a computer), select AirPods / Bluetooth and run the check. Then press Record 5 s and listen back with the AirPods in."
+          ]
+        },
+        {
+          "h": "2. Why AirPods can sound muffled on calls",
+          "p": [
+            "When the microphone is in use, Bluetooth switches to a hands-free mode that carries less audio detail than music. Every Bluetooth headset sounds thinner on calls, and on Windows and Android the drop is bigger than on iPhone or Mac. If the check says your level is fine, this is likely what people notice, not a fault."
+          ]
+        },
+        {
+          "h": "3. Fixes on iPhone",
+          "ol": [
+            "Settings → Bluetooth → tap (i) next to your AirPods → Microphone → choose Always Left, test, then Always Right. If one side sounds much worse, that AirPod's microphone is blocked or worn.",
+            "During a call, open Control Center → Mic Mode. Try Standard if you sound processed, or Voice Isolation if background noise is the problem.",
+            "Clean the microphone mesh on the stem and the top with a dry cotton swab. Never use liquids or sharp objects.",
+            "Update iOS. AirPods firmware updates install automatically while they charge near your iPhone."
+          ]
+        },
+        {
+          "h": "4. Fixes on Windows and Mac",
+          "ul": [
+            "Windows: AirPods appear twice. The microphone only works through the entry named Headset or Hands-Free: choose it as the input in Settings → System → Sound → Input and in your call app.",
+            "Mac: System Settings → Sound → Input → choose your AirPods, then check the input level moves when you talk.",
+            "If quality matters more than wireless, use the computer's own microphone and keep the AirPods only for listening."
+          ]
+        },
+        {
+          "h": "5. Verify the fix",
+          "ol": [
+            "Press Test again above and compare the speech level with your first result.",
+            "Record 5 s here and listen back.",
+            "On iPhone, record a voice memo with the AirPods connected and listen to it."
           ]
         }
       ],
       "faq": [
         {
-          "q": "Why doesn't my AirPods mic work on Windows?",
-          "a": "Windows lists AirPods twice. Select the \"Headset\" device as your input in Settings → System → Sound, and in your call app."
+          "q": "Why does my AirPods mic sound muffled?",
+          "a": "On calls, Bluetooth switches to a lower-quality hands-free mode. A blocked mic mesh, the wrong left/right microphone setting or Mic Mode can make it worse."
         },
         {
-          "q": "Why does the AirPods mic sound muffled?",
-          "a": "Dirt in the mic grille at the bottom of the stem is the most common cause. Clean it gently with a dry cotton swab."
+          "q": "How do I test my AirPods microphone?",
+          "a": "Connect them, choose them as the microphone, run the check on this page and record 5 seconds to hear yourself."
         },
         {
-          "q": "Can I use only one AirPod as a mic?",
-          "a": "Yes. On iPhone, set Microphone to Always Left or Always Right in the AirPods Bluetooth settings."
+          "q": "Why does only one AirPod sound bad?",
+          "a": "Each AirPod has its own microphones. Set Microphone to Always Left or Always Right to find the weak side, then clean that one."
         },
         {
-          "q": "Is my audio uploaded?",
-          "a": "No. The test runs in your browser and nothing leaves your device."
+          "q": "Is my recording uploaded?",
+          "a": "No. The test and the recording stay in your browser."
         }
       ]
     },

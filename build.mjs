@@ -168,6 +168,32 @@ for (const f of fs.readdirSync(path.join(SRC, 'guides'))) {
   } catch (e) { console.warn(`! skipping guides/${f}: ${e.message}`); }
 }
 const GUIDES = GUIDES_BY_LANG.en;
+const DX = {}; for (const f of fs.existsSync(path.join(SRC, 'dx')) ? fs.readdirSync(path.join(SRC, 'dx')) : []) if (f.endsWith('.json')) DX[f.slice(0, -5)] = JSON.parse(fs.readFileSync(path.join(SRC, 'dx', f), 'utf8'));
+const DX_APP = { discord: 'discord', zoom: 'zoom', airpods: 'airpods' };
+const dxBlock = (lang, page) => {
+  const D = DX[lang]; if (!D) return '';
+  const app = DX_APP[page] || 'other', U = D.ui;
+  return `<div class="dx" id="dx" data-app="${app}">
+      <h3 class="dx-title">${esc(U.title)}</h3>
+      <p class="muted dx-lead">${esc(U.lead)}</p>
+      <ol class="dx-steps" aria-hidden="true"><li class="on">${esc(U.step1)}</li><li>${esc(U.step2)}</li><li>${esc(U.step3)}</li></ol>
+      <div class="dx-apps" role="radiogroup" aria-label="${esc(U.step1)}">${Object.entries(D.apps).map(([k, v]) => `<button type="button" class="dx-app${k === app ? ' on' : ''}" role="radio" aria-checked="${k === app}" data-app="${k}">${esc(v)}</button>`).join('')}</div>
+      <button class="btn btn-primary btn-lg dx-go" id="dxGo" type="button">${ic('mic')}<span>${esc(U.go)}</span></button>
+      <div class="dx-live" id="dxLive" hidden><p>${esc(U.listening)}</p><div class="dx-prog"><i id="dxProg"></i></div></div>
+      <div class="dx-result" id="dxRes" hidden tabindex="-1" aria-live="polite">
+        <h3 id="dxH"></h3><p id="dxWhy"></p>
+        <dl class="dx-obs" id="dxObs" hidden>
+          <div><dt>${esc(U.peak)}</dt><dd id="dxPeak" dir="ltr">–</dd></div><div><dt>${esc(U.speech)}</dt><dd id="dxSpeech" dir="ltr">–</dd></div>
+          <div><dt>${esc(U.noise)}</dt><dd id="dxNoise" dir="ltr">–</dd></div><div><dt>${esc(U.clip)}</dt><dd id="dxClip" dir="ltr">–</dd></div>
+        </dl>
+        <p class="dx-units muted" id="dxUnits" hidden>${esc(U.units)}</p>
+        <h4>${esc(U.next)}</h4><ol class="dx-next" id="dxNext"></ol>
+        <p class="dx-limits muted" id="dxLimits"></p>
+        <div class="row-actions"><button class="btn" id="dxPlay" type="button">${esc(U.play)}</button><button class="btn btn-primary" id="dxRetest" type="button">${esc(U.retest)}</button><button class="btn btn-ghost" id="dxOther" type="button">${esc(U.other)}</button></div>
+        <p class="muted dx-verify">${esc(U.verify)}</p>
+      </div>
+    </div>`;
+};
 const TODAY = new Date().toISOString().slice(0, 10);
 
 /* ---------- icons (inline SVG, no emoji) ---------- */
@@ -337,6 +363,7 @@ const micTool = (u, headTag) => `
         <button class="btn btn-primary" id="micBtn" type="button">${esc(u.start)}</button>
       </div>
     </div>
+    <!--DX-->
     <div class="mic-grid">
       <div class="meter-box">
         <div class="meter" aria-hidden="true"><div class="meter-fill"></div><div class="meter-peak"></div></div>
@@ -925,12 +952,16 @@ function renderPage(lang, page) {
     return `<div class="status" id="${id}"><span class="dot"></span><span>${esc(u[k])}<span class="colon">:</span></span> <b>${esc(u.notTested)}</b></div>`;
   }).join('');
 
-  const cta = isHome
+  const cta = isHome && DX[lang]
+    ? `<a class="btn btn-primary btn-lg" href="${urlFor(lang, 'mic')}#dx">${esc(DX[lang].ui.homeCta)}</a>
+       <button class="btn btn-ghost btn-lg" id="heroStart" data-action="all" type="button">${esc(u.testAll)}</button>`
+    : isHome
     ? `<button class="btn btn-primary btn-lg" id="heroStart" data-action="all" type="button">${esc(u.testAll)}</button>
        <a class="btn btn-ghost btn-lg" href="${urlFor(lang, 'mic')}">${esc(u.justMic)}</a>`
     : `<button class="btn btn-primary btn-lg" id="heroStart" data-action="${def.tools[0]}" type="button">${esc(u[{ mic: 'startMic', cam: 'startCam', spk: 'startSpk', rec: 'startRec', db: 'startDb', kb: 'startKb', ms: 'startMs', px: 'startPx', gp: 'startGp', ty: 'startTy', cps: 'startCps', rt: 'startRt', hz: 'startHz', hr: 'startHr', we: 'startWe' }[def.tools[0]]])}</button>`;
 
-  const tools = def.tools.map((k) => ({ mic: micTool, cam: camTool, spk: spkTool, rec: recTool, db: dbTool, kb: kbTool, ms: msTool, px: pxTool, gp: gpTool, ty: tyTool, cps: cpsTool, rt: rtTool, hz: hzTool, hr: hrTool, we: weTool }[k](u, toolHead))).join('\n');
+  const toolsRaw = def.tools.map((k) => ({ mic: micTool, cam: camTool, spk: spkTool, rec: recTool, db: dbTool, kb: kbTool, ms: msTool, px: pxTool, gp: gpTool, ty: tyTool, cps: cpsTool, rt: rtTool, hz: hzTool, hr: hrTool, we: weTool }[k](u, toolHead))).join('\n');
+  const tools = toolsRaw.replace('<!--DX-->', DX[lang] && def.tools.includes('mic') && page !== 'home' ? dxBlock(lang, page) : '');
 
   const cardList = ['mic', 'webcam', 'speaker', ...VARIANTS].filter((p) => p !== page && pageLangs(p).includes(lang) && (!isHome || PAGES[p].variant));
   const others = !cardList.length ? '' : `
@@ -991,6 +1022,7 @@ ${header(lang, page)}
 </main>
 ${footer(lang)}
 <script>window.I18N=${JSON.stringify(Object.fromEntries(Object.entries(u).filter(([k]) => { const m = k.match(/^(gp|ty|cps|rt|hz|hr|we|kb|ms|px)[A-Z0-9]/); return !m || def.tools.includes(m[1]); }))).replace(/</g, '\\u003c')};window.PAGE=${JSON.stringify(runtime)};</script>
+${DX[lang] && def.tools.includes('mic') && page !== 'home' ? `<script>window.DX=${JSON.stringify(DX[lang]).replace(/</g, '\\u003c')}</script>` : ''}
 <script>${JS_FOR[page]}</script>
 </body>
 </html>
