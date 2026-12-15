@@ -1,0 +1,207 @@
+{
+  "ui": {
+    "title": "Perché nessuno mi sente?",
+    "lead": "Un controllo di 10 secondi: il browser ascolta il tuo microfono, ti dice cosa ha trovato e ti mostra la prossima soluzione.",
+    "step1": "Dov'è il problema?",
+    "step2": "Parla normalmente per qualche secondo",
+    "step3": "Risultato e prossima soluzione",
+    "go": "Avvia il controllo",
+    "listening": "In ascolto… di' qualche frase al tuo volume normale.",
+    "observed": "Cosa ha misurato il browser",
+    "peak": "Momento più forte",
+    "speech": "Livello della voce",
+    "noise": "Sottofondo",
+    "clip": "Clipping",
+    "units": "I livelli sono in dBFS: relativi al massimo del tuo microfono, non un volume calibrato.",
+    "next": "Fai questo ora",
+    "limits": "Il browser sente solo ciò che il tuo microfono invia a questa pagina. Non può vedere le impostazioni di {app} né cosa sentono gli altri, quindi i passaggi per {app} sono le soluzioni più probabili, non una misurazione.",
+    "play": "Registra 5 s e riascoltati",
+    "retest": "Testa di nuovo",
+    "other": "Prova un altro ingresso",
+    "verify": "Hai sistemato qualcosa? Premi Testa di nuovo per verificarlo.",
+    "homeCta": "Trova il problema del mio microfono"
+  },
+  "apps": {
+    "discord": "Discord",
+    "zoom": "Zoom",
+    "teams": "Microsoft Teams",
+    "meet": "Google Meet",
+    "airpods": "AirPods / Bluetooth",
+    "other": "Un'altra app"
+  },
+  "results": {
+    "good": {
+      "title": "Il tuo microfono funziona",
+      "why": "La tua voce arriva al browser in modo chiaro, senza clipping né forte rumore di fondo. Se gli altri ancora non ti sentono, il problema è quasi certamente un'impostazione dentro {app}, non il microfono."
+    },
+    "quiet": {
+      "title": "Il tuo microfono è troppo basso",
+      "why": "Il browser ti sente, ma la tua voce arriva al massimo a circa {speech} dBFS. Un audio chiaro nelle chiamate di solito sta tra -30 e -10 dBFS, quindi gli altri potrebbero sentirti debole o l'app potrebbe tagliarti."
+    },
+    "silent": {
+      "title": "Il browser non sente alcun suono",
+      "why": "Il microfono è collegato e consentito, ma il segnale è rimasto a {peak} dBFS per tutto il test: praticamente silenzio. L'ingresso selezionato è probabilmente disattivato, sbagliato o spento."
+    },
+    "loud": {
+      "title": "Il tuo microfono è troppo alto (clipping)",
+      "why": "Il {clip} del test ha raggiunto il livello massimo. Questa distorsione ti fa sembrare gracchiante o robotico agli altri."
+    },
+    "noisy": {
+      "title": "Il rumore di fondo copre la tua voce",
+      "why": "La tua voce è solo {gap} dB sopra il rumore di fondo ({noise} dBFS). Le app possono scambiare la tua voce per rumore e sopprimerla."
+    },
+    "denied": {
+      "title": "L'accesso al microfono è bloccato",
+      "why": "Il browser ha negato l'accesso al microfono, quindi non ha potuto testarlo. Lo stesso blocco spesso ferma anche le app per le chiamate."
+    },
+    "missing": {
+      "title": "Nessun microfono trovato",
+      "why": "Il tuo dispositivo non segnala alcun ingresso audio, quindi non c'è nulla da testare."
+    },
+    "busy": {
+      "title": "Un'altra app sta usando il microfono",
+      "why": "Il microfono esiste ma non è stato possibile aprirlo. Probabilmente un'altra app o scheda lo sta usando in questo momento."
+    },
+    "lost": {
+      "title": "Il microfono si è scollegato durante il test",
+      "why": "L'ingresso si è interrotto mentre ascoltavamo: è saltato un cavo, una porta USB o la connessione Bluetooth."
+    },
+    "unsupported": {
+      "title": "Questo browser non può testare i microfoni",
+      "why": "Questo browser o questa pagina non dà ai siti web l'accesso al microfono."
+    }
+  },
+  "steps": {
+    "denied": [
+      "Fai clic sull'icona del lucchetto o delle impostazioni accanto alla barra degli indirizzi, imposta Microfono su Consenti, poi premi Testa di nuovo.",
+      {
+        "win": "Windows: Impostazioni → Privacy e sicurezza → Microfono → attiva Accesso al microfono e Consenti alle app desktop di accedere al microfono.",
+        "mac": "Mac: Impostazioni di Sistema → Privacy e sicurezza → Microfono → attiva il tuo browser (e la tua app per le chiamate).",
+        "phone": "Telefono: consenti il microfono al tuo browser nell'app Impostazioni del sistema, poi ricarica questa pagina."
+      }
+    ],
+    "missing": [
+      "Collega le cuffie o il microfono USB direttamente (non tramite un hub) e premi Testa di nuovo.",
+      {
+        "win": "Windows: Impostazioni → Sistema → Audio → Input. Se non compare nulla, apri Gestione dispositivi → Input e output audio e cerca un dispositivo disabilitato.",
+        "mac": "Mac: Impostazioni di Sistema → Suono → Ingresso dovrebbe mostrare il tuo microfono.",
+        "phone": "Telefono: scollega i dispositivi Bluetooth, così verrà usato il microfono del telefono."
+      }
+    ],
+    "busy": [
+      "Chiudi Zoom, Teams, Discord, OBS e altre schede che usano il microfono, poi premi Testa di nuovo.",
+      {
+        "win": "Windows: Impostazioni → Sistema → Audio → il tuo microfono → Proprietà → Avanzate → togli la spunta a Consenti alle applicazioni di assumere il controllo esclusivo del dispositivo.",
+        "mac": "Mac: chiudi le app che mostrano il pallino arancione del microfono nella barra dei menu.",
+        "phone": "Telefono: termina qualsiasi chiamata o app di registrazione, poi ricarica questa pagina."
+      }
+    ],
+    "lost": [
+      "Ricollega il microfono (o riassocia le cuffie Bluetooth), selezionalo nell'elenco qui sopra e premi Testa di nuovo."
+    ],
+    "unsupported": [
+      "Apri questa pagina in una versione aggiornata di Chrome, Edge, Firefox o Safari. Nei browser integrati di alcune app il microfono è bloccato: usa un browser vero."
+    ],
+    "silent": [
+      "Controlla l'interruttore o il tasto di silenziamento sulle cuffie o sul cavo.",
+      "Scegli un altro ingresso nell'elenco dei microfoni qui sopra: il browser potrebbe ascoltare un microfono che non stai usando.",
+      {
+        "win": "Windows: Impostazioni → Sistema → Audio → Input → scegli il tuo microfono e verifica che il Volume di input non sia a 0.",
+        "mac": "Mac: Impostazioni di Sistema → Suono → Ingresso → scegli il tuo microfono e alza il Volume di ingresso.",
+        "phone": "Telefono: togli la cover e scollega il Bluetooth, poi riprova."
+      }
+    ],
+    "quiet": [
+      "Avvicina il microfono: circa un palmo dalla bocca per cuffie e microfoni da scrivania.",
+      {
+        "win": "Windows: Impostazioni → Sistema → Audio → il tuo microfono → alza il Volume di input a 80-100. In Avanzate, prova Amplificazione microfono +10 dB se il driver lo offre.",
+        "mac": "Mac: Impostazioni di Sistema → Suono → Ingresso → sposta il Volume di ingresso verso destra.",
+        "phone": "Telefono: assicurati che niente copra il foro del microfono e togli la cover."
+      }
+    ],
+    "loud": [
+      "Allontana un po' il microfono ed evita di soffiarci dentro.",
+      {
+        "win": "Windows: Impostazioni → Sistema → Audio → il tuo microfono → abbassa il Volume di input e disattiva l'Amplificazione microfono.",
+        "mac": "Mac: Impostazioni di Sistema → Suono → Ingresso → abbassa il Volume di ingresso.",
+        "phone": "Telefono: tieni il telefono più lontano dalla bocca."
+      },
+      "Sui microfoni USB o XLR, abbassa la manopola del gain finché le parole forti restano sotto il rosso."
+    ],
+    "noisy": [
+      "Chiudi la finestra, spegni i ventilatori o allontanati, e se puoi usa il microfono delle cuffie invece di quello del portatile."
+    ]
+  },
+  "appSteps": {
+    "discord": {
+      "good": [
+        "Discord: Impostazioni utente (ingranaggio) → Voce e video → Dispositivo di input → scegli questo microfono per nome invece di Predefinito.",
+        "In Modalità di input, verifica di non essere in Push to Talk senza conoscere il tasto. Disattiva Determina automaticamente la sensibilità di input e trascina il cursore a sinistra finché la tua voce accende la barra.",
+        "Ancora niente? Nella stessa pagina, imposta Sottosistema audio su Standard (o Legacy) e premi Ripristina impostazioni vocali in fondo."
+      ],
+      "quiet": [
+        "Discord: Voce e video → alza il Volume di input e abbassa la soglia di Sensibilità di input, così anche la voce bassa apre il microfono."
+      ],
+      "noisy": [
+        "Discord: Voce e video → Soppressione del rumore → Krisp. Rimuove il rumore di ventole e tastiera prima che gli altri lo sentano."
+      ]
+    },
+    "zoom": {
+      "good": [
+        "Nella riunione: fai clic sulla freccia accanto a Disattiva audio e scegli questo microfono. Se vedi Accedi all'audio, fai clic e scegli Accedi all'audio del computer.",
+        "App Zoom → Impostazioni → Audio → Microfono → scegli questo microfono e premi Prova microfono. Togli la spunta a Regola automaticamente il volume del microfono se il livello continua a calare.",
+        "Se l'organizzatore ha silenziato tutti, l'icona del microfono resta barrata: chiedi all'organizzatore di consentire ai partecipanti di riattivare l'audio."
+      ],
+      "quiet": [
+        "Zoom: Impostazioni → Audio → togli la spunta a Regola automaticamente il volume del microfono e alza il cursore del Volume di input."
+      ],
+      "noisy": [
+        "Zoom: Impostazioni → Audio → Soppressione del rumore di fondo → impostala su Automatica o Alta."
+      ]
+    },
+    "teams": {
+      "good": [
+        "Teams: Impostazioni e altro (…) → Impostazioni → Dispositivi (Dispositivi e audio nel nuovo Teams) → Microfono → scegli questo microfono.",
+        "Usa Effettua una chiamata di prova nella stessa pagina: ti registra e te lo fa riascoltare.",
+        "In riunione, verifica che il pulsante del microfono non sia barrato e che la riunione consenta ai partecipanti di riattivare l'audio."
+      ],
+      "quiet": [
+        "Teams non ha un volume di input proprio: alzalo nelle impostazioni di sistema (vedi sopra), poi fai una chiamata di prova."
+      ],
+      "noisy": [
+        "Teams: Impostazioni → Dispositivi → Eliminazione del rumore → impostala su Automatica o Alta."
+      ]
+    },
+    "meet": {
+      "good": [
+        "Google Meet: Altre opzioni (⋮) → Impostazioni → Audio → Microfono → scegli questo microfono. I puntini accanto si muovono quando parli.",
+        "Se Meet dice che il microfono è bloccato, fai clic sull'icona fotocamera/microfono nella barra degli indirizzi, scegli Consenti sempre e ricarica la riunione."
+      ],
+      "quiet": [
+        "Meet non ha un volume di input: alzalo nelle impostazioni di sistema (vedi sopra)."
+      ],
+      "noisy": [
+        "Meet: Impostazioni → Audio → attiva Cancellazione del rumore (disponibile in molti piani Workspace)."
+      ]
+    },
+    "airpods": {
+      "good": [
+        "Su Windows, nella tua app per le chiamate scegli come ingresso la voce AirPods chiamata Headset o Vivavoce. L'altra voce non ha microfono.",
+        "Via Bluetooth le chiamate suonano peggio della musica: con il microfono attivo, la connessione passa a una modalità vivavoce di qualità inferiore. È normale, non un guasto."
+      ],
+      "quiet": [
+        "iPhone: Impostazioni → Bluetooth → (i) accanto ai tuoi AirPods → Microfono → prova Sempre sinistro, poi Sempre destro. Se un lato è molto più basso, pulisci la griglia del microfono di quell'AirPod con un cotton fioc asciutto.",
+        "Durante una chiamata su iPhone, apri Centro di Controllo → Modalità microfono e prova Standard invece di Isolamento voce."
+      ],
+      "noisy": [
+        "Durante una chiamata su iPhone, apri Centro di Controllo → Modalità microfono → Isolamento voce per ridurre il rumore di fondo."
+      ]
+    },
+    "other": {
+      "good": [
+        "Apri le impostazioni audio o voce della tua app di chiamata e scegli questo microfono per nome, non “Predefinito”.",
+        "Controlla di non essere in muto nella chiamata e registra 5 s per sentire esattamente cosa ricevono gli altri."
+      ]
+    }
+  }
+}

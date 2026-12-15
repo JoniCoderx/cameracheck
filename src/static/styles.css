@@ -813,3 +813,4 @@ html.px-lock, html.px-lock body { overflow: hidden; }
 .dx-next { margin: 0; padding-inline-start: 22px; display: grid; gap: 8px; }
 @media (max-width: 600px) { .dx { padding: 16px; } .dx-obs { grid-template-columns: 1fr 1fr; } .dx .row-actions .btn { flex: 1 1 100%; } }
 @media (max-width: 600px) { .dx-steps { display: none; } }
+.dx .row-actions .btn, .dx-go { white-space: normal; text-align: center; }

@@ -196,6 +196,12 @@
       "noisy": [
         "During a call on iPhone, open Control Center → Mic Mode → Voice Isolation to cut background noise."
       ]
+    },
+    "other": {
+      "good": [
+        "Open your call app's audio or voice settings and choose this microphone by name, not Default.",
+        "Make sure you're not muted in the call, then press Record 5 s to hear exactly what others receive from this mic."
+      ]
     }
   }
 }

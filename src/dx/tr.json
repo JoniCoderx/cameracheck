@@ -1,0 +1,207 @@
+{
+  "ui": {
+    "title": "Neden kimse beni duymuyor?",
+    "lead": "10 saniyelik kontrol: tarayıcı mikrofonunuzu dinler, ne bulduğunu söyler ve bir sonraki çözümü gösterir.",
+    "step1": "Sorun nerede?",
+    "step2": "Birkaç saniye normal şekilde konuşun",
+    "step3": "Sonuç ve sonraki çözüm",
+    "go": "Kontrolü başlat",
+    "listening": "Dinleniyor… normal ses seviyenizde birkaç cümle söyleyin.",
+    "observed": "Tarayıcının ölçtükleri",
+    "peak": "En yüksek an",
+    "speech": "Konuşma seviyesi",
+    "noise": "Arka plan",
+    "clip": "Kırpılma (clipping)",
+    "units": "Seviyeler dBFS cinsindendir: kalibre edilmiş ses yüksekliği değil, mikrofonunuzun maksimumuna göre değerlerdir.",
+    "next": "Şimdi bunu yapın",
+    "limits": "Tarayıcı yalnızca mikrofonunuzun bu sayfaya gönderdiğini duyar. {app} ayarlarını veya diğer kişilerin ne duyduğunu göremez; bu yüzden {app} adımları bir ölçüm değil, en olası çözümlerdir.",
+    "play": "5 sn kaydedip kendinizi dinleyin",
+    "retest": "Tekrar test et",
+    "other": "Başka bir giriş deneyin",
+    "verify": "Bir şeyi düzelttiniz mi? Kontrol etmek için Tekrar test et'e basın.",
+    "homeCta": "Mikrofon sorunumu bul"
+  },
+  "apps": {
+    "discord": "Discord",
+    "zoom": "Zoom",
+    "teams": "Microsoft Teams",
+    "meet": "Google Meet",
+    "airpods": "AirPods / Bluetooth",
+    "other": "Başka bir uygulama"
+  },
+  "results": {
+    "good": {
+      "title": "Mikrofonunuz çalışıyor",
+      "why": "Sesiniz tarayıcıya kırpılma veya yoğun arka plan gürültüsü olmadan net şekilde ulaşıyor. İnsanlar sizi hâlâ duymuyorsa sorun neredeyse kesinlikle mikrofonda değil, {app} içindeki bir ayardadır."
+    },
+    "quiet": {
+      "title": "Mikrofonunuz çok sessiz",
+      "why": "Tarayıcı sizi duyuyor ama konuşmanızın tepe noktası yaklaşık {speech} dBFS. Net arama sesi genellikle -30 ile -10 dBFS arasındadır; bu yüzden diğerleri sizi zayıf duyabilir ya da uygulamaları sesinizi kesebilir."
+    },
+    "silent": {
+      "title": "Tarayıcınız hiç ses duymuyor",
+      "why": "Mikrofon bağlı ve izinli, ancak sinyal test boyunca {peak} dBFS'de kaldı: neredeyse tam sessizlik. Seçili giriş muhtemelen sessize alınmış, yanlış ya da kapalı."
+    },
+    "loud": {
+      "title": "Mikrofonunuz çok yüksek (kırpılma)",
+      "why": "Testin {clip} kadarı maksimum seviyeye ulaştı. Bu bozulma diğerlerine cızırtılı veya robotik gelmenize neden olur."
+    },
+    "noisy": {
+      "title": "Arka plan gürültüsü sesinizi bastırıyor",
+      "why": "Konuşmanız arka plan gürültüsünden ({noise} dBFS) yalnızca {gap} dB daha yüksek. Uygulamalar sesinizi gürültü sanıp bastırabilir."
+    },
+    "denied": {
+      "title": "Mikrofon erişimi engellendi",
+      "why": "Tarayıcı mikrofona erişimi reddetti, bu yüzden test edemedi. Aynı engel çoğu zaman arama uygulamalarını da durdurur."
+    },
+    "missing": {
+      "title": "Mikrofon bulunamadı",
+      "why": "Cihazınız hiçbir ses girişi bildirmiyor, bu yüzden test edilecek bir şey yok."
+    },
+    "busy": {
+      "title": "Mikrofonu başka bir uygulama kullanıyor",
+      "why": "Mikrofon var ama açılamadı. Muhtemelen şu anda başka bir uygulama veya sekme onu kullanıyor."
+    },
+    "lost": {
+      "title": "Test sırasında mikrofonun bağlantısı kesildi",
+      "why": "Biz dinlerken giriş durdu: bir kablo, USB bağlantı noktası veya Bluetooth bağlantısı koptu."
+    },
+    "unsupported": {
+      "title": "Bu tarayıcı mikrofonları test edemiyor",
+      "why": "Bu tarayıcı veya sayfa, web sitelerine mikrofon erişimi vermiyor."
+    }
+  },
+  "steps": {
+    "denied": [
+      "Adres çubuğunun yanındaki kilit veya ayarlar simgesine tıklayın, Mikrofon'u İzin ver olarak ayarlayın ve Tekrar test et'e basın.",
+      {
+        "win": "Windows: Ayarlar → Gizlilik ve güvenlik → Mikrofon → Mikrofon erişimi'ni ve Masaüstü uygulamalarının mikrofonunuza erişmesine izin ver'i açın.",
+        "mac": "Mac: Sistem Ayarları → Gizlilik ve Güvenlik → Mikrofon → tarayıcınızı (ve arama uygulamanızı) açın.",
+        "phone": "Telefon: sistemin Ayarlar uygulamasında tarayıcınız için mikrofona izin verin, ardından bu sayfayı yenileyin."
+      }
+    ],
+    "missing": [
+      "Kulaklığı veya USB mikrofonu doğrudan takın (hub üzerinden değil) ve Tekrar test et'e basın.",
+      {
+        "win": "Windows: Ayarlar → Sistem → Ses → Giriş. Hiçbir şey listelenmiyorsa Aygıt Yöneticisi → Ses girişleri ve çıkışları'nı açıp devre dışı bırakılmış bir aygıt olup olmadığına bakın.",
+        "mac": "Mac: Sistem Ayarları → Ses → Giriş bölümünde mikrofonunuz listelenmeli.",
+        "phone": "Telefon: Bluetooth cihazlarının bağlantısını kesin; ardından telefonun kendi mikrofonu kullanılır."
+      }
+    ],
+    "busy": [
+      "Zoom, Teams, Discord, OBS ve mikrofonu kullanan diğer sekmeleri kapatın, ardından Tekrar test et'e basın.",
+      {
+        "win": "Windows: Ayarlar → Sistem → Ses → mikrofonunuz → Özellikler → Gelişmiş → Uygulamaların bu aygıtın denetimini özel olarak almasına izin ver işaretini kaldırın.",
+        "mac": "Mac: menü çubuğunda turuncu mikrofon noktasını gösteren uygulamalardan çıkın.",
+        "phone": "Telefon: tüm aramaları veya kayıt uygulamalarını sonlandırın, ardından bu sayfayı yenileyin."
+      }
+    ],
+    "lost": [
+      "Mikrofonu yeniden bağlayın (veya Bluetooth kulaklığı yeniden eşleştirin), yukarıdaki listeden seçin ve Tekrar test et'e basın."
+    ],
+    "unsupported": [
+      "Bu sayfayı Chrome, Edge, Firefox veya Safari'nin güncel bir sürümünde açın. Bazı uygulamaların yerleşik tarayıcılarında mikrofon engellidir: gerçek tarayıcıyı kullanın."
+    ],
+    "silent": [
+      "Kulaklık veya kablo üzerindeki sessiz anahtarını ya da düğmesini kontrol edin.",
+      "Yukarıdaki mikrofon listesinden başka bir giriş seçin: tarayıcı kullanmadığınız bir mikrofonu dinliyor olabilir.",
+      {
+        "win": "Windows: Ayarlar → Sistem → Ses → Giriş → mikrofonunuzu seçin ve Giriş ses düzeyi'nin 0 olmadığından emin olun.",
+        "mac": "Mac: Sistem Ayarları → Ses → Giriş → mikrofonunuzu seçin ve Giriş ses düzeyi'ni artırın.",
+        "phone": "Telefon: kılıfı çıkarın ve Bluetooth bağlantısını kesin, ardından tekrar test edin."
+      }
+    ],
+    "quiet": [
+      "Mikrofonu yaklaştırın: kulaklık ve masa mikrofonları için ağzınızdan yaklaşık bir el genişliği uzakta.",
+      {
+        "win": "Windows: Ayarlar → Sistem → Ses → mikrofonunuz → Giriş ses düzeyi'ni 80-100'e çıkarın. Sürücünüz sunuyorsa Gelişmiş altında +10 dB Mikrofon Güçlendirme'yi deneyin.",
+        "mac": "Mac: Sistem Ayarları → Ses → Giriş → Giriş ses düzeyi'ni sağa kaydırın.",
+        "phone": "Telefon: mikrofon deliğini hiçbir şeyin kapatmadığından emin olun ve kılıfı çıkarın."
+      }
+    ],
+    "loud": [
+      "Mikrofonu biraz uzaklaştırın ve içine üflemekten kaçının.",
+      {
+        "win": "Windows: Ayarlar → Sistem → Ses → mikrofonunuz → Giriş ses düzeyi'ni düşürün ve Mikrofon Güçlendirme'yi kapatın.",
+        "mac": "Mac: Sistem Ayarları → Ses → Giriş → Giriş ses düzeyi'ni düşürün.",
+        "phone": "Telefon: telefonu ağzınızdan daha uzakta tutun."
+      },
+      "USB veya XLR mikrofonlarda, yüksek sesli kelimeler kırmızının altında kalana kadar gain düğmesini kısın."
+    ],
+    "noisy": [
+      "Pencereyi kapatın, vantilatörleri kapatın veya onlardan uzaklaşın ve mümkünse dizüstü bilgisayar mikrofonu yerine kulaklık mikrofonu kullanın."
+    ]
+  },
+  "appSteps": {
+    "discord": {
+      "good": [
+        "Discord: Kullanıcı Ayarları (dişli) → Ses ve Görüntü → Giriş Cihazı → Varsayılan yerine bu mikrofonu adıyla seçin.",
+        "Giriş Modu altında, tuşunu bilmeden Bas-Konuş modunda olmadığınızı kontrol edin. Giriş hassasiyetini otomatik olarak belirle'yi kapatın ve sesiniz çubuğu yakana kadar kaydırıcıyı sola sürükleyin.",
+        "Hâlâ bir şey yok mu? Aynı sayfada Ses Alt Sistemi'ni Standart (veya Eski) yapın ve en alttaki Ses Ayarlarını Sıfırla'ya basın."
+      ],
+      "quiet": [
+        "Discord: Ses ve Görüntü → Giriş Ses Seviyesi'ni artırın ve sessiz konuşmanın da mikrofonu açması için Giriş Hassasiyeti eşiğini düşürün."
+      ],
+      "noisy": [
+        "Discord: Ses ve Görüntü → Gürültü Bastırma → Krisp. Vantilatör ve klavye seslerini diğerleri duymadan önce temizler."
+      ]
+    },
+    "zoom": {
+      "good": [
+        "Toplantıda: Sesi Kapat'ın yanındaki oka tıklayın ve bu mikrofonu seçin. Sese Katıl görüyorsanız tıklayın ve Bilgisayar Sesiyle Katıl'ı seçin.",
+        "Zoom uygulaması → Ayarlar → Ses → Mikrofon → bu mikrofonu seçin ve Mikrofonu Test Et'e basın. Seviyeniz sürekli düşüyorsa Mikrofon ses seviyesini otomatik olarak ayarla işaretini kaldırın.",
+        "Toplantı sahibi herkesin sesini kapattıysa mikrofon simgesi üstü çizili kalır: sahibinden katılımcıların sesini açmasına izin vermesini isteyin."
+      ],
+      "quiet": [
+        "Zoom: Ayarlar → Ses → Mikrofon ses seviyesini otomatik olarak ayarla işaretini kaldırın ve Giriş Ses Seviyesi kaydırıcısını yukarı çekin."
+      ],
+      "noisy": [
+        "Zoom: Ayarlar → Ses → Arka plan gürültüsünü bastır → Otomatik veya Yüksek olarak ayarlayın."
+      ]
+    },
+    "teams": {
+      "good": [
+        "Teams: Ayarlar ve daha fazlası (…) → Ayarlar → Cihazlar (yeni Teams'te Cihazlar ve ses) → Mikrofon → bu mikrofonu seçin.",
+        "Aynı sayfadaki Test araması yap'ı kullanın: sizi kaydeder ve geri oynatır.",
+        "Toplantıda mikrofon düğmesinin üstü çizili olmadığını ve toplantının katılımcıların sesini açmasına izin verdiğini kontrol edin."
+      ],
+      "quiet": [
+        "Teams'te ayrı bir giriş ses seviyesi yoktur: sistem ayarlarınızdan artırın (yukarıya bakın), ardından bir test araması yapın."
+      ],
+      "noisy": [
+        "Teams: Ayarlar → Cihazlar → Gürültü engelleme → Otomatik veya Yüksek olarak ayarlayın."
+      ]
+    },
+    "meet": {
+      "good": [
+        "Google Meet: Diğer seçenekler (⋮) → Ayarlar → Ses → Mikrofon → bu mikrofonu seçin. Konuştuğunuzda yanındaki noktalar hareket eder.",
+        "Meet mikrofonun engellendiğini söylüyorsa adres çubuğundaki kamera/mikrofon simgesine tıklayın, Her zaman izin ver'i seçin ve toplantıyı yenileyin."
+      ],
+      "quiet": [
+        "Meet'te giriş ses seviyesi yoktur: sistem ayarlarınızdan artırın (yukarıya bakın)."
+      ],
+      "noisy": [
+        "Meet: Ayarlar → Ses → Gürültü engelleme'yi açın (birçok Workspace planında mevcuttur)."
+      ]
+    },
+    "airpods": {
+      "good": [
+        "Windows'ta arama uygulamanızda giriş olarak AirPods'un Headset veya Hands-Free adlı girdisini seçin. Diğer girdinin mikrofonu yoktur.",
+        "Bluetooth'ta aramalar müzikten daha kötü duyulur: mikrofon açıkken bağlantı daha düşük kaliteli eller serbest moda geçer. Bu normaldir, arıza değildir."
+      ],
+      "quiet": [
+        "iPhone: Ayarlar → Bluetooth → AirPods'unuzun yanındaki (i) → Mikrofon → önce Her Zaman Sol'u, sonra Her Zaman Sağ'ı deneyin. Bir taraf çok daha sessizse o AirPod'un mikrofon filesini kuru bir kulak çubuğuyla temizleyin.",
+        "iPhone'da arama sırasında Denetim Merkezi → Mikrofon Modu'nu açın ve Ses Yalıtımı yerine Standart'ı deneyin."
+      ],
+      "noisy": [
+        "iPhone'da arama sırasında arka plan gürültüsünü azaltmak için Denetim Merkezi → Mikrofon Modu → Ses Yalıtımı'nı açın."
+      ]
+    },
+    "other": {
+      "good": [
+        "Görüşme uygulamanızın ses ayarlarını açın ve bu mikrofonu “Varsayılan” yerine adıyla seçin.",
+        "Görüşmede sesinizin kapalı olmadığından emin olun, ardından 5 sn kaydedip başkalarının ne duyduğunu dinleyin."
+      ]
+    }
+  }
+}

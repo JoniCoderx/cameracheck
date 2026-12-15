@@ -1,0 +1,207 @@
+{
+  "ui": {
+    "title": "कोई मुझे सुन क्यों नहीं पा रहा?",
+    "lead": "10 सेकंड का चेक: browser आपका mic सुनता है, बताता है कि क्या मिला और अगला fix दिखाता है।",
+    "step1": "समस्या कहाँ है?",
+    "step2": "कुछ सेकंड सामान्य तरीके से बोलें",
+    "step3": "नतीजा और अगला fix",
+    "go": "चेक शुरू करें",
+    "listening": "सुन रहे हैं… अपनी सामान्य आवाज़ में कुछ वाक्य बोलें।",
+    "observed": "Browser ने क्या मापा",
+    "peak": "सबसे तेज़ पल",
+    "speech": "आवाज़ का स्तर",
+    "noise": "बैकग्राउंड",
+    "clip": "Clipping",
+    "units": "स्तर dBFS में हैं: आपके mic की अधिकतम सीमा के सापेक्ष, calibrated loudness नहीं।",
+    "next": "अब यह करें",
+    "limits": "Browser सिर्फ़ वही सुनता है जो आपका mic इस पेज को भेजता है। वह {app} की settings या दूसरों को क्या सुनाई दे रहा है, यह नहीं देख सकता, इसलिए {app} के steps सबसे संभावित fixes हैं, माप नहीं।",
+    "play": "5 सेकंड रिकॉर्ड करें और खुद को सुनें",
+    "retest": "फिर से टेस्ट करें",
+    "other": "दूसरा input आज़माएँ",
+    "verify": "कुछ ठीक किया? जाँचने के लिए फिर से टेस्ट करें दबाएँ।",
+    "homeCta": "मेरी mic समस्या खोजें"
+  },
+  "apps": {
+    "discord": "Discord",
+    "zoom": "Zoom",
+    "teams": "Microsoft Teams",
+    "meet": "Google Meet",
+    "airpods": "AirPods / Bluetooth",
+    "other": "कोई दूसरा app"
+  },
+  "results": {
+    "good": {
+      "title": "आपका माइक्रोफ़ोन काम कर रहा है",
+      "why": "आपकी आवाज़ browser तक साफ़ पहुँच रही है, बिना clipping या ज़्यादा बैकग्राउंड शोर के। अगर फिर भी लोग आपको नहीं सुन पा रहे, तो समस्या लगभग पक्का {app} की किसी setting में है, mic में नहीं।"
+    },
+    "quiet": {
+      "title": "आपका माइक्रोफ़ोन बहुत धीमा है",
+      "why": "Browser आपको सुन रहा है, लेकिन आपकी आवाज़ का peak लगभग {speech} dBFS है। साफ़ call audio आमतौर पर -30 से -10 dBFS के बीच होता है, इसलिए दूसरों को आप धीमे सुनाई दे सकते हैं या उनका app आपकी आवाज़ काट सकता है।"
+    },
+    "silent": {
+      "title": "आपके browser को कोई आवाज़ नहीं सुनाई दे रही",
+      "why": "Mic जुड़ा है और अनुमति भी है, लेकिन पूरे टेस्ट में signal {peak} dBFS पर रहा: लगभग सन्नाटा। चुना गया input शायद mute है, गलत है या बंद है।"
+    },
+    "loud": {
+      "title": "आपका माइक्रोफ़ोन बहुत तेज़ है (clipping)",
+      "why": "टेस्ट का {clip} हिस्सा अधिकतम स्तर तक पहुँचा। इस distortion से दूसरों को आपकी आवाज़ चटकती हुई या robotic लगती है।"
+    },
+    "noisy": {
+      "title": "बैकग्राउंड शोर आपकी आवाज़ को दबा रहा है",
+      "why": "आपकी आवाज़ बैकग्राउंड शोर ({noise} dBFS) से सिर्फ़ {gap} dB ऊपर है। Apps आपकी आवाज़ को शोर समझकर दबा सकते हैं।"
+    },
+    "denied": {
+      "title": "माइक्रोफ़ोन access ब्लॉक है",
+      "why": "Browser ने माइक्रोफ़ोन का access देने से मना कर दिया, इसलिए टेस्ट नहीं हो सका। यही block अक्सर call apps को भी रोकता है।"
+    },
+    "missing": {
+      "title": "कोई माइक्रोफ़ोन नहीं मिला",
+      "why": "आपका device कोई भी audio input नहीं दिखा रहा, इसलिए टेस्ट करने को कुछ नहीं है।"
+    },
+    "busy": {
+      "title": "कोई दूसरा app माइक्रोफ़ोन इस्तेमाल कर रहा है",
+      "why": "Mic मौजूद है लेकिन खुल नहीं सका। शायद कोई दूसरा app या tab अभी इसे इस्तेमाल कर रहा है।"
+    },
+    "lost": {
+      "title": "टेस्ट के दौरान माइक्रोफ़ोन disconnect हो गया",
+      "why": "हम सुन ही रहे थे कि input रुक गया: कोई cable, USB port या Bluetooth connection टूट गया।"
+    },
+    "unsupported": {
+      "title": "यह browser माइक्रोफ़ोन टेस्ट नहीं कर सकता",
+      "why": "यह browser या पेज websites को माइक्रोफ़ोन का access नहीं देता।"
+    }
+  },
+  "steps": {
+    "denied": [
+      "Address bar के पास lock या settings icon पर क्लिक करें, Microphone को Allow पर सेट करें, फिर फिर से टेस्ट करें दबाएँ।",
+      {
+        "win": "Windows: Settings → Privacy & security → Microphone → Microphone access और Let desktop apps access your microphone चालू करें।",
+        "mac": "Mac: System Settings → Privacy & Security → Microphone → अपना browser (और call app) चालू करें।",
+        "phone": "फ़ोन: system के Settings app में अपने browser के लिए mic की अनुमति दें, फिर यह पेज reload करें।"
+      }
+    ],
+    "missing": [
+      "Headset या USB mic को सीधे लगाएँ (hub के ज़रिए नहीं) और फिर से टेस्ट करें दबाएँ।",
+      {
+        "win": "Windows: Settings → System → Sound → Input। अगर कुछ नहीं दिखता, तो Device Manager → Audio inputs and outputs खोलें और देखें कि कोई device disabled तो नहीं।",
+        "mac": "Mac: System Settings → Sound → Input में आपका mic दिखना चाहिए।",
+        "phone": "फ़ोन: Bluetooth devices disconnect करें, तब फ़ोन का अपना mic इस्तेमाल होगा।"
+      }
+    ],
+    "busy": [
+      "Zoom, Teams, Discord, OBS और mic इस्तेमाल करने वाले दूसरे tabs बंद करें, फिर फिर से टेस्ट करें दबाएँ।",
+      {
+        "win": "Windows: Settings → System → Sound → आपका mic → Properties → Advanced → Allow applications to take exclusive control of this device को untick करें।",
+        "mac": "Mac: menu bar में नारंगी mic dot दिखाने वाले apps बंद करें।",
+        "phone": "फ़ोन: कोई भी call या recording app बंद करें, फिर यह पेज reload करें।"
+      }
+    ],
+    "lost": [
+      "Mic दोबारा जोड़ें (या Bluetooth headset को फिर से pair करें), ऊपर की list में उसे चुनें और फिर से टेस्ट करें दबाएँ।"
+    ],
+    "unsupported": [
+      "यह पेज Chrome, Edge, Firefox या Safari के नए version में खोलें। कुछ apps के built-in browsers में mic ब्लॉक रहता है: असली browser इस्तेमाल करें।"
+    ],
+    "silent": [
+      "Headset या cable पर mute switch या button चेक करें।",
+      "ऊपर की mic list में दूसरा input चुनें: हो सकता है browser ऐसा mic सुन रहा हो जिसे आप इस्तेमाल नहीं कर रहे।",
+      {
+        "win": "Windows: Settings → System → Sound → Input → अपना mic चुनें और पक्का करें कि Input volume 0 न हो।",
+        "mac": "Mac: System Settings → Sound → Input → अपना mic चुनें और Input volume बढ़ाएँ।",
+        "phone": "फ़ोन: case हटाएँ और Bluetooth disconnect करें, फिर दोबारा टेस्ट करें।"
+      }
+    ],
+    "quiet": [
+      "Mic को पास लाएँ: headset और desk mic के लिए मुँह से लगभग एक हथेली की दूरी पर।",
+      {
+        "win": "Windows: Settings → System → Sound → आपका mic → Input volume को 80-100 तक बढ़ाएँ। अगर आपका driver देता है तो Advanced में Microphone Boost +10 dB आज़माएँ।",
+        "mac": "Mac: System Settings → Sound → Input → Input volume को दाईं ओर खिसकाएँ।",
+        "phone": "फ़ोन: पक्का करें कि mic का छेद किसी चीज़ से ढका न हो और case हटाएँ।"
+      }
+    ],
+    "loud": [
+      "Mic को थोड़ा दूर करें और उसमें फूँक मारने से बचें।",
+      {
+        "win": "Windows: Settings → System → Sound → आपका mic → Input volume कम करें और Microphone Boost बंद करें।",
+        "mac": "Mac: System Settings → Sound → Input → Input volume कम करें।",
+        "phone": "फ़ोन: फ़ोन को मुँह से थोड़ा दूर रखें।"
+      },
+      "USB या XLR mic पर gain knob तब तक घटाएँ जब तक तेज़ शब्द भी लाल हिस्से से नीचे न रहें।"
+    ],
+    "noisy": [
+      "खिड़की बंद करें, पंखे बंद करें या उनसे दूर हटें, और हो सके तो laptop mic की जगह headset mic इस्तेमाल करें।"
+    ]
+  },
+  "appSteps": {
+    "discord": {
+      "good": [
+        "Discord: User Settings (gear) → Voice & Video → Input Device → Default की जगह इस mic को नाम से चुनें।",
+        "Input Mode में देखें कि आप बिना key जाने Push to Talk पर तो नहीं हैं। Automatically determine input sensitivity बंद करें और slider को बाईं ओर तब तक खींचें जब तक आपकी आवाज़ से bar न जले।",
+        "फिर भी कुछ नहीं? उसी पेज पर Audio Subsystem को Standard (या Legacy) पर सेट करें और नीचे Reset Voice Settings दबाएँ।"
+      ],
+      "quiet": [
+        "Discord: Voice & Video → Input Volume बढ़ाएँ और Input Sensitivity threshold घटाएँ ताकि धीमी आवाज़ पर भी mic खुले।"
+      ],
+      "noisy": [
+        "Discord: Voice & Video → Noise Suppression → Krisp। यह पंखे और keyboard का शोर दूसरों तक पहुँचने से पहले हटा देता है।"
+      ]
+    },
+    "zoom": {
+      "good": [
+        "Meeting में: Mute के पास वाले arrow पर क्लिक करें और यह mic चुनें। अगर Join Audio दिखे, तो उस पर क्लिक करके Join with Computer Audio चुनें।",
+        "Zoom app → Settings → Audio → Microphone → यह mic चुनें और Test Mic दबाएँ। अगर आपका level बार-बार गिरता है तो Automatically adjust microphone volume को untick करें।",
+        "अगर host ने सबको mute किया है, तो mic icon कटा हुआ ही रहेगा: host से कहें कि participants को unmute करने दें।"
+      ],
+      "quiet": [
+        "Zoom: Settings → Audio → Automatically adjust microphone volume को untick करें और Input Volume slider ऊपर खींचें।"
+      ],
+      "noisy": [
+        "Zoom: Settings → Audio → Background noise suppression → इसे Auto या High पर सेट करें।"
+      ]
+    },
+    "teams": {
+      "good": [
+        "Teams: Settings and more (…) → Settings → Devices (नए Teams में Devices and audio) → Microphone → यह mic चुनें।",
+        "उसी पेज पर Make a test call इस्तेमाल करें: यह आपको record करके वापस सुनाता है।",
+        "Meeting में देखें कि mic button कटा हुआ न हो और meeting attendees को unmute करने देती हो।"
+      ],
+      "quiet": [
+        "Teams में अलग input volume नहीं है: इसे system settings में बढ़ाएँ (ऊपर देखें), फिर test call करें।"
+      ],
+      "noisy": [
+        "Teams: Settings → Devices → Noise suppression → इसे Auto या High पर सेट करें।"
+      ]
+    },
+    "meet": {
+      "good": [
+        "Google Meet: More options (⋮) → Settings → Audio → Microphone → यह mic चुनें। बोलने पर इसके पास के dots हिलते हैं।",
+        "अगर Meet कहे कि mic ब्लॉक है, तो address bar में camera/mic icon पर क्लिक करके Always allow चुनें, फिर meeting reload करें।"
+      ],
+      "quiet": [
+        "Meet में input volume नहीं है: इसे system settings में बढ़ाएँ (ऊपर देखें)।"
+      ],
+      "noisy": [
+        "Meet: Settings → Audio → Noise cancellation चालू करें (कई Workspace plans में उपलब्ध)।"
+      ]
+    },
+    "airpods": {
+      "good": [
+        "Windows पर, अपने call app में input के रूप में Headset या Hands-Free नाम वाली AirPods entry चुनें। दूसरी entry में mic नहीं होता।",
+        "Bluetooth पर calls की आवाज़ music से खराब लगती है: mic चालू होते ही connection कम quality वाले hands-free mode में चला जाता है। यह सामान्य है, कोई खराबी नहीं।"
+      ],
+      "quiet": [
+        "iPhone: Settings → Bluetooth → अपने AirPods के पास (i) → Microphone → Always Left, फिर Always Right आज़माएँ। अगर एक तरफ़ काफ़ी धीमी है, तो उस AirPod की mic mesh को सूखी cotton bud से साफ़ करें।",
+        "iPhone पर call के दौरान Control Center → Mic Mode खोलें और Voice Isolation की जगह Standard आज़माएँ।"
+      ],
+      "noisy": [
+        "iPhone पर call के दौरान बैकग्राउंड शोर कम करने के लिए Control Center → Mic Mode → Voice Isolation चुनें।"
+      ]
+    },
+    "other": {
+      "good": [
+        "अपने कॉल ऐप की ऑडियो या वॉइस सेटिंग्स खोलें और इस माइक्रोफ़ोन को “Default” की जगह उसके नाम से चुनें।",
+        "पक्का करें कि कॉल में आप म्यूट नहीं हैं, फिर 5 सेकंड रिकॉर्ड करके सुनें कि दूसरों तक क्या पहुँचता है।"
+      ]
+    }
+  }
+}

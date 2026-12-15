@@ -1,0 +1,207 @@
+{
+  "ui": {
+    "title": "Kenapa tidak ada yang bisa mendengar saya?",
+    "lead": "Pemeriksaan 10 detik: browser mendengarkan mikrofon Anda, memberi tahu apa yang ditemukan, dan menunjukkan perbaikan berikutnya.",
+    "step1": "Di mana masalahnya?",
+    "step2": "Bicaralah seperti biasa selama beberapa detik",
+    "step3": "Hasil dan perbaikan berikutnya",
+    "go": "Mulai pemeriksaan",
+    "listening": "Mendengarkan… ucapkan beberapa kalimat dengan volume normal Anda.",
+    "observed": "Yang diukur browser",
+    "peak": "Momen paling keras",
+    "speech": "Level suara bicara",
+    "noise": "Latar belakang",
+    "clip": "Clipping",
+    "units": "Level dalam dBFS: relatif terhadap batas maksimum mikrofon Anda, bukan kenyaringan yang dikalibrasi.",
+    "next": "Lakukan ini berikutnya",
+    "limits": "Browser hanya mendengar apa yang dikirim mikrofon Anda ke halaman ini. Browser tidak bisa melihat pengaturan {app} atau apa yang didengar orang lain, jadi langkah untuk {app} adalah perbaikan yang paling mungkin, bukan hasil pengukuran.",
+    "play": "Rekam 5 detik dan dengarkan suara Anda",
+    "retest": "Uji lagi",
+    "other": "Coba input lain",
+    "verify": "Sudah memperbaiki sesuatu? Tekan Uji lagi untuk memeriksanya.",
+    "homeCta": "Temukan masalah mikrofon saya"
+  },
+  "apps": {
+    "discord": "Discord",
+    "zoom": "Zoom",
+    "teams": "Microsoft Teams",
+    "meet": "Google Meet",
+    "airpods": "AirPods / Bluetooth",
+    "other": "Aplikasi lain"
+  },
+  "results": {
+    "good": {
+      "title": "Mikrofon Anda berfungsi",
+      "why": "Suara Anda sampai ke browser dengan jelas, tanpa clipping atau kebisingan latar yang berat. Jika orang lain tetap tidak bisa mendengar Anda, masalahnya hampir pasti ada di pengaturan dalam {app}, bukan di mikrofon."
+    },
+    "quiet": {
+      "title": "Mikrofon Anda terlalu pelan",
+      "why": "Browser mendengar Anda, tetapi puncak suara bicara Anda sekitar {speech} dBFS. Audio panggilan yang jelas biasanya berada di antara -30 dan -10 dBFS, jadi orang lain mungkin mendengar Anda samar atau aplikasinya memotong suara Anda."
+    },
+    "silent": {
+      "title": "Browser Anda tidak mendengar suara apa pun",
+      "why": "Mikrofon terhubung dan diizinkan, tetapi sinyal tetap di {peak} dBFS sepanjang pengujian: praktis hening. Input yang dipilih kemungkinan dibisukan, salah, atau dimatikan."
+    },
+    "loud": {
+      "title": "Mikrofon Anda terlalu keras (clipping)",
+      "why": "{clip} dari pengujian mencapai level maksimum. Distorsi ini membuat suara Anda terdengar pecah atau seperti robot bagi orang lain."
+    },
+    "noisy": {
+      "title": "Kebisingan latar menenggelamkan suara Anda",
+      "why": "Suara bicara Anda hanya {gap} dB di atas kebisingan latar ({noise} dBFS). Aplikasi mungkin menganggap suara Anda sebagai kebisingan dan meredamnya."
+    },
+    "denied": {
+      "title": "Akses mikrofon diblokir",
+      "why": "Browser menolak akses ke mikrofon, sehingga tidak bisa mengujinya. Blokir yang sama sering juga menghentikan aplikasi panggilan."
+    },
+    "missing": {
+      "title": "Tidak ada mikrofon yang ditemukan",
+      "why": "Perangkat Anda tidak melaporkan input audio sama sekali, jadi tidak ada yang bisa diuji."
+    },
+    "busy": {
+      "title": "Aplikasi lain sedang memakai mikrofon",
+      "why": "Mikrofon ada tetapi tidak bisa dibuka. Kemungkinan aplikasi atau tab lain sedang memakainya saat ini."
+    },
+    "lost": {
+      "title": "Mikrofon terputus saat pengujian",
+      "why": "Input berhenti saat kami mendengarkan: kabel, port USB, atau koneksi Bluetooth terputus."
+    },
+    "unsupported": {
+      "title": "Browser ini tidak bisa menguji mikrofon",
+      "why": "Browser atau halaman ini tidak memberi situs web akses ke mikrofon."
+    }
+  },
+  "steps": {
+    "denied": [
+      "Klik ikon gembok atau pengaturan di samping bilah alamat, setel Mikrofon ke Izinkan, lalu tekan Uji lagi.",
+      {
+        "win": "Windows: Pengaturan → Privasi & keamanan → Mikrofon → aktifkan Akses mikrofon dan Izinkan aplikasi desktop mengakses mikrofon Anda.",
+        "mac": "Mac: Pengaturan Sistem → Privasi & Keamanan → Mikrofon → aktifkan browser Anda (dan aplikasi panggilan Anda).",
+        "phone": "Ponsel: izinkan mikrofon untuk browser Anda di aplikasi Pengaturan sistem, lalu muat ulang halaman ini."
+      }
+    ],
+    "missing": [
+      "Colokkan headset atau mikrofon USB secara langsung (bukan lewat hub) dan tekan Uji lagi.",
+      {
+        "win": "Windows: Pengaturan → Sistem → Suara → Input. Jika tidak ada yang tercantum, buka Device Manager → Audio inputs and outputs dan periksa apakah ada perangkat yang dinonaktifkan.",
+        "mac": "Mac: Pengaturan Sistem → Suara → Input seharusnya mencantumkan mikrofon Anda.",
+        "phone": "Ponsel: putuskan perangkat Bluetooth, maka mikrofon bawaan ponsel akan digunakan."
+      }
+    ],
+    "busy": [
+      "Tutup Zoom, Teams, Discord, OBS, dan tab lain yang memakai mikrofon, lalu tekan Uji lagi.",
+      {
+        "win": "Windows: Pengaturan → Sistem → Suara → mikrofon Anda → Properties → Advanced → hapus centang Allow applications to take exclusive control of this device.",
+        "mac": "Mac: keluar dari aplikasi yang menampilkan titik mikrofon oranye di bar menu.",
+        "phone": "Ponsel: akhiri panggilan atau aplikasi perekam, lalu muat ulang halaman ini."
+      }
+    ],
+    "lost": [
+      "Sambungkan kembali mikrofon (atau pasangkan ulang headset Bluetooth), pilih di daftar di atas, dan tekan Uji lagi."
+    ],
+    "unsupported": [
+      "Buka halaman ini di versi terbaru Chrome, Edge, Firefox, atau Safari. Di dalam browser bawaan beberapa aplikasi, mikrofon diblokir: gunakan browser yang sebenarnya."
+    ],
+    "silent": [
+      "Periksa sakelar atau tombol bisu di headset atau kabel.",
+      "Pilih input lain di daftar mikrofon di atas: browser mungkin mendengarkan mikrofon yang tidak Anda pakai.",
+      {
+        "win": "Windows: Pengaturan → Sistem → Suara → Input → pilih mikrofon Anda dan pastikan Volume input tidak 0.",
+        "mac": "Mac: Pengaturan Sistem → Suara → Input → pilih mikrofon Anda dan naikkan Volume input.",
+        "phone": "Ponsel: lepaskan casing dan putuskan Bluetooth, lalu uji lagi."
+      }
+    ],
+    "quiet": [
+      "Dekatkan mikrofon: sekitar selebar telapak tangan dari mulut untuk headset dan mikrofon meja.",
+      {
+        "win": "Windows: Pengaturan → Sistem → Suara → mikrofon Anda → naikkan Volume input ke 80-100. Di bagian Lanjutan, coba Microphone Boost +10 dB jika driver Anda menyediakannya.",
+        "mac": "Mac: Pengaturan Sistem → Suara → Input → geser Volume input ke kanan.",
+        "phone": "Ponsel: pastikan tidak ada yang menutupi lubang mikrofon dan lepaskan casing."
+      }
+    ],
+    "loud": [
+      "Jauhkan mikrofon sedikit dan hindari meniup ke arahnya.",
+      {
+        "win": "Windows: Pengaturan → Sistem → Suara → mikrofon Anda → turunkan Volume input dan matikan Microphone Boost.",
+        "mac": "Mac: Pengaturan Sistem → Suara → Input → turunkan Volume input.",
+        "phone": "Ponsel: pegang ponsel lebih jauh dari mulut Anda."
+      },
+      "Pada mikrofon USB atau XLR, putar kenop gain ke bawah sampai kata-kata keras tetap di bawah zona merah."
+    ],
+    "noisy": [
+      "Tutup jendela, matikan kipas atau menjauh darinya, dan gunakan mikrofon headset alih-alih mikrofon laptop jika bisa."
+    ]
+  },
+  "appSteps": {
+    "discord": {
+      "good": [
+        "Discord: Pengaturan Pengguna (roda gigi) → Suara & Video → Perangkat Input → pilih mikrofon ini berdasarkan namanya, bukan Default.",
+        "Di Mode Input, pastikan Anda tidak sedang di Push to Talk tanpa tahu tombolnya. Matikan pengaturan otomatis sensitivitas input dan geser slider ke kiri sampai suara Anda menyalakan bilahnya.",
+        "Masih belum? Di halaman yang sama, setel Audio Subsystem ke Standard (atau Legacy) dan tekan Reset Voice Settings di bagian bawah."
+      ],
+      "quiet": [
+        "Discord: Suara & Video → naikkan Volume Input dan turunkan ambang Sensitivitas Input agar suara pelan tetap membuka mikrofon."
+      ],
+      "noisy": [
+        "Discord: Suara & Video → Peredam Bising → Krisp. Fitur ini menghapus suara kipas dan keyboard sebelum didengar orang lain."
+      ]
+    },
+    "zoom": {
+      "good": [
+        "Dalam rapat: klik panah di samping Mute dan pilih mikrofon ini. Jika Anda melihat Join Audio, klik dan pilih Join with Computer Audio.",
+        "Aplikasi Zoom → Settings → Audio → Microphone → pilih mikrofon ini dan tekan Test Mic. Hapus centang Automatically adjust microphone volume jika level Anda terus turun.",
+        "Jika host membisukan semua orang, ikon mikrofon tetap dicoret: minta host mengizinkan peserta membuka suara."
+      ],
+      "quiet": [
+        "Zoom: Settings → Audio → hapus centang Automatically adjust microphone volume dan geser slider Input Volume ke atas."
+      ],
+      "noisy": [
+        "Zoom: Settings → Audio → Background noise suppression → setel ke Auto atau High."
+      ]
+    },
+    "teams": {
+      "good": [
+        "Teams: Pengaturan dan lainnya (…) → Pengaturan → Perangkat (Perangkat dan audio di Teams baru) → Mikrofon → pilih mikrofon ini.",
+        "Gunakan Lakukan panggilan uji di halaman yang sama: fitur ini merekam Anda lalu memutarnya kembali.",
+        "Dalam rapat, pastikan tombol mikrofon tidak dicoret dan rapat mengizinkan peserta membuka suara."
+      ],
+      "quiet": [
+        "Teams tidak punya volume input terpisah: naikkan di pengaturan sistem (lihat di atas), lalu lakukan panggilan uji."
+      ],
+      "noisy": [
+        "Teams: Pengaturan → Perangkat → Peredam kebisingan → setel ke Otomatis atau Tinggi."
+      ]
+    },
+    "meet": {
+      "good": [
+        "Google Meet: Opsi lainnya (⋮) → Setelan → Audio → Mikrofon → pilih mikrofon ini. Titik di sampingnya bergerak saat Anda bicara.",
+        "Jika Meet mengatakan mikrofon diblokir, klik ikon kamera/mikrofon di bilah alamat dan pilih Selalu izinkan, lalu muat ulang rapat."
+      ],
+      "quiet": [
+        "Meet tidak punya volume input: naikkan di pengaturan sistem (lihat di atas)."
+      ],
+      "noisy": [
+        "Meet: Setelan → Audio → aktifkan Peredam bising (tersedia di banyak paket Workspace)."
+      ]
+    },
+    "airpods": {
+      "good": [
+        "Di Windows, pilih entri AirPods bernama Headset atau Hands-Free sebagai input di aplikasi panggilan Anda. Entri lainnya tidak punya mikrofon.",
+        "Panggilan terdengar lebih buruk daripada musik di Bluetooth: saat mikrofon aktif, koneksi beralih ke mode hands-free berkualitas lebih rendah. Itu normal, bukan kerusakan."
+      ],
+      "quiet": [
+        "iPhone: Pengaturan → Bluetooth → (i) di samping AirPods Anda → Mikrofon → coba Selalu Kiri, lalu Selalu Kanan. Jika satu sisi jauh lebih pelan, bersihkan jaring mikrofon AirPod tersebut dengan cotton bud kering.",
+        "Saat panggilan di iPhone, buka Pusat Kontrol → Mode Mikrofon dan coba Standar alih-alih Isolasi Suara."
+      ],
+      "noisy": [
+        "Saat panggilan di iPhone, buka Pusat Kontrol → Mode Mikrofon → Isolasi Suara untuk mengurangi kebisingan latar."
+      ]
+    },
+    "other": {
+      "good": [
+        "Buka pengaturan audio atau suara di aplikasi panggilan Anda dan pilih mikrofon ini berdasarkan namanya, bukan “Default”.",
+        "Pastikan Anda tidak dibisukan dalam panggilan, lalu rekam 5 detik untuk mendengar persis apa yang diterima orang lain."
+      ]
+    }
+  }
+}

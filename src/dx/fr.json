@@ -1,0 +1,207 @@
+{
+  "ui": {
+    "title": "Pourquoi personne ne m'entend ?",
+    "lead": "Une vérification de 10 secondes : le navigateur écoute votre micro, vous dit ce qu'il a trouvé et vous montre la correction suivante.",
+    "step1": "Où se situe le problème ?",
+    "step2": "Parlez normalement pendant quelques secondes",
+    "step3": "Résultat et correction suivante",
+    "go": "Lancer la vérification",
+    "listening": "Écoute en cours… dites quelques phrases à votre volume habituel.",
+    "observed": "Ce que le navigateur a mesuré",
+    "peak": "Moment le plus fort",
+    "speech": "Niveau de la voix",
+    "noise": "Bruit de fond",
+    "clip": "Saturation",
+    "units": "Les niveaux sont en dBFS : relatifs au maximum de votre micro, pas un volume calibré.",
+    "next": "À faire maintenant",
+    "limits": "Le navigateur n'entend que ce que votre micro envoie à cette page. Il ne voit ni les réglages de {app} ni ce qu'entendent les autres : les étapes pour {app} sont donc les corrections les plus probables, pas une mesure.",
+    "play": "Enregistrez 5 s et écoutez-vous",
+    "retest": "Tester à nouveau",
+    "other": "Essayer une autre entrée",
+    "verify": "Vous avez corrigé quelque chose ? Cliquez sur Tester à nouveau pour vérifier.",
+    "homeCta": "Trouver le problème de mon micro"
+  },
+  "apps": {
+    "discord": "Discord",
+    "zoom": "Zoom",
+    "teams": "Microsoft Teams",
+    "meet": "Google Meet",
+    "airpods": "AirPods / Bluetooth",
+    "other": "Une autre app"
+  },
+  "results": {
+    "good": {
+      "title": "Votre micro fonctionne",
+      "why": "Votre voix arrive clairement au navigateur, sans saturation ni bruit de fond important. Si on ne vous entend toujours pas, le problème vient presque certainement d'un réglage dans {app}, pas du micro."
+    },
+    "quiet": {
+      "title": "Votre micro est trop faible",
+      "why": "Le navigateur vous entend, mais votre voix culmine vers {speech} dBFS. Un son d'appel clair se situe généralement entre -30 et -10 dBFS : les autres risquent de vous entendre faiblement, ou l'app peut vous couper."
+    },
+    "silent": {
+      "title": "Votre navigateur n'entend aucun son",
+      "why": "Le micro est branché et autorisé, mais le signal est resté à {peak} dBFS pendant tout le test : pratiquement le silence. L'entrée sélectionnée est sans doute coupée, désactivée ou ce n'est pas la bonne."
+    },
+    "loud": {
+      "title": "Votre micro est trop fort (saturation)",
+      "why": "{clip} du test a atteint le niveau maximal. Cette distorsion vous fait paraître grésillant ou robotique pour les autres."
+    },
+    "noisy": {
+      "title": "Le bruit de fond couvre votre voix",
+      "why": "Votre voix n'est que {gap} dB au-dessus du bruit de fond ({noise} dBFS). Les apps peuvent prendre votre voix pour du bruit et la supprimer."
+    },
+    "denied": {
+      "title": "L'accès au micro est bloqué",
+      "why": "Le navigateur a refusé l'accès au micro, il n'a donc pas pu le tester. Ce même blocage empêche souvent aussi les apps d'appel de fonctionner."
+    },
+    "missing": {
+      "title": "Aucun micro trouvé",
+      "why": "Votre appareil ne signale aucune entrée audio : il n'y a donc rien à tester."
+    },
+    "busy": {
+      "title": "Une autre app utilise le micro",
+      "why": "Le micro existe mais n'a pas pu être ouvert. Une autre app ou un autre onglet l'utilise probablement en ce moment."
+    },
+    "lost": {
+      "title": "Le micro s'est déconnecté pendant le test",
+      "why": "L'entrée s'est arrêtée pendant l'écoute : un câble, un port USB ou la connexion Bluetooth a lâché."
+    },
+    "unsupported": {
+      "title": "Ce navigateur ne peut pas tester les micros",
+      "why": "Ce navigateur ou cette page ne donne pas aux sites l'accès au micro."
+    }
+  },
+  "steps": {
+    "denied": [
+      "Cliquez sur l'icône de cadenas ou de réglages à côté de la barre d'adresse, réglez Micro sur Autoriser, puis cliquez sur Tester à nouveau.",
+      {
+        "win": "Windows : Paramètres → Confidentialité et sécurité → Microphone → activez Accès au microphone et Autoriser les applications de bureau à accéder à votre microphone.",
+        "mac": "Mac : Réglages Système → Confidentialité et sécurité → Micro → activez votre navigateur (et votre app d'appel).",
+        "phone": "Téléphone : autorisez le micro pour votre navigateur dans l'app Réglages/Paramètres du système, puis rechargez cette page."
+      }
+    ],
+    "missing": [
+      "Branchez le casque ou le micro USB directement (pas via un hub), puis cliquez sur Tester à nouveau.",
+      {
+        "win": "Windows : Paramètres → Système → Son → Entrée. Si rien n'apparaît, ouvrez le Gestionnaire de périphériques → Entrées et sorties audio et cherchez un périphérique désactivé.",
+        "mac": "Mac : Réglages Système → Son → Entrée doit afficher votre micro.",
+        "phone": "Téléphone : déconnectez les appareils Bluetooth, le micro du téléphone sera alors utilisé."
+      }
+    ],
+    "busy": [
+      "Fermez Zoom, Teams, Discord, OBS et les autres onglets qui utilisent le micro, puis cliquez sur Tester à nouveau.",
+      {
+        "win": "Windows : Paramètres → Système → Son → votre micro → Propriétés → Avancé → décochez Autoriser les applications à prendre le contrôle exclusif de ce périphérique.",
+        "mac": "Mac : quittez les apps qui affichent le point orange du micro dans la barre des menus.",
+        "phone": "Téléphone : terminez tout appel ou toute app d'enregistrement, puis rechargez cette page."
+      }
+    ],
+    "lost": [
+      "Rebranchez le micro (ou jumelez à nouveau le casque Bluetooth), sélectionnez-le dans la liste ci-dessus et cliquez sur Tester à nouveau."
+    ],
+    "unsupported": [
+      "Ouvrez cette page dans une version récente de Chrome, Edge, Firefox ou Safari. Dans le navigateur intégré de certaines apps, le micro est bloqué : utilisez plutôt un vrai navigateur."
+    ],
+    "silent": [
+      "Vérifiez l'interrupteur ou le bouton de sourdine sur le casque ou le câble.",
+      "Choisissez une autre entrée dans la liste des micros ci-dessus : le navigateur écoute peut-être un micro que vous n'utilisez pas.",
+      {
+        "win": "Windows : Paramètres → Système → Son → Entrée → choisissez votre micro et vérifiez que le Volume d'entrée n'est pas à 0.",
+        "mac": "Mac : Réglages Système → Son → Entrée → choisissez votre micro et montez le Volume d'entrée.",
+        "phone": "Téléphone : retirez la coque et déconnectez le Bluetooth, puis testez à nouveau."
+      }
+    ],
+    "quiet": [
+      "Rapprochez le micro : environ une largeur de main de la bouche pour un casque ou un micro de bureau.",
+      {
+        "win": "Windows : Paramètres → Système → Son → votre micro → montez le Volume d'entrée à 80-100. Sous Avancé, essayez Amplification du microphone +10 dB si votre pilote le propose.",
+        "mac": "Mac : Réglages Système → Son → Entrée → déplacez le Volume d'entrée vers la droite.",
+        "phone": "Téléphone : vérifiez que rien ne couvre le trou du micro et retirez la coque."
+      }
+    ],
+    "loud": [
+      "Éloignez un peu le micro et évitez de souffler dedans.",
+      {
+        "win": "Windows : Paramètres → Système → Son → votre micro → baissez le Volume d'entrée et désactivez l'Amplification du microphone.",
+        "mac": "Mac : Réglages Système → Son → Entrée → baissez le Volume d'entrée.",
+        "phone": "Téléphone : tenez le téléphone plus loin de votre bouche."
+      },
+      "Sur les micros USB ou XLR, baissez le bouton de gain jusqu'à ce que les mots forts restent sous le rouge."
+    ],
+    "noisy": [
+      "Fermez la fenêtre, éteignez les ventilateurs ou éloignez-vous-en, et utilisez si possible le micro d'un casque plutôt que celui de l'ordinateur portable."
+    ]
+  },
+  "appSteps": {
+    "discord": {
+      "good": [
+        "Discord : Paramètres utilisateur (roue dentée) → Voix et vidéo → Périphérique d'entrée → choisissez ce micro par son nom au lieu de Par défaut.",
+        "Sous Mode d'entrée, vérifiez que vous n'êtes pas en Appuyer pour parler sans connaître la touche. Désactivez Déterminer automatiquement la sensibilité d'entrée et faites glisser le curseur vers la gauche jusqu'à ce que votre voix allume la barre.",
+        "Toujours rien ? Sur la même page, réglez Sous-système audio sur Standard (ou Ancien) et cliquez sur Réinitialiser les paramètres vocaux en bas."
+      ],
+      "quiet": [
+        "Discord : Voix et vidéo → montez le Volume d'entrée et baissez le seuil de Sensibilité d'entrée pour qu'une voix faible ouvre quand même le micro."
+      ],
+      "noisy": [
+        "Discord : Voix et vidéo → Suppression de bruit → Krisp. Elle supprime le bruit des ventilateurs et du clavier avant que les autres ne l'entendent."
+      ]
+    },
+    "zoom": {
+      "good": [
+        "En réunion : cliquez sur la flèche à côté de Muet et choisissez ce micro. Si vous voyez Rejoindre l'audio, cliquez dessus et choisissez Rejoindre l'audio par ordinateur.",
+        "App Zoom → Paramètres → Audio → Microphone → choisissez ce micro et cliquez sur Tester le micro. Décochez Ajuster automatiquement le volume du microphone si votre niveau baisse sans cesse.",
+        "Si l'hôte a coupé le son de tous, l'icône du micro reste barrée : demandez à l'hôte d'autoriser les participants à réactiver leur micro."
+      ],
+      "quiet": [
+        "Zoom : Paramètres → Audio → décochez Ajuster automatiquement le volume du microphone et montez le curseur de Volume d'entrée."
+      ],
+      "noisy": [
+        "Zoom : Paramètres → Audio → Suppression du bruit de fond → réglez-la sur Auto ou Élevée."
+      ]
+    },
+    "teams": {
+      "good": [
+        "Teams : Paramètres et plus (…) → Paramètres → Appareils (Appareils et audio dans le nouveau Teams) → Microphone → choisissez ce micro.",
+        "Utilisez Passer un appel de test sur la même page : il vous enregistre puis vous fait réécouter.",
+        "En réunion, vérifiez que le bouton du micro n'est pas barré et que la réunion autorise les participants à réactiver leur micro."
+      ],
+      "quiet": [
+        "Teams n'a pas de volume d'entrée propre : montez-le dans les réglages du système (voir ci-dessus), puis passez un appel de test."
+      ],
+      "noisy": [
+        "Teams : Paramètres → Appareils → Suppression du bruit → réglez-la sur Auto ou Élevée."
+      ]
+    },
+    "meet": {
+      "good": [
+        "Google Meet : Plus d'options (⋮) → Paramètres → Audio → Micro → choisissez ce micro. Les points à côté bougent quand vous parlez.",
+        "Si Meet indique que le micro est bloqué, cliquez sur l'icône caméra/micro dans la barre d'adresse, choisissez Toujours autoriser, puis rechargez la réunion."
+      ],
+      "quiet": [
+        "Meet n'a pas de volume d'entrée : montez-le dans les réglages du système (voir ci-dessus)."
+      ],
+      "noisy": [
+        "Meet : Paramètres → Audio → activez Réduction du bruit (disponible dans de nombreuses formules Workspace)."
+      ]
+    },
+    "airpods": {
+      "good": [
+        "Sous Windows, choisissez comme entrée dans votre app d'appel l'élément AirPods nommé Headset ou Mains libres. L'autre élément n'a pas de micro.",
+        "En Bluetooth, les appels sonnent moins bien que la musique : quand le micro est actif, la connexion passe en mode mains libres de moindre qualité. C'est normal, pas une panne."
+      ],
+      "quiet": [
+        "iPhone : Réglages → Bluetooth → (i) à côté de vos AirPods → Micro → essayez Toujours à gauche, puis Toujours à droite. Si un côté est bien plus faible, nettoyez la grille du micro de cet AirPod avec un coton-tige sec.",
+        "Pendant un appel sur iPhone, ouvrez le Centre de contrôle → Mode micro et essayez Standard au lieu d'Isolement de la voix."
+      ],
+      "noisy": [
+        "Pendant un appel sur iPhone, ouvrez le Centre de contrôle → Mode micro → Isolement de la voix pour couper le bruit de fond."
+      ]
+    },
+    "other": {
+      "good": [
+        "Ouvrez les réglages audio ou voix de votre application d'appel et choisissez ce micro par son nom, pas « Par défaut ».",
+        "Vérifiez que vous n'êtes pas en sourdine, puis enregistrez 5 s pour entendre exactement ce que reçoivent les autres."
+      ]
+    }
+  }
+}

@@ -1,0 +1,207 @@
+{
+  "ui": {
+    "title": "Warum hört mich niemand?",
+    "lead": "Ein 10-Sekunden-Check: Der Browser hört Ihr Mikrofon ab, sagt Ihnen, was er gefunden hat, und zeigt die nächste Lösung.",
+    "step1": "Wo liegt das Problem?",
+    "step2": "Sprechen Sie ein paar Sekunden ganz normal",
+    "step3": "Ergebnis und nächste Lösung",
+    "go": "Check starten",
+    "listening": "Hört zu… sprechen Sie ein paar Sätze in normaler Lautstärke.",
+    "observed": "Was der Browser gemessen hat",
+    "peak": "Lautester Moment",
+    "speech": "Sprachpegel",
+    "noise": "Hintergrund",
+    "clip": "Übersteuerung",
+    "units": "Pegel in dBFS: relativ zum Maximum Ihres Mikrofons, keine kalibrierte Lautstärke.",
+    "next": "Als Nächstes tun",
+    "limits": "Der Browser hört nur, was Ihr Mikrofon an diese Seite sendet. Er sieht weder die Einstellungen von {app} noch, was andere hören. Die Schritte für {app} sind daher die wahrscheinlichsten Lösungen, keine Messung.",
+    "play": "5 s aufnehmen und anhören",
+    "retest": "Erneut testen",
+    "other": "Anderen Eingang testen",
+    "verify": "Etwas geändert? Klicken Sie auf Erneut testen, um es zu prüfen.",
+    "homeCta": "Mein Mikrofonproblem finden"
+  },
+  "apps": {
+    "discord": "Discord",
+    "zoom": "Zoom",
+    "teams": "Microsoft Teams",
+    "meet": "Google Meet",
+    "airpods": "AirPods / Bluetooth",
+    "other": "Andere App"
+  },
+  "results": {
+    "good": {
+      "title": "Ihr Mikrofon funktioniert",
+      "why": "Ihre Stimme kommt klar im Browser an, ohne Übersteuerung oder starke Hintergrundgeräusche. Wenn man Sie trotzdem nicht hört, liegt es fast sicher an einer Einstellung in {app}, nicht am Mikrofon."
+    },
+    "quiet": {
+      "title": "Ihr Mikrofon ist zu leise",
+      "why": "Der Browser hört Sie, aber Ihre Sprache erreicht nur etwa {speech} dBFS. Klarer Anruf-Ton liegt meist zwischen -30 und -10 dBFS. Andere hören Sie also eventuell nur leise, oder die App blendet Sie aus."
+    },
+    "silent": {
+      "title": "Ihr Browser hört keinen Ton",
+      "why": "Das Mikrofon ist verbunden und erlaubt, aber das Signal blieb während des ganzen Tests bei {peak} dBFS: praktisch Stille. Der gewählte Eingang ist wahrscheinlich stummgeschaltet, der falsche oder ausgeschaltet."
+    },
+    "loud": {
+      "title": "Ihr Mikrofon ist zu laut (Übersteuerung)",
+      "why": "{clip} des Tests erreichte den Maximalpegel. Diese Verzerrung lässt Sie für andere kratzig oder roboterhaft klingen."
+    },
+    "noisy": {
+      "title": "Hintergrundgeräusche übertönen Ihre Stimme",
+      "why": "Ihre Sprache liegt nur {gap} dB über dem Hintergrundgeräusch ({noise} dBFS). Apps können Ihre Stimme für Lärm halten und unterdrücken."
+    },
+    "denied": {
+      "title": "Der Mikrofonzugriff ist blockiert",
+      "why": "Der Browser hat den Zugriff auf das Mikrofon verweigert und konnte es daher nicht testen. Dieselbe Sperre blockiert oft auch Anruf-Apps."
+    },
+    "missing": {
+      "title": "Kein Mikrofon gefunden",
+      "why": "Ihr Gerät meldet überhaupt keinen Audioeingang, es gibt also nichts zu testen."
+    },
+    "busy": {
+      "title": "Eine andere App belegt das Mikrofon",
+      "why": "Das Mikrofon ist vorhanden, ließ sich aber nicht öffnen. Wahrscheinlich nutzt es gerade eine andere App oder ein anderer Tab."
+    },
+    "lost": {
+      "title": "Das Mikrofon wurde während des Tests getrennt",
+      "why": "Der Eingang brach ab, während wir zugehört haben: Ein Kabel, ein USB-Anschluss oder die Bluetooth-Verbindung ist ausgefallen."
+    },
+    "unsupported": {
+      "title": "Dieser Browser kann keine Mikrofone testen",
+      "why": "Dieser Browser oder diese Seite gibt Websites keinen Zugriff auf das Mikrofon."
+    }
+  },
+  "steps": {
+    "denied": [
+      "Klicken Sie auf das Schloss- oder Einstellungssymbol neben der Adressleiste, stellen Sie Mikrofon auf Zulassen und klicken Sie dann auf Erneut testen.",
+      {
+        "win": "Windows: Einstellungen → Datenschutz und Sicherheit → Mikrofon → Mikrofonzugriff und Desktop-Apps den Zugriff auf Ihr Mikrofon erlauben einschalten.",
+        "mac": "Mac: Systemeinstellungen → Datenschutz & Sicherheit → Mikrofon → Ihren Browser (und Ihre Anruf-App) einschalten.",
+        "phone": "Handy: Erlauben Sie dem Browser in der Einstellungen-App des Systems das Mikrofon und laden Sie diese Seite neu."
+      }
+    ],
+    "missing": [
+      "Schließen Sie das Headset oder USB-Mikrofon direkt an (nicht über einen Hub) und klicken Sie auf Erneut testen.",
+      {
+        "win": "Windows: Einstellungen → System → Sound → Eingabe. Steht dort nichts, öffnen Sie Geräte-Manager → Audioeingänge und -ausgänge und suchen Sie nach einem deaktivierten Gerät.",
+        "mac": "Mac: Unter Systemeinstellungen → Ton → Eingang sollte Ihr Mikrofon aufgeführt sein.",
+        "phone": "Handy: Trennen Sie Bluetooth-Geräte, dann wird das eingebaute Mikrofon verwendet."
+      }
+    ],
+    "busy": [
+      "Schließen Sie Zoom, Teams, Discord, OBS und andere Tabs, die das Mikrofon nutzen, und klicken Sie dann auf Erneut testen.",
+      {
+        "win": "Windows: Einstellungen → System → Sound → Ihr Mikrofon → Eigenschaften → Erweitert → Anwendungen haben alleinige Kontrolle über dieses Gerät deaktivieren.",
+        "mac": "Mac: Beenden Sie Apps, die den orangefarbenen Mikrofonpunkt in der Menüleiste anzeigen.",
+        "phone": "Handy: Beenden Sie laufende Anrufe oder Aufnahme-Apps und laden Sie diese Seite neu."
+      }
+    ],
+    "lost": [
+      "Verbinden Sie das Mikrofon neu (oder koppeln Sie das Bluetooth-Headset erneut), wählen Sie es oben in der Liste aus und klicken Sie auf Erneut testen."
+    ],
+    "unsupported": [
+      "Öffnen Sie diese Seite in einer aktuellen Version von Chrome, Edge, Firefox oder Safari. In den eingebauten Browsern mancher Apps ist das Mikrofon gesperrt: Nutzen Sie stattdessen einen richtigen Browser."
+    ],
+    "silent": [
+      "Prüfen Sie den Stummschalter oder die Stummtaste am Headset oder am Kabel.",
+      "Wählen Sie oben in der Mikrofonliste einen anderen Eingang: Vielleicht hört der Browser ein Mikrofon ab, das Sie gar nicht nutzen.",
+      {
+        "win": "Windows: Einstellungen → System → Sound → Eingabe → Ihr Mikrofon wählen und prüfen, dass die Eingabelautstärke nicht auf 0 steht.",
+        "mac": "Mac: Systemeinstellungen → Ton → Eingang → Ihr Mikrofon wählen und die Eingangslautstärke erhöhen.",
+        "phone": "Handy: Hülle abnehmen und Bluetooth trennen, dann erneut testen."
+      }
+    ],
+    "quiet": [
+      "Rücken Sie das Mikrofon näher: bei Headsets und Tischmikrofonen etwa eine Handbreit vom Mund entfernt.",
+      {
+        "win": "Windows: Einstellungen → System → Sound → Ihr Mikrofon → Eingabelautstärke auf 80-100 erhöhen. Unter Erweitert ggf. Mikrofonverstärkung +10 dB versuchen, falls Ihr Treiber das anbietet.",
+        "mac": "Mac: Systemeinstellungen → Ton → Eingang → Eingangslautstärke nach rechts schieben.",
+        "phone": "Handy: Achten Sie darauf, dass nichts die Mikrofonöffnung verdeckt, und nehmen Sie die Hülle ab."
+      }
+    ],
+    "loud": [
+      "Halten Sie das Mikrofon etwas weiter weg und pusten Sie nicht hinein.",
+      {
+        "win": "Windows: Einstellungen → System → Sound → Ihr Mikrofon → Eingabelautstärke senken und Mikrofonverstärkung ausschalten.",
+        "mac": "Mac: Systemeinstellungen → Ton → Eingang → Eingangslautstärke senken.",
+        "phone": "Handy: Halten Sie das Handy weiter vom Mund weg."
+      },
+      "Bei USB- oder XLR-Mikrofonen den Gain-Regler herunterdrehen, bis laute Wörter unter dem roten Bereich bleiben."
+    ],
+    "noisy": [
+      "Schließen Sie das Fenster, schalten Sie Ventilatoren aus oder gehen Sie auf Abstand, und nutzen Sie wenn möglich ein Headset-Mikrofon statt des Laptop-Mikrofons."
+    ]
+  },
+  "appSteps": {
+    "discord": {
+      "good": [
+        "Discord: Benutzereinstellungen (Zahnrad) → Sprache & Video → Eingabegerät → dieses Mikrofon namentlich statt Standard auswählen.",
+        "Prüfen Sie unter Eingabemodus, dass nicht Push-to-Talk aktiv ist, ohne dass Sie die Taste kennen. Schalten Sie Eingabeempfindlichkeit automatisch bestimmen aus und ziehen Sie den Regler nach links, bis Ihre Stimme den Balken aufleuchten lässt.",
+        "Immer noch nichts? Stellen Sie auf derselben Seite das Audio-Subsystem auf Standard (oder Legacy) und klicken Sie ganz unten auf Spracheinstellungen zurücksetzen."
+      ],
+      "quiet": [
+        "Discord: Sprache & Video → Eingabelautstärke erhöhen und die Schwelle der Eingabeempfindlichkeit senken, damit auch leise Sprache das Mikrofon öffnet."
+      ],
+      "noisy": [
+        "Discord: Sprache & Video → Rauschunterdrückung → Krisp. Sie entfernt Lüfter- und Tastaturgeräusche, bevor andere sie hören."
+      ]
+    },
+    "zoom": {
+      "good": [
+        "Im Meeting: Klicken Sie auf den Pfeil neben Stummschalten und wählen Sie dieses Mikrofon. Sehen Sie Audio beitreten, klicken Sie darauf und wählen Sie Per Computer dem Audio beitreten.",
+        "Zoom-App → Einstellungen → Audio → Mikrofon → dieses Mikrofon wählen und Mikrofon testen klicken. Deaktivieren Sie Mikrofonlautstärke automatisch einstellen, wenn Ihr Pegel immer wieder sinkt.",
+        "Hat der Host alle stummgeschaltet, bleibt das Mikrofonsymbol durchgestrichen: Bitten Sie den Host, Teilnehmern das Aufheben der Stummschaltung zu erlauben."
+      ],
+      "quiet": [
+        "Zoom: Einstellungen → Audio → Mikrofonlautstärke automatisch einstellen deaktivieren und den Regler für die Eingangslautstärke nach oben ziehen."
+      ],
+      "noisy": [
+        "Zoom: Einstellungen → Audio → Hintergrundgeräusche unterdrücken → auf Automatisch oder Hoch stellen."
+      ]
+    },
+    "teams": {
+      "good": [
+        "Teams: Einstellungen und mehr (…) → Einstellungen → Geräte (im neuen Teams: Geräte und Audio) → Mikrofon → dieses Mikrofon wählen.",
+        "Nutzen Sie auf derselben Seite Testanruf tätigen: Er nimmt Sie auf und spielt es wieder ab.",
+        "Prüfen Sie im Meeting, dass die Mikrofontaste nicht durchgestrichen ist und das Meeting Teilnehmern das Aufheben der Stummschaltung erlaubt."
+      ],
+      "quiet": [
+        "Teams hat keine eigene Eingangslautstärke: Erhöhen Sie sie in den Systemeinstellungen (siehe oben) und tätigen Sie dann einen Testanruf."
+      ],
+      "noisy": [
+        "Teams: Einstellungen → Geräte → Rauschunterdrückung → auf Automatisch oder Hoch stellen."
+      ]
+    },
+    "meet": {
+      "good": [
+        "Google Meet: Weitere Optionen (⋮) → Einstellungen → Audio → Mikrofon → dieses Mikrofon wählen. Die Punkte daneben bewegen sich, wenn Sie sprechen.",
+        "Meldet Meet, dass das Mikrofon blockiert ist, klicken Sie auf das Kamera-/Mikrofonsymbol in der Adressleiste, wählen Sie Immer zulassen und laden Sie das Meeting neu."
+      ],
+      "quiet": [
+        "Meet hat keine Eingangslautstärke: Erhöhen Sie sie in den Systemeinstellungen (siehe oben)."
+      ],
+      "noisy": [
+        "Meet: Einstellungen → Audio → Geräuschunterdrückung einschalten (in vielen Workspace-Tarifen verfügbar)."
+      ]
+    },
+    "airpods": {
+      "good": [
+        "Wählen Sie unter Windows in Ihrer Anruf-App den AirPods-Eintrag namens Headset oder Freisprechen als Eingang. Der andere Eintrag hat kein Mikrofon.",
+        "Über Bluetooth klingen Anrufe schlechter als Musik: Sobald das Mikrofon aktiv ist, wechselt die Verbindung in einen Freisprechmodus mit geringerer Qualität. Das ist normal, kein Defekt."
+      ],
+      "quiet": [
+        "iPhone: Einstellungen → Bluetooth → (i) neben Ihren AirPods → Mikrofon → Immer links, dann Immer rechts ausprobieren. Ist eine Seite deutlich leiser, reinigen Sie das Mikrofongitter dieses AirPods mit einem trockenen Wattestäbchen.",
+        "Öffnen Sie während eines Anrufs auf dem iPhone das Kontrollzentrum → Mikrofonmodus und versuchen Sie Standard statt Sprachisolation."
+      ],
+      "noisy": [
+        "Öffnen Sie während eines Anrufs auf dem iPhone das Kontrollzentrum → Mikrofonmodus → Sprachisolation, um Hintergrundgeräusche zu reduzieren."
+      ]
+    },
+    "other": {
+      "good": [
+        "Öffnen Sie die Audio- oder Spracheinstellungen Ihrer Anruf-App und wählen Sie dieses Mikrofon mit Namen aus, nicht „Standard“.",
+        "Prüfen Sie, dass Sie im Anruf nicht stummgeschaltet sind, und nehmen Sie 5 s auf, um zu hören, was andere empfangen."
+      ]
+    }
+  }
+}
