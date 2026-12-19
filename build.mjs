@@ -181,7 +181,7 @@ const dxBlock = (lang, page) => {
       <button class="btn btn-primary btn-lg dx-go" id="dxGo" type="button">${ic('mic')}<span>${esc(U.go)}</span></button>
       <div class="dx-live" id="dxLive" hidden><p>${esc(U.listening)}</p><div class="dx-prog"><i id="dxProg"></i></div></div>
       <div class="dx-result" id="dxRes" hidden tabindex="-1" aria-live="polite">
-        <h3 id="dxH"></h3><p id="dxWhy"></p>
+        <h3 id="dxH">${esc(U.step3)}</h3><p id="dxWhy"></p>
         <dl class="dx-obs" id="dxObs" hidden>
           <div><dt>${esc(U.peak)}</dt><dd id="dxPeak" dir="ltr">–</dd></div><div><dt>${esc(U.speech)}</dt><dd id="dxSpeech" dir="ltr">–</dd></div>
           <div><dt>${esc(U.noise)}</dt><dd id="dxNoise" dir="ltr">–</dd></div><div><dt>${esc(U.clip)}</dt><dd id="dxClip" dir="ltr">–</dd></div>
